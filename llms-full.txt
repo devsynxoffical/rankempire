@@ -10,8 +10,11 @@ A: Answer engine optimization (AEO) structures your pages so Google, voice assis
 
 Answer engine optimization (AEO) is the practice of structuring pages so search engines, voice assistants and AI answer boxes can lift a direct answer from them. It focuses on the passage rather than the page: a real question as the heading, a complete answer in the first two sentences, and schema that labels what each block is.
 
+### Key facts
+Who it is for: brands that want to be the direct answer in featured snippets, People Also Ask and AI Overviews. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; AEO is included in every plan. What is included: question research, answer-first page sections, tables and steps, FAQ schema and snippet tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### How to optimize for answer engines in 2026
-1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) guide, and how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants.
+1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) guide, and how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants. For Google specifically, see how to show up in Google AI Overviews (https://www.rankempire.us/blog/how-to-show-up-in-google-ai-overviews/).
 
 ### How to optimize for answer engines in 2026
 1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) guide, and how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants.
@@ -85,6 +88,9 @@ A: Content SEO is the planning, writing and maintenance of pages that match real
 
 Content SEO is the planning, writing and updating of pages so they match what people search, answer it better than competing pages and lead readers to act. This guide covers how we plan and produce content that earns rankings, featured snippets and AI citations.
 
+### Key facts
+Who it is for: businesses that need pages and articles that rank and convert. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: search intent research, content briefs, writing, updates and internal links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### Start with search intent
 Every page targets one intent: a service page for people ready to hire, a guide for people researching, a comparison for people choosing. Map each keyword to one page with keyword research (https://www.rankempire.us/keyword-research/) so pages do not compete with each other.
 
@@ -107,6 +113,9 @@ Q: What does e-commerce SEO involve?
 A: E-commerce SEO grows organic revenue by making category and product pages rank for buying searches. The work includes category page optimization, product content and structured data, control of faceted navigation and duplicate URLs, site speed, buying guides and internal linking between collections. RankEmpire reports e-commerce programs in organic revenue per category, not just traffic.
 
 Ecommerce SEO helps online stores rank category and product pages for the searches shoppers make before they buy. Stores face problems service sites rarely do: thousands of similar pages, faceted navigation, out-of-stock products and thin descriptions. This guide covers how we approach them.
+
+### Key facts
+Who it is for: online stores that want more organic revenue. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and product page optimization, technical fixes, product schema, content and links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Category pages carry the most demand
 Category searches such as "women's running shoes" usually have the most commercial volume. Give each priority category a unique introduction, helpful filters, internal links to subcategories and FAQs that answer buying questions.
@@ -151,8 +160,11 @@ A: Generative engine optimization (GEO) gets your brand named and cited by AI as
 
 Generative engine optimization (GEO) is the work of making a brand easy for AI systems to find, understand, trust and cite when they write answers. ChatGPT, Perplexity, Gemini and Google AI Overviews read several sources and combine them; GEO makes sure your business is one of those sources. No one can guarantee a citation, but these practices make one far more likely.
 
+### Key facts
+Who it is for: brands that want to be named and cited by ChatGPT, Perplexity, Gemini and Google AI Mode. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; GEO is included in every plan. What is included: AI crawler access, quotable facts, entity and schema work, brand mentions and prompt tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### Generative engine optimization best practices: a checklist
-1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) and the best GEO tools (https://www.rankempire.us/blog/best-generative-engine-optimization-tools/) for the details.
+1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) and the best GEO tools (https://www.rankempire.us/blog/best-generative-engine-optimization-tools/) for the details. For Google specifically, see how to show up in Google AI Overviews (https://www.rankempire.us/blog/how-to-show-up-in-google-ai-overviews/).
 
 ### LLM SEO and generative engine optimization
 LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our answer engine optimization (https://www.rankempire.us/aeo/) service covers the page structure side of it.
@@ -191,6 +203,9 @@ Q: What is Google Business Profile optimization?
 A: Google Business Profile optimization is the work of making your profile the most relevant and trusted result for local searches: the right primary and secondary categories, complete services and attributes, regular photos and posts, a steady flow of reviews with replies, answered Q&A and accurate hours. It is the single biggest lever in the Google map pack, and RankEmpire manages it monthly as part of every local plan.
 
 Your Google Business Profile is often the first thing a local customer sees, and for many searches it decides who gets the call. This guide explains how Google Business Profile optimization works, what to fix first and how to keep the profile ranking.
+
+### Key facts
+Who it is for: businesses that want to rank in the Google Maps pack. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and service setup, photos, posts, Q&A, reviews and grid-based rank tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Choose the right primary category
 The primary category is the strongest relevance signal on the profile. Pick the most specific category for your main revenue service, then add secondary categories only for work you actually do. A wrong primary category can keep you out of the map pack for your core searches.
@@ -261,6 +276,9 @@ A: RankEmpire earns editorial backlinks from real, relevant websites through out
 
 Links from other websites remain one of the strongest signals Google uses to judge authority. White hat link building earns those links with content, relationships and digital PR instead of buying them. This guide explains what link building services include and how to judge the quality of a backlink.
 
+### Key facts
+Who it is for: sites that need authority to compete. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: relevant editorial links, digital PR and local links, with no paid link schemes. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### What makes a good backlink
 A good backlink comes from a real site relevant to your industry or location, sits inside content people read, and is earned rather than paid for. One link from a local newspaper or industry association is worth more than hundreds from unrelated directories. Check a link profile with our backlink checker (https://www.rankempire.us/seo-tools/backlink-checker/).
 
@@ -283,6 +301,9 @@ Q: What is local SEO and what does it include?
 A: Local SEO puts a business in the Google map pack and local organic results for searches near its service area. It includes Google Business Profile optimization, consistent citations, a review system, service and area pages, local links and grid-based rank tracking across the whole area rather than from one address. RankEmpire runs it as a 90-day roadmap, month to month after onboarding.
 
 Local SEO is the work that puts a business in the Google Maps results and the local pack, the three map listings shown for searches like "plumber near me" or "dentist in Austin". This guide explains what local SEO and map SEO services include, how the local pack is ranked and what results to expect. For plans and prices, see our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
+
+### Key facts
+Who it is for: businesses that serve customers in one or more cities. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: Google Business Profile optimization, service and area pages, reviews, citations and local links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### How Google ranks the local pack
 Google ranks local results on three factors: relevance (how well your profile and site match the search), distance (how close you are to the searcher) and prominence (reviews, links, mentions and overall reputation). You cannot change distance, so local SEO works on relevance and prominence. Comparing agencies? See who is the best local SEO company (https://www.rankempire.us/blog/who-is-the-best-local-seo-company/) for what to check.
@@ -715,6 +736,9 @@ A: National SEO targets competitive, non-local searches across an entire country
 
 National SEO services help brands that sell everywhere rank for competitive, non-local searches across the United States. Unlike local SEO, proximity does not decide these results; authority, content depth and technical strength do. A national SEO agency has to build all three at once.
 
+### Key facts
+Who it is for: brands that sell across the whole United States. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: keyword strategy, content at scale, digital PR and technical SEO. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### What our national SEO services include
 Competitive keyword strategy mapped to pages, a technical foundation that scales to thousands of URLs, content that covers each topic in more depth than the current top results, digital PR and link building (https://www.rankempire.us/link-building/) for national authority, and answer engine and AI search optimization so the brand is cited in AI Overviews and assistants.
 
@@ -801,6 +825,9 @@ A: A RankEmpire SEO audit covers technical health (crawling, indexing, speed, st
 
 A professional SEO audit is a structured review of everything that affects how your website ranks: technical health, content, links, local signals, AI search readiness and competitors. The output that matters is a prioritized plan, not a list of warnings.
 
+### Key facts
+Who it is for: site owners who want to know exactly what is holding rankings back. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; the first audit is free. What is included: technical, on-page, content, Google Business Profile and competitor review, with fixes ranked by impact. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### What our professional SEO audit covers
 Crawling, indexing and Search Console coverage; site speed and Core Web Vitals; structured data; site architecture and internal links; content gaps and cannibalization against your target keywords; backlink profile and toxic link risk; Google Business Profile and citations for local businesses; and visibility in AI Overviews and assistants.
 
@@ -817,6 +844,9 @@ Q: What kind of SEO company is RankEmpire?
 A: RankEmpire is a US-focused SEO company for local businesses, e-commerce brands and SaaS companies, led personally by founder Gaurav Kapoor. Every account gets one senior strategist, a free audit, a 90-day roadmap, month-to-month plans after onboarding, plain-English reporting and results published from Google Search Console rather than mockups.
 
 An SEO company improves how often your business appears in Google, Google Maps and AI answers for the searches your customers make, then turns that visibility into calls, leads and sales. This guide explains what an SEO company actually does, how it differs from an SEO agency or consultant, how to find a good one near you or remotely, and what it should cost.
+
+### Key facts
+Who it is for: local, e-commerce and SaaS businesses choosing an SEO company. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audit, strategy, technical fixes, content, links, local SEO and AI search optimization in one program. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### What does an SEO company do?
 A good SEO company fixes the technical health of your site, maps every important search to one page, improves or writes those pages, optimizes your Google Business Profile (https://www.rankempire.us/google-business-profile-seo/), earns links and mentions from other sites, and reports results from Google Search Console. Work runs in a fixed order: audit, foundations, then content and authority. Our guide to what an SEO company does (https://www.rankempire.us/blog/what-does-an-seo-company-do/) covers each service, the first 90 days and the red flags to avoid.
@@ -843,6 +873,9 @@ Q: When does SEO consulting make sense?
 A: SEO consulting fits teams that have in-house capacity but need expert direction: strategy sessions, audits, migration and redesign planning, training for writers and developers, and an advisor on call. Instead of doing the work for you, RankEmpire sets the plan, reviews what your team ships and corrects course monthly.
 
 SEO consulting is for teams that can do the work but want expert direction: a marketing manager, a developer, an in-house content writer, or a founder who wants a second opinion before spending on an agency. A good SEO consultant sets the strategy, reviews what your team ships and catches problems before they cost rankings.
+
+### Key facts
+Who it is for: in-house teams and founders who need senior direction rather than a full agency. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audits, strategy, migrations, team training and monthly advisory calls with the founder. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Who your SEO consultant is
 RankEmpire's SEO consulting is led by founder Gaurav Kapoor, an SEO strategist with 12+ years in search who works on every account himself: the audit, the 90-day roadmap and the monthly call. You speak to the person doing the analysis, not an account manager passing notes along. See his profile on our team (https://www.rankempire.us/our-team/) page, the verified client results (https://www.rankempire.us/case-studies/) we publish from Search Console, and our SEO audit (https://www.rankempire.us/seo-audit/) if you want to start with a one-off review.
@@ -1736,6 +1769,9 @@ URL: https://www.rankempire.us/seo-packages/
 
 RankEmpire's SEO packages are monthly plans for local businesses, e-commerce stores and SaaS companies. Every plan includes onboarding, a 90-day roadmap, a dedicated strategist and monthly reporting, with month-to-month terms after onboarding. This guide explains how to choose between them.
 
+### Key facts
+Who it is for: small businesses comparing monthly SEO plans. Price: Local plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: clear monthly deliverables, reporting and no long-term contract. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### Local SEO packages
 For service businesses, clinics and multi-location brands that depend on calls and visits: Starter at $599 a month for one location, Pro at $1,199 for up to three locations and Multi-location at $2,199 for four or more. See local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
 
@@ -1792,6 +1828,9 @@ Q: What SEO services does RankEmpire offer?
 A: RankEmpire offers local SEO, e-commerce SEO, SaaS and B2B SEO, technical SEO, SEO audits, Google Business Profile optimization, content SEO, link building, keyword research, competitor analysis, national, enterprise and international SEO, plus answer engine (AEO) and generative engine (GEO) optimization for AI search. Every plan includes an audit, a 90-day roadmap and monthly reporting.
 
 SEO ranking services are only worth paying for if the rankings bring customers. Our services are organized around the searches that produce calls, leads and sales for your business, measured in Search Console and in your revenue, not in vanity keyword counts.
+
+### Key facts
+Who it is for: US businesses that want more calls, leads and sales from Google and AI search. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: technical SEO, on-page and content work, local SEO, link building, AEO and GEO, with monthly Search Console reporting. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### What is a search engine ranking service?
 A search engine ranking service improves where your website appears in Google and Bing for the searches your customers use, and turns those rankings into calls, leads and sales. Good ranking services fix technical problems first, then build the pages, content, Google Business Profile and links that earn higher positions, and report the results from Google Search Console every month. Be wary of any service that guarantees a number one position: Google does not sell rankings. See how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/), how to tell if SEO is working (https://www.rankempire.us/blog/how-to-tell-if-seo-is-working/) and our free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/) to check where you rank today.
@@ -2011,6 +2050,9 @@ Q: What is technical SEO?
 A: Technical SEO makes sure search engines can crawl, render, index and quickly load a website. It covers crawl budget, indexation control, canonicals and duplicates, Core Web Vitals, structured data, JavaScript rendering, site architecture and migrations. RankEmpire starts every program with a technical audit because the foundation decides what content and links can achieve.
 
 Technical SEO makes sure search engines can crawl, render, understand and index your site, and that pages load fast on mobile. If the technical foundation is broken, content and links cannot do their job. This guide explains what technical SEO services cover and what to fix first.
+
+### Key facts
+Who it is for: sites with crawling, indexing, speed or migration problems. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: crawl and index fixes, Core Web Vitals, structured data, site architecture and migrations. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Crawling and indexing
 Robots.txt rules, XML sitemaps, canonical tags, noindex tags, redirects and internal links decide which pages search engines find and index. Test crawl rules with our robots.txt checker (https://www.rankempire.us/seo-tools/robots-txt-checker/) and sitemaps with the sitemap checker (https://www.rankempire.us/seo-tools/sitemap-checker/).
@@ -2482,6 +2524,9 @@ A: SEO services for small business make a local or owner-run company show up whe
 
 Small businesses get the most from SEO by doing a few things well, in the right order. This is the order we use and what each step changes.
 
+### Key facts
+Who it is for: owner-run and local businesses with one to three locations. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: Google Business Profile, service and area pages, reviews, citations, technical fixes and lead tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### Start with the Google Business Profile
 For most small businesses the profile drives more calls than the website. Choose the most specific primary category, list every service, set accurate hours and service areas, add real photos and post every week. Our Google Business Profile checklist (https://www.rankempire.us/blog/google-business-profile-optimization-checklist/) covers every field.
 
@@ -2504,6 +2549,9 @@ Q: What does a Shopify SEO expert do?
 A: A Shopify SEO expert makes a Shopify store rank for the searches its buyers use: collection pages that target category searches, unique product pages, clean canonicals for Shopify's duplicate product URLs, a fast theme, product schema for rich results and buying guides that earn links, measured in organic orders. RankEmpire's ecommerce plans start at $799 a month, month to month after onboarding.
 
 Shopify gives stores a solid base, but a few platform habits hold most stores back. This is the order we fix them in.
+
+### Key facts
+Who it is for: Shopify and Shopify Plus stores. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: collection and product pages, duplicate URL fixes, theme speed, product schema and content. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Make collection pages worth ranking
 Collections usually match the searches with the most buyers, such as "men's trail running shoes". Add a short, useful introduction, clear filters and FAQs, and link related collections. A collection with no text rarely beats a marketplace.
@@ -2528,6 +2576,9 @@ A: Local citation building lists your business name, address and phone number co
 
 Citation work pays off when it is done in the right order. This is the order we use for every local business.
 
+### Key facts
+Who it is for: local businesses with wrong, missing or duplicate listings. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: citation audit, core listings, NAP cleanup, industry and city directories and duplicate removal. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
 ### Agree one exact version of your details
 Pick one business name, address format and phone number, matching your website and Google Business Profile, and use it everywhere. Small differences such as Suite vs Ste matter less than wrong numbers or old addresses.
 
@@ -2544,6 +2595,82 @@ After the core, add the directories for your trade and your city, such as profes
 Citations support rankings, but reviews, service pages and the profile itself do most of the work. See our local SEO checklist (https://www.rankempire.us/blog/local-seo-checklist/), the 90-day local SEO roadmap (https://www.rankempire.us/blog/local-seo-90-day-roadmap/) and our local SEO services (https://www.rankempire.us/local-seo/).
 
 # Blog posts
+
+## How to Show Up in Google AI Overviews: 7 Steps
+URL: https://www.rankempire.us/blog/how-to-show-up-in-google-ai-overviews/
+Updated: 2026-11-29
+
+Google AI Overviews are the AI-written summaries that appear at the top of many Google results, with links to the pages they draw on. There is no form to apply for and no special markup that gets you in. Pages that show up are pages Google already ranks and trusts, written so a short passage can answer the question on its own.
+
+### How do you show up in Google AI Overviews?
+
+To show up in Google AI Overviews, your page must be indexed and eligible to show a snippet, rank well for the question, and answer it clearly in a short passage near the top. Google says there are no extra requirements beyond normal SEO best practices, so crawlable pages, direct answers, helpful detail and a trusted brand are what earn the links.
+
+### What Google says about AI Overviews
+
+Google's guidance for site owners on AI features is short and worth knowing:
+
+| Question | What Google says |
+| --- | --- |
+| Is there special markup for AI Overviews? | No. There are no additional requirements and no special schema to appear |
+| Which pages can be linked? | Pages that are indexed and eligible to be shown in Google Search with a snippet |
+| Does normal SEO still apply? | Yes. The same SEO best practices apply to AI features as to classic results |
+| Can I control it? | The same snippet controls apply, such as nosnippet and max-snippet, but they also limit how your page appears in normal results |
+| Where do I see the traffic? | Clicks and impressions from AI features are counted in the Search Console Performance report, in the Web search type |
+
+### The 7 steps
+
+1. **Make sure the page is indexed.** Check it in Search Console with URL Inspection. A page Google has not indexed cannot be linked in an AI Overview.
+2. **Do not block snippets.** Avoid nosnippet or a very low max-snippet on pages you want cited, because AI Overviews quote short passages.
+3. **Rank for the question first.** AI Overviews tend to link pages that already rank well for the query and related questions. Fix technical issues, build the page around one main question and earn relevant links.
+4. **Answer in the first 40 to 60 words.** Use the question as a heading and answer it directly, then add detail. A passage that answers the question on its own is easy to quote.
+5. **Add the detail people ask next.** Cover the follow-up questions from People Also Ask on the same page, with a table for prices or comparisons and numbered steps for how-to answers.
+6. **Show who is behind the page.** A named author or reviewer, clear business details, and consistent information across your site and profiles help Google trust the source.
+7. **Keep it current.** Update facts, prices and dates when they change. Outdated pages lose rankings and citations.
+
+Our answer engine optimization (https://www.rankempire.us/aeo/) service is built around steps 4 and 5, and our generative engine optimization (https://www.rankempire.us/geo/) service covers the brand and trust side.
+
+### What does not help
+
+- **"AI Overview schema" or hidden text.** Google says no special markup is needed, and hidden text breaks its spam policies.
+- **Writing for the AI instead of the reader.** Pages written for people, with clear answers and real detail, are the ones Google surfaces.
+- **Blocking Google's crawler to protect content.** A blocked page cannot be shown or cited at all.
+
+### How to track it
+
+Search Console counts AI Overview clicks and impressions inside the normal Web search data, so watch impressions and positions for the questions you target. To check whether your page is linked, search those questions in a private window and note which sources the AI Overview cites. Our free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/) helps you track where the page ranks in the normal results underneath.
+
+### Where this fits
+
+AI Overviews are one of several AI surfaces. To be named in ChatGPT as well, read how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/), and see AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) for how the three fit together.
+
+### Sources
+
+- Google Search Central: AI features and your website (https://developers.google.com/search/docs/appearance/ai-features)
+- Google Search Central: Control your snippets in search results (https://developers.google.com/search/docs/appearance/snippet)
+
+### FAQ
+
+#### Can I pay to appear in Google AI Overviews?
+
+No. Organic links in AI Overviews cannot be bought. They come from pages Google indexes, ranks and trusts.
+
+#### Do I need special schema to show up in AI Overviews?
+
+No. Google says there are no additional requirements. Structured data still helps Google understand your page, but it is not a ticket into AI Overviews.
+
+#### How long does it take to show up in AI Overviews?
+
+It depends on how well the page already ranks. An indexed page that ranks on page one and answers the question directly can be linked within weeks; a new page has to earn rankings first.
+
+#### Do AI Overviews reduce clicks to my site?
+
+They can reduce clicks for simple questions that the summary answers fully. Being one of the linked sources keeps your brand visible and still earns clicks from people who want detail.
+
+#### How do I know if my page appears in an AI Overview?
+
+Search the question in a private window and check the linked sources. Search Console includes AI Overview clicks and impressions in its Web search data but does not report them separately.
+
 
 ## Best Generative Engine Optimization Tools for Tracking AI Visibility
 URL: https://www.rankempire.us/blog/best-generative-engine-optimization-tools/
