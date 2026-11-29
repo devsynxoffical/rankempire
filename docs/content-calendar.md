@@ -28,7 +28,7 @@ Volumes and KD are Semrush US figures from the owner's 23-24 Nov keyword reports
 | Day | Date | Title (working) | Main keyword | Vol | KD | Money page linked | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 29 Nov | How to Show Up in Google AI Overviews | how to show up in ai overviews | 140 | 50 | /aeo/, /geo/ | Published |
-| 2 | 30 Nov | AI Search Optimization: A Practical Guide | ai search optimization | 4,400 | 23 | /geo/ | Planned |
+| 2 | 30 Nov | AI Search Optimization: A Practical Guide | ai search optimization | 4,400 | 23 | /geo/ | Published |
 | 3 | 1 Dec | What Is LLM SEO? How to Get Cited by AI Models | llm seo | 1,900 | 34 | /geo/ | Planned |
 | 4 | 2 Dec | How to Check Keyword Rankings for Free | check keyword rankings free | - | - | /seo-tools/keyword-rank-checker/ | Planned |
 | 5 | 3 Dec | What Does an SEO Consultant Do? | what does an seo consultant do | - | - | /seo-consulting/ | Planned |

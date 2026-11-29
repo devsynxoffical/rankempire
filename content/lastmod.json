@@ -98,10 +98,10 @@
  "seo-for-veterinarians": "2026-11-26",
  "seo-for-wedding-planners": "2026-11-17",
  "seo-for-yoga-studios": "2026-11-26",
- "seo-packages/ecommerce-seo": "2026-11-16",
+ "seo-packages/ecommerce-seo": "2026-11-29",
  "seo-packages": "2026-11-29",
- "seo-packages/local-seo": "2026-11-16",
- "seo-packages/saas-seo": "2026-11-16",
+ "seo-packages/local-seo": "2026-11-29",
+ "seo-packages/saas-seo": "2026-11-29",
  "seo-services": "2026-11-29",
  "seo-tools/backlink-checker": "2026-11-26",
  "seo-tools": "2026-11-26",
@@ -151,5 +151,6 @@
  "local-citation-building": "2026-11-29",
  "blog/how-to-rank-in-chatgpt": "2026-11-24",
  "blog/best-generative-engine-optimization-tools": "2026-11-24",
- "blog/how-to-show-up-in-google-ai-overviews": "2026-11-29"
+ "blog/how-to-show-up-in-google-ai-overviews": "2026-11-29",
+ "blog/ai-search-optimization": "2026-11-29"
 }

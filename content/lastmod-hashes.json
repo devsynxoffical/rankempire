@@ -76,7 +76,7 @@
   "date": "2026-11-14"
  },
  "geo": {
-  "hash": "2e67df1f7f1e",
+  "hash": "7c12046357ab",
   "date": "2026-11-29"
  },
  "google-business-profile-seo": {
@@ -412,7 +412,7 @@
   "date": "2026-11-13"
  },
  "seo-services": {
-  "hash": "395e83713e94",
+  "hash": "9bc6b32afdf2",
   "date": "2026-11-29"
  },
  "seo-tools/backlink-checker": {
@@ -608,6 +608,10 @@
   "date": "2026-11-24"
  },
  "blog/how-to-show-up-in-google-ai-overviews": {
+  "hash": "68567fedebf6",
+  "date": "2026-11-29"
+ },
+ "blog/ai-search-optimization": {
   "hash": "68567fedebf6",
   "date": "2026-11-29"
  }

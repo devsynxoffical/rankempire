@@ -13,6 +13,10 @@ Running record of SEO, AEO and GEO work on www.rankempire.us: what was done, the
 | Indexed pages | 131 of 131 |
 | GA4 | Installed 2026-11-10 (G-LJCCYX956M); data starts from this date |
 
+## 2026-11-30 (12-hour run, 1:17 AM PKT)
+
+Day 2 post live: AI Search Optimization: A Practical Guide (/blog/ai-search-optimization/), linked from /geo/ and /seo-services/. Tracking still blocked: .secrets missing. IndexNow submitted.
+
 ## 2026-11-29 (owner request: 7-day rule lifted; daily blog plan; landing pages; AEO and GEO)
 
 - Daily blog and indexing plan: docs/content-calendar.md (30 posts, one a day, routine for publishing and indexing).
