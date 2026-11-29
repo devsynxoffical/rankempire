@@ -86,6 +86,10 @@
     "intro": "SEO consulting is for teams that can do the work but want expert direction: a marketing manager, a developer, an in-house content writer, or a founder who wants a second opinion before spending on an agency. A good SEO consultant sets the strategy, reviews what your team ships and catches problems before they cost rankings.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: in-house teams and founders who need senior direction rather than a full agency. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audits, strategy, migrations, team training and monthly advisory calls with the founder. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "Who your SEO consultant is",
         "p": "RankEmpire's SEO consulting is led by founder Gaurav Kapoor, an SEO strategist with 12+ years in search who works on every account himself: the audit, the 90-day roadmap and the monthly call. You speak to the person doing the analysis, not an account manager passing notes along. See his profile on [our team](/our-team/) page, the [verified client results](/case-studies/) we publish from Search Console, and our [SEO audit](/seo-audit/) if you want to start with a one-off review."
       },
@@ -278,6 +282,10 @@
     "intro": "A professional SEO audit is a structured review of everything that affects how your website ranks: technical health, content, links, local signals, AI search readiness and competitors. The output that matters is a prioritized plan, not a list of warnings.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: site owners who want to know exactly what is holding rankings back. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; the first audit is free. What is included: technical, on-page, content, Google Business Profile and competitor review, with fixes ranked by impact. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "What our professional SEO audit covers",
         "p": "Crawling, indexing and Search Console coverage; site speed and Core Web Vitals; structured data; site architecture and internal links; content gaps and cannibalization against your target keywords; backlink profile and toxic link risk; Google Business Profile and citations for local businesses; and visibility in AI Overviews and assistants."
       },
@@ -295,6 +303,10 @@
     "title": "SEO ranking services: how we move rankings that turn into revenue",
     "intro": "SEO ranking services are only worth paying for if the rankings bring customers. Our services are organized around the searches that produce calls, leads and sales for your business, measured in Search Console and in your revenue, not in vanity keyword counts.",
     "sections": [
+      {
+        "h": "Key facts",
+        "p": "Who it is for: US businesses that want more calls, leads and sales from Google and AI search. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: technical SEO, on-page and content work, local SEO, link building, AEO and GEO, with monthly Search Console reporting. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
       {
         "h": "What is a search engine ranking service?",
         "p": "A search engine ranking service improves where your website appears in Google and Bing for the searches your customers use, and turns those rankings into calls, leads and sales. Good ranking services fix technical problems first, then build the pages, content, Google Business Profile and links that earn higher positions, and report the results from Google Search Console every month. Be wary of any service that guarantees a number one position: Google does not sell rankings. See [how much SEO costs](/blog/how-much-does-seo-cost/), [how to tell if SEO is working](/blog/how-to-tell-if-seo-is-working/) and our free [keyword rank checker](/seo-tools/keyword-rank-checker/) to check where you rank today."
@@ -466,6 +478,10 @@
     "intro": "National SEO services help brands that sell everywhere rank for competitive, non-local searches across the United States. Unlike local SEO, proximity does not decide these results; authority, content depth and technical strength do. A national SEO agency has to build all three at once.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: brands that sell across the whole United States. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: keyword strategy, content at scale, digital PR and technical SEO. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "What our national SEO services include",
         "p": "Competitive keyword strategy mapped to pages, a technical foundation that scales to thousands of URLs, content that covers each topic in more depth than the current top results, digital PR and [link building](/link-building/) for national authority, and answer engine and AI search optimization so the brand is cited in AI Overviews and assistants."
       },
@@ -538,8 +554,12 @@
     "intro": "Answer engine optimization (AEO) is the practice of structuring pages so search engines, voice assistants and AI answer boxes can lift a direct answer from them. It focuses on the passage rather than the page: a real question as the heading, a complete answer in the first two sentences, and schema that labels what each block is.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: brands that want to be the direct answer in featured snippets, People Also Ask and AI Overviews. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; AEO is included in every plan. What is included: question research, answer-first page sections, tables and steps, FAQ schema and snippet tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "How to optimize for answer engines in 2026",
-        "p": "1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our [AEO vs GEO vs SEO](/blog/aeo-vs-geo-vs-seo/) guide, and [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants."
+        "p": "1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our [AEO vs GEO vs SEO](/blog/aeo-vs-geo-vs-seo/) guide, and [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants. For Google specifically, see [how to show up in Google AI Overviews](/blog/how-to-show-up-in-google-ai-overviews/)."
       },
       {
         "h": "How to optimize for answer engines in 2026",
@@ -1498,6 +1518,10 @@
     "intro": "An SEO company improves how often your business appears in Google, Google Maps and AI answers for the searches your customers make, then turns that visibility into calls, leads and sales. This guide explains what an SEO company actually does, how it differs from an SEO agency or consultant, how to find a good one near you or remotely, and what it should cost.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: local, e-commerce and SaaS businesses choosing an SEO company. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audit, strategy, technical fixes, content, links, local SEO and AI search optimization in one program. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "What does an SEO company do?",
         "p": "A good SEO company fixes the technical health of your site, maps every important search to one page, improves or writes those pages, optimizes your [Google Business Profile](/google-business-profile-seo/), earns links and mentions from other sites, and reports results from Google Search Console. Work runs in a fixed order: audit, foundations, then content and authority. Our guide to [what an SEO company does](/blog/what-does-an-seo-company-do/) covers each service, the first 90 days and the red flags to avoid."
       },
@@ -1527,6 +1551,10 @@
     "title": "Local SEO services: how to rank in Google Maps and the local pack",
     "intro": "Local SEO is the work that puts a business in the Google Maps results and the local pack, the three map listings shown for searches like \"plumber near me\" or \"dentist in Austin\". This guide explains what local SEO and map SEO services include, how the local pack is ranked and what results to expect. For plans and prices, see our [local SEO packages](/seo-packages/local-seo/).",
     "sections": [
+      {
+        "h": "Key facts",
+        "p": "Who it is for: businesses that serve customers in one or more cities. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: Google Business Profile optimization, service and area pages, reviews, citations and local links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
       {
         "h": "How Google ranks the local pack",
         "p": "Google ranks local results on three factors: relevance (how well your profile and site match the search), distance (how close you are to the searcher) and prominence (reviews, links, mentions and overall reputation). You cannot change distance, so local SEO works on relevance and prominence. Comparing agencies? See [who is the best local SEO company](/blog/who-is-the-best-local-seo-company/) for what to check."
@@ -1620,6 +1648,10 @@
     "intro": "Technical SEO makes sure search engines can crawl, render, understand and index your site, and that pages load fast on mobile. If the technical foundation is broken, content and links cannot do their job. This guide explains what technical SEO services cover and what to fix first.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: sites with crawling, indexing, speed or migration problems. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: crawl and index fixes, Core Web Vitals, structured data, site architecture and migrations. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "Crawling and indexing",
         "p": "Robots.txt rules, XML sitemaps, canonical tags, noindex tags, redirects and internal links decide which pages search engines find and index. Test crawl rules with our [robots.txt checker](/seo-tools/robots-txt-checker/) and sitemaps with the [sitemap checker](/seo-tools/sitemap-checker/)."
       },
@@ -1645,6 +1677,10 @@
     "title": "Link building services: how to earn backlinks that move rankings",
     "intro": "Links from other websites remain one of the strongest signals Google uses to judge authority. White hat link building earns those links with content, relationships and digital PR instead of buying them. This guide explains what link building services include and how to judge the quality of a backlink.",
     "sections": [
+      {
+        "h": "Key facts",
+        "p": "Who it is for: sites that need authority to compete. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: relevant editorial links, digital PR and local links, with no paid link schemes. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
       {
         "h": "What makes a good backlink",
         "p": "A good backlink comes from a real site relevant to your industry or location, sits inside content people read, and is earned rather than paid for. One link from a local newspaper or industry association is worth more than hundreds from unrelated directories. Check a link profile with our [backlink checker](/seo-tools/backlink-checker/)."
@@ -1672,8 +1708,12 @@
     "intro": "Generative engine optimization (GEO) is the work of making a brand easy for AI systems to find, understand, trust and cite when they write answers. ChatGPT, Perplexity, Gemini and Google AI Overviews read several sources and combine them; GEO makes sure your business is one of those sources. No one can guarantee a citation, but these practices make one far more likely.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: brands that want to be named and cited by ChatGPT, Perplexity, Gemini and Google AI Mode. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; GEO is included in every plan. What is included: AI crawler access, quotable facts, entity and schema work, brand mentions and prompt tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "Generative engine optimization best practices: a checklist",
-        "p": "1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) and [the best GEO tools](/blog/best-generative-engine-optimization-tools/) for the details."
+        "p": "1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) and [the best GEO tools](/blog/best-generative-engine-optimization-tools/) for the details. For Google specifically, see [how to show up in Google AI Overviews](/blog/how-to-show-up-in-google-ai-overviews/)."
       },
       {
         "h": "LLM SEO and generative engine optimization",
@@ -1721,6 +1761,10 @@
     "title": "Content SEO: how to write pages that rank and convert",
     "intro": "Content SEO is the planning, writing and updating of pages so they match what people search, answer it better than competing pages and lead readers to act. This guide covers how we plan and produce content that earns rankings, featured snippets and AI citations.",
     "sections": [
+      {
+        "h": "Key facts",
+        "p": "Who it is for: businesses that need pages and articles that rank and convert. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: search intent research, content briefs, writing, updates and internal links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
       {
         "h": "Start with search intent",
         "p": "Every page targets one intent: a service page for people ready to hire, a guide for people researching, a comparison for people choosing. Map each keyword to one page with [keyword research](/keyword-research/) so pages do not compete with each other."
@@ -1826,6 +1870,10 @@
     "intro": "Your Google Business Profile is often the first thing a local customer sees, and for many searches it decides who gets the call. This guide explains how Google Business Profile optimization works, what to fix first and how to keep the profile ranking.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: businesses that want to rank in the Google Maps pack. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and service setup, photos, posts, Q&A, reviews and grid-based rank tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "Choose the right primary category",
         "p": "The primary category is the strongest relevance signal on the profile. Pick the most specific category for your main revenue service, then add secondary categories only for work you actually do. A wrong primary category can keep you out of the map pack for your core searches."
       },
@@ -1851,6 +1899,10 @@
     "title": "Ecommerce SEO: how online stores grow organic revenue",
     "intro": "Ecommerce SEO helps online stores rank category and product pages for the searches shoppers make before they buy. Stores face problems service sites rarely do: thousands of similar pages, faceted navigation, out-of-stock products and thin descriptions. This guide covers how we approach them.",
     "sections": [
+      {
+        "h": "Key facts",
+        "p": "Who it is for: online stores that want more organic revenue. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and product page optimization, technical fixes, product schema, content and links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
       {
         "h": "Category pages carry the most demand",
         "p": "Category searches such as \"women's running shoes\" usually have the most commercial volume. Give each priority category a unique introduction, helpful filters, internal links to subcategories and FAQs that answer buying questions."
@@ -2007,6 +2059,10 @@
     "title": "SEO packages and pricing: how to choose the right plan",
     "intro": "RankEmpire's SEO packages are monthly plans for local businesses, e-commerce stores and SaaS companies. Every plan includes onboarding, a 90-day roadmap, a dedicated strategist and monthly reporting, with month-to-month terms after onboarding. This guide explains how to choose between them.",
     "sections": [
+      {
+        "h": "Key facts",
+        "p": "Who it is for: small businesses comparing monthly SEO plans. Price: Local plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: clear monthly deliverables, reporting and no long-term contract. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
       {
         "h": "Local SEO packages",
         "p": "For service businesses, clinics and multi-location brands that depend on calls and visits: Starter at $599 a month for one location, Pro at $1,199 for up to three locations and Multi-location at $2,199 for four or more. See [local SEO packages](/seo-packages/local-seo/)."
@@ -2774,6 +2830,10 @@
     "intro": "Small businesses get the most from SEO by doing a few things well, in the right order. This is the order we use and what each step changes.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: owner-run and local businesses with one to three locations. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: Google Business Profile, service and area pages, reviews, citations, technical fixes and lead tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "Start with the Google Business Profile",
         "p": "For most small businesses the profile drives more calls than the website. Choose the most specific primary category, list every service, set accurate hours and service areas, add real photos and post every week. Our [Google Business Profile checklist](/blog/google-business-profile-optimization-checklist/) covers every field."
       },
@@ -2830,6 +2890,10 @@
     "intro": "Shopify gives stores a solid base, but a few platform habits hold most stores back. This is the order we fix them in.",
     "sections": [
       {
+        "h": "Key facts",
+        "p": "Who it is for: Shopify and Shopify Plus stores. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: collection and product pages, duplicate URL fixes, theme speed, product schema and content. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
+      {
         "h": "Make collection pages worth ranking",
         "p": "Collections usually match the searches with the most buyers, such as \"men's trail running shoes\". Add a short, useful introduction, clear filters and FAQs, and link related collections. A collection with no text rarely beats a marketplace."
       },
@@ -2855,6 +2919,10 @@
     "title": "Local citations: what to fix first",
     "intro": "Citation work pays off when it is done in the right order. This is the order we use for every local business.",
     "sections": [
+      {
+        "h": "Key facts",
+        "p": "Who it is for: local businesses with wrong, missing or duplicate listings. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: citation audit, core listings, NAP cleanup, industry and city directories and duplicate removal. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page."
+      },
       {
         "h": "Agree one exact version of your details",
         "p": "Pick one business name, address format and phone number, matching your website and Google Business Profile, and use it everywhere. Small differences such as Suite vs Ste matter less than wrong numbers or old addresses."

@@ -77,7 +77,7 @@ export default function Alt() {
                     {"Live ranking dashboard"}
                   </td>
                   <td className="n">
-                    {"—"}
+                    {"No"}
                   </td>
                   <td className="y">
                     {"✓"}
@@ -91,7 +91,7 @@ export default function Alt() {
                     {"Technical SEO fixes"}
                   </td>
                   <td className="n">
-                    {"—"}
+                    {"No"}
                   </td>
                   <td className="y">
                     {"✓"}
@@ -105,7 +105,7 @@ export default function Alt() {
                     {"Link building"}
                   </td>
                   <td className="n">
-                    {"—"}
+                    {"No"}
                   </td>
                   <td className="y">
                     {"✓"}
@@ -119,10 +119,10 @@ export default function Alt() {
                     {"Digital PR campaigns"}
                   </td>
                   <td className="n">
-                    {"—"}
+                    {"No"}
                   </td>
                   <td className="n">
-                    {"—"}
+                    {"No"}
                   </td>
                   <td className="y">
                     {"✓"}
@@ -133,10 +133,10 @@ export default function Alt() {
                     {"Dedicated senior strategist"}
                   </td>
                   <td className="n">
-                    {"—"}
+                    {"No"}
                   </td>
                   <td className="n">
-                    {"—"}
+                    {"No"}
                   </td>
                   <td className="y">
                     {"✓"}

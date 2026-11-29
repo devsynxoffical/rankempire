@@ -8,7 +8,7 @@ import './globals.css';
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.rankempire.us'),
   title: {
-    default: 'RankEmpire — SEO, AEO & GEO Agency | Rank #1 on Google & AI',
+    default: 'RankEmpire: SEO, AEO and GEO Agency for Google and AI',
     template: '%s | RankEmpire',
   },
   description:
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://www.rankempire.us',
     siteName: 'RankEmpire',
-    title: 'RankEmpire — SEO, AEO & GEO Agency | Rank #1 on Google & AI',
+    title: 'RankEmpire: SEO, AEO and GEO Agency for Google and AI',
     description:
       'RankEmpire delivers data-driven SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) to dominate Google search, AI Overviews, Perplexity, and ChatGPT.',
     images: [
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'RankEmpire — SEO, AEO & GEO Agency | Rank #1 on Google & AI',
+    title: 'RankEmpire: SEO, AEO and GEO Agency for Google and AI',
     description:
       'RankEmpire delivers data-driven SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) to dominate Google search, AI Overviews, Perplexity, and ChatGPT.',
     images: ['https://www.rankempire.us/img/team.webp'],

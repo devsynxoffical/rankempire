@@ -13,6 +13,14 @@ Running record of SEO, AEO and GEO work on www.rankempire.us: what was done, the
 | Indexed pages | 131 of 131 |
 | GA4 | Installed 2026-11-10 (G-LJCCYX956M); data starts from this date |
 
+## 2026-11-29 (owner request: 7-day rule lifted; daily blog plan; landing pages; AEO and GEO)
+
+- Daily blog and indexing plan: docs/content-calendar.md (30 posts, one a day, routine for publishing and indexing).
+- Day 1 post live: How to Show Up in Google AI Overviews.
+- Key facts block on 17 landing pages for AEO/GEO quotability.
+- Em dashes removed from package comparison tables and the default site title.
+- Search Console and Bing keys still missing; indexing via IndexNow only until they are re-provided.
+
 ## 2026-11-29 (12-hour run, 1:17 PM PKT)
 
 Monitoring still blocked: .secrets not re-provided (sixth run without Search Console and Bing access). Live site checked: pages load (200). No SEO changes.

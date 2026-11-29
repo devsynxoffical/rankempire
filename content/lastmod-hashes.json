@@ -4,8 +4,8 @@
   "date": ""
  },
  "aeo": {
-  "hash": "456e928f853e",
-  "date": "2026-11-24"
+  "hash": "46184b96e5d6",
+  "date": "2026-11-29"
  },
  "b2b-seo": {
   "hash": "34b9ff81eaf9",
@@ -64,24 +64,24 @@
   "date": ""
  },
  "content-seo": {
-  "hash": "55537a50cb9f",
-  "date": "2026-11-11"
+  "hash": "cf1b54861e6f",
+  "date": "2026-11-29"
  },
  "ecommerce-seo": {
-  "hash": "5c24137edc77",
-  "date": "2026-11-12"
+  "hash": "563fe3750a06",
+  "date": "2026-11-29"
  },
  "enterprise-seo": {
   "hash": "4bc83df4a3da",
   "date": "2026-11-14"
  },
  "geo": {
-  "hash": "8a018ff17b9f",
-  "date": "2026-11-24"
+  "hash": "2e67df1f7f1e",
+  "date": "2026-11-29"
  },
  "google-business-profile-seo": {
-  "hash": "9013f75b369e",
-  "date": "2026-11-12"
+  "hash": "62acc5f9871d",
+  "date": "2026-11-29"
  },
  "": {
   "hash": "68567fedebf6",
@@ -100,12 +100,12 @@
   "date": "2026-11-11"
  },
  "link-building": {
-  "hash": "6738aed42931",
-  "date": "2026-11-11"
+  "hash": "18f6aaee5937",
+  "date": "2026-11-29"
  },
  "local-seo": {
-  "hash": "186664d0f248",
-  "date": "2026-11-23"
+  "hash": "c785e99cf4e1",
+  "date": "2026-11-29"
  },
  "locations/atlanta": {
   "hash": "975d44267810",
@@ -180,8 +180,8 @@
   "date": ""
  },
  "national-seo": {
-  "hash": "80ce21ce13ec",
-  "date": "2026-11-23"
+  "hash": "d46a12cfb338",
+  "date": "2026-11-29"
  },
  "off-page-seo": {
   "hash": "b41e309d5bc1",
@@ -204,16 +204,16 @@
   "date": "2026-11-12"
  },
  "seo-audit": {
-  "hash": "d7dd571487eb",
-  "date": "2026-11-18"
+  "hash": "d0d5f0300a2b",
+  "date": "2026-11-29"
  },
  "seo-company": {
-  "hash": "c42cc5cd8ac5",
-  "date": "2026-11-23"
+  "hash": "737c2762efa0",
+  "date": "2026-11-29"
  },
  "seo-consulting": {
-  "hash": "fa71f13a8cea",
-  "date": "2026-11-24"
+  "hash": "fd47e8f19ee4",
+  "date": "2026-11-29"
  },
  "seo-for-accountants": {
   "hash": "a8dde19d1483",
@@ -400,8 +400,8 @@
   "date": "2026-11-11"
  },
  "seo-packages": {
-  "hash": "924727ef75c6",
-  "date": "2026-11-19"
+  "hash": "0bd771489edc",
+  "date": "2026-11-29"
  },
  "seo-packages/local-seo": {
   "hash": "fcb420e33b5e",
@@ -412,8 +412,8 @@
   "date": "2026-11-13"
  },
  "seo-services": {
-  "hash": "f4ccf5094d28",
-  "date": "2026-11-26"
+  "hash": "395e83713e94",
+  "date": "2026-11-29"
  },
  "seo-tools/backlink-checker": {
   "hash": "df16fcfbed6f",
@@ -464,8 +464,8 @@
   "date": "2026-11-23"
  },
  "technical-seo": {
-  "hash": "1f3c229cb75b",
-  "date": "2026-11-11"
+  "hash": "4aa2401d62cc",
+  "date": "2026-11-29"
  },
  "terms": {
   "hash": "68567fedebf6",
@@ -588,16 +588,16 @@
   "date": "2026-11-26"
  },
  "small-business-seo": {
-  "hash": "ebe4966faa7f",
-  "date": "2026-11-19"
+  "hash": "8f3ef283ef23",
+  "date": "2026-11-29"
  },
  "shopify-seo": {
-  "hash": "e7245e1ed8b1",
-  "date": "2026-11-22"
+  "hash": "38ebb7ac9af3",
+  "date": "2026-11-29"
  },
  "local-citation-building": {
-  "hash": "019338985406",
-  "date": "2026-11-26"
+  "hash": "fa900fdc4cc3",
+  "date": "2026-11-29"
  },
  "blog/how-to-rank-in-chatgpt": {
   "hash": "68567fedebf6",
@@ -606,5 +606,9 @@
  "blog/best-generative-engine-optimization-tools": {
   "hash": "68567fedebf6",
   "date": "2026-11-24"
+ },
+ "blog/how-to-show-up-in-google-ai-overviews": {
+  "hash": "68567fedebf6",
+  "date": "2026-11-29"
  }
 }
