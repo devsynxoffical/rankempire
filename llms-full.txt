@@ -1892,6 +1892,9 @@ URL: https://www.rankempire.us/seo-tools/keyword-research-tool/
 
 This free keyword research tool generates hundreds of keyword ideas from a seed term, grouped into questions, commercial, local and comparison searches. Ideas are only useful once they become pages, so this guide covers how to choose, group and use them.
 
+### Website keyword checker: find the keywords a page targets
+This tool generates keyword ideas from a seed term. To check which keywords a website or page already targets and ranks for, use three steps. 1. Read the page title, H1 and subheadings: they show the keywords the page is built around, and our website SEO checker (https://www.rankempire.us/seo-tools/website-seo-checker/) lists them in seconds. 2. Open the Performance report in Google Search Console, filter by the page and look at the Queries tab: it shows every search the page appeared for, with average position. 3. Paste the main keyword here to find related questions and local or commercial variations the page does not cover yet, then check where you rank with the keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/).
+
 ### Start from what customers say
 Use the words customers use on calls and in reviews as seeds, not industry jargon. A plumber should start with water heater repair or burst pipe, not plumbing solutions. Add your city to see local variants.
 
@@ -2000,6 +2003,9 @@ A SERP checker shows what searchers see before they click. Use it to make sure t
 ### What a SERP preview checks
 Google cuts titles and descriptions by pixel width, not character count, and the limits differ on desktop and mobile. The preview shows where your title and description will be truncated, so you can put the keyword and the reason to click inside the visible part. A title of roughly 50 to 60 characters and a description of 120 to 160 usually fit.
 
+### Using a SERP tool to analyze the results page
+A SERP tool helps you study the search engine results page for a keyword: which pages rank, what their titles and descriptions promise, and which features such as AI Overviews, maps, videos or People Also Ask appear. To analyze a results page, search the keyword in a private window from the location you serve, note the top ten results and their page types, then preview your own listing here to make sure it stands out without being cut off. To find your own position, paste the results into the free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/).
+
 ### How to use a SERP rank checker tool
 Start with the preview: paste your title, description and URL above to see how the listing looks and where Google may cut it off. Then search the keyword in a private browser window from the location you serve, copy the result URLs and paste them into the keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/) to see your position and the competitors above you. For accurate history across many keywords, Google Search Console's Performance report shows your average position for every query that showed your site.
 
@@ -2030,6 +2036,9 @@ A clean sitemap helps discovery but does not force indexing. Thin or duplicate c
 URL: https://www.rankempire.us/seo-tools/website-seo-checker/
 
 This free website SEO checker reads a page's source code and reports the on-page basics: title, description, headings, images, links, canonical and structured data. Because you paste the source, it works on any page, including pages behind staging or login. This guide shows how to use it and read the results.
+
+### SEO page checker: check one page in seconds
+To check the SEO of a single page, open the page in your browser, view its source code, copy it and paste it into the checker above. In seconds it reports the title tag and meta description length, headings, canonical tag, robots directives, images without alt text and other on-page basics, with what to fix first. Run it on your most important pages one at a time, then check the score with the free SEO score checker (https://www.rankempire.us/seo-tools/seo-score-checker/) and positions with the keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/).
 
 ### How to get the page source
 Open the page in your browser, right-click and choose View page source, then copy everything and paste it into the checker. For pages built with JavaScript, compare this with what Google renders using the URL Inspection tool in Search Console.
