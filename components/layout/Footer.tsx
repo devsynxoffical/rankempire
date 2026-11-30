@@ -131,7 +131,7 @@ export default function Footer() {
           <div className="gh" aria-hidden="true">
             {"Stay ahead"}
           </div>
-          <img className="env" src="/img/envelope.webp" alt="" loading="lazy" />
+          <img className="env" src="/img/envelope.webp" alt="" loading="lazy" width={600} height={588} decoding="async" style={{ height: "auto" }} />
           <div className="nb">
             <span className="fh">
               {"Newsletter"}

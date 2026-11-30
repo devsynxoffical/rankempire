@@ -26,15 +26,21 @@ ${industries.map((i) => line(i.slug, `SEO for ${i.name}`)).join('\n')}
 
 ## Locations (${cities.length} US metros)
 ${cities.map((c) => line(`locations/${c.slug}`, `SEO company in ${c.name}, ${c.state}`)).join('\n')}
+${line('locations/texas', 'Texas SEO company (Houston, Dallas, Fort Worth, Austin)')}
+${line('locations/california', 'California SEO company (Los Angeles, San Francisco, San Diego, Sacramento)')}
+${line('locations/florida', 'Florida SEO company (Miami, Tampa, Orlando)')}
 
 ## Guides
 ${posts.map((p) => `- [${p.title}](${site.url}/blog/${p.slug}/): ${p.description}`).join('\n')}
 
 ## Free SEO tools
 - [All tools](${site.url}/seo-tools/): eleven browser-based checkers for audits, meta tags, schema, sitemaps, robots.txt, keywords, rankings and backlinks. Nothing is sent to a server.
+${line('seo-tools/seo-roi-calculator', 'SEO ROI calculator')}
+${line('seo-tools/keyword-rank-checker', 'Keyword rank checker')}
+${line('seo-tools/website-seo-checker', 'Website SEO checker')}
 
 ## Company
-- [About](${site.url}/about-us/)
+- [About RankEmpire: brand facts](${site.url}/about-us/)
 - [Team and founder](${site.url}/our-team/)
 - [Contact and free audit](${site.url}/contact-us/)
 

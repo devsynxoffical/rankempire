@@ -1,7 +1,7 @@
 {
  "about-us": {
-  "hash": "68567fedebf6",
-  "date": ""
+  "hash": "6b7fb522a370",
+  "date": "2026-11-30"
  },
  "aeo": {
   "hash": "46184b96e5d6",
@@ -112,8 +112,8 @@
   "date": ""
  },
  "locations/austin": {
-  "hash": "94ad19c2f708",
-  "date": "2026-11-23"
+  "hash": "5ee75618ae4f",
+  "date": "2026-11-30"
  },
  "locations/boston": {
   "hash": "1dc5d19e1803",
@@ -124,24 +124,24 @@
   "date": "2026-11-14"
  },
  "locations/chicago": {
-  "hash": "b683a2002506",
-  "date": "2026-11-23"
+  "hash": "a58efb2a5f69",
+  "date": "2026-11-30"
  },
  "locations/dallas": {
-  "hash": "13e5eae1e1f2",
-  "date": "2026-11-23"
+  "hash": "7d1f202afe32",
+  "date": "2026-11-30"
  },
  "locations/denver": {
   "hash": "cae7f664cfd2",
   "date": "2026-11-26"
  },
  "locations/houston": {
-  "hash": "993e9582fe74",
-  "date": "2026-11-23"
+  "hash": "25cf71533317",
+  "date": "2026-11-30"
  },
  "locations": {
-  "hash": "f70c8c90f505",
-  "date": "2026-11-23"
+  "hash": "64aa046009ff",
+  "date": "2026-11-30"
  },
  "locations/las-vegas": {
   "hash": "926a4e1dfa3d",
@@ -152,8 +152,8 @@
   "date": "2026-11-26"
  },
  "locations/miami": {
-  "hash": "ded3d0e9b35b",
-  "date": "2026-11-23"
+  "hash": "e4a17abdad9d",
+  "date": "2026-11-30"
  },
  "locations/new-york": {
   "hash": "ec8a91430a62",
@@ -164,8 +164,8 @@
   "date": "2026-11-26"
  },
  "locations/phoenix": {
-  "hash": "1724c249bad5",
-  "date": "2026-11-23"
+  "hash": "2af09c8d81f9",
+  "date": "2026-11-30"
  },
  "locations/san-diego": {
   "hash": "a75aa4a947fb",
@@ -424,8 +424,8 @@
   "date": ""
  },
  "seo-tools/keyword-rank-checker": {
-  "hash": "65f0b7c4eb15",
-  "date": "2026-11-23"
+  "hash": "09621b581e16",
+  "date": "2026-11-30"
  },
  "seo-tools/keyword-research-tool": {
   "hash": "e37cf9285dab",
@@ -614,5 +614,29 @@
  "blog/ai-search-optimization": {
   "hash": "68567fedebf6",
   "date": "2026-11-29"
+ },
+ "locations/texas": {
+  "hash": "8bc300c8db5e",
+  "date": "2026-11-30"
+ },
+ "locations/california": {
+  "hash": "69fb857c382d",
+  "date": "2026-11-30"
+ },
+ "locations/florida": {
+  "hash": "cf3c1d150387",
+  "date": "2026-11-30"
+ },
+ "seo-tools/seo-roi-calculator": {
+  "hash": "daa508c1e673",
+  "date": "2026-11-30"
+ },
+ "blog/seo-vs-ppc": {
+  "hash": "68567fedebf6",
+  "date": "2026-11-30"
+ },
+ "blog/how-long-does-seo-take": {
+  "hash": "68567fedebf6",
+  "date": "2026-11-30"
  }
 }

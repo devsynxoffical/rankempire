@@ -58,7 +58,7 @@ You probably benefit from one if most of these are true:
 - Your site gets few calls or form leads from search, or you do not know how many it gets.
 - Nobody on your team has several hours a week to work on SEO consistently.
 
-You may not need one yet if your business gets all its work from referrals, if you can spend about five hours a week on SEO yourself, or if your website has basic problems that need a rebuild first. In that case, start with our [local SEO checklist](/blog/local-seo-checklist/) and the free [SEO audit tool](/seo-tools/seo-audit-tool/).
+You may not need one yet if your business gets all its work from referrals, if you can spend about five hours a week on SEO yourself, or if your website has basic problems that need a rebuild first. In that case, start with our [local SEO checklist](/blog/local-seo-checklist/) and the free [SEO audit tool](/seo-tools/seo-audit-tool/). If you do need help, our [SEO company](/seo-company/) page shows how we work and what we charge, and our [SEO vs PPC](/blog/seo-vs-ppc/) guide compares SEO with paid ads.
 
 ## Is SEO worth it?
 

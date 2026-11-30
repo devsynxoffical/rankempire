@@ -597,7 +597,7 @@ export default function Header({ active = '' }: { active?: string }) {
               </div>
               <div className="dfoot">
                 <span>
-                  {"Local SEO across 17 US metros"}
+                  {"Local SEO across 29 US metros"}
                 </span>
                 <a className="tlink" href="/locations/">
                   {"All locations"}

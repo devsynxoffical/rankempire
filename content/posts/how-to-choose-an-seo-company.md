@@ -86,7 +86,7 @@ Price comes last. A cheaper proposal that fails three rows costs more in the end
 
 ## Local agency or remote specialist?
 
-A local agency knows your city's neighborhoods and competition, and some businesses value meeting in person. A remote specialist may know your industry better and often costs less because overheads are lower. What matters more than location is whether the team understands your market. For local businesses, ask any agency, local or not, to show how they would rank you across your whole service area, not just near your office; that is what a rank grid report is for. RankEmpire works remotely with US businesses and runs dedicated programs in cities like [Houston](/locations/houston/), [Los Angeles](/locations/los-angeles/), New York and Chicago.
+A local agency knows your city's neighborhoods and competition, and some businesses value meeting in person. A remote specialist may know your industry better and often costs less because overheads are lower. What matters more than location is whether the team understands your market. For local businesses, ask any agency, local or not, to show how they would rank you across your whole service area, not just near your office; that is what a rank grid report is for. RankEmpire is an [SEO company](/seo-company/) that works remotely with US businesses and runs dedicated programs in cities like [Houston](/locations/houston/), [Los Angeles](/locations/los-angeles/), New York and Chicago, and across states such as [Texas](/locations/texas/), [California](/locations/california/) and [Florida](/locations/florida/).
 
 ## When SEO consulting is the better choice
 

@@ -21,7 +21,7 @@ export default function V0() {
           <div className="yh-l">
             <span className="eyb pill lt" data-r="">
               <i></i>
-              {"17 US metros"}
+              {"29 US metros"}
             </span>
             <h1 data-r="">
               {"SEO company serving "}
@@ -70,7 +70,7 @@ export default function V0() {
           {"\n"}
           <div className="yh-v" data-r="s">
             <div className="yh-m">
-              <video className="mv3d" autoPlay muted loop playsInline preload="metadata" poster="/img/m-map.webp" aria-label="17 US metros">
+              <video className="mv3d" autoPlay muted loop playsInline preload="metadata" poster="/img/m-map.webp" aria-label="29 US metros">
                 <source src="/img/m-map.mp4" type="video/mp4" />
               </video>
               <div className="yh-ch">

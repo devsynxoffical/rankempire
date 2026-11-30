@@ -50,7 +50,7 @@ Ask every agency the same seven questions and compare the answers rather than th
 
 ## Is SEO worth the cost for your business?
 
-Run the arithmetic before you sign anything. You need three numbers: the value of a customer, your close rate from leads, and a realistic estimate of extra leads from search.
+Run the arithmetic before you sign anything. You need three numbers: the value of a customer, your close rate from leads, and a realistic estimate of extra leads from search. Our free [SEO ROI calculator](/seo-tools/seo-roi-calculator/) does this math for you.
 
 Take a plumbing company where an average job is worth $450, one in three leads becomes a job, and a solid local program could add 25 leads a month within six months. That is about 8 extra jobs, or $3,600 a month, against a $1,200 plan. The return is clearly positive, and it grows, because rankings compound while the fee stays flat.
 
@@ -62,7 +62,7 @@ The time horizon matters too. SEO rarely pays back inside the first three months
 
 - **Local service businesses** (contractors, clinics, salons): $600 to $2,500 a month. The map pack decides most leads, so the profile, reviews and area pages are the bulk of the work. See the industry playbooks, for example [SEO for HVAC companies](/seo-for-hvac/) or [SEO for dentists](/seo-for-dentists/).
 - **Multi-location businesses:** $2,000 to $8,000 a month, scaling with locations, since each needs its own profile, page and review flow.
-- **E-commerce stores:** $2,000 to $15,000 a month depending on catalog size and competition. Category pages, technical control of faceted navigation and content drive the cost. See [e-commerce SEO](/ecommerce-seo/).
+- **E-commerce stores:** $2,000 to $15,000 a month depending on catalog size and competition. Category pages, technical control of faceted navigation and content drive the cost. See [e-commerce SEO](/ecommerce-seo/), or [Shopify SEO](/shopify-seo/) for stores on Shopify.
 - **SaaS and B2B:** $3,000 to $15,000 a month. Fewer, higher-value keywords, comparison and integration pages, and attribution to pipeline. See [SaaS SEO](/saas-seo/).
 - **Luxury, travel and event businesses** (charters, limousines, exotic rentals, venues): $1,500 to $6,000 a month, because fewer searches carry much higher values and route, fleet and venue pages do most of the work. See [SEO for private jet charter companies](/seo-for-private-jet-charter/), [yacht charter companies](/seo-for-yacht-charter/) and [wedding venues and event companies](/seo-for-wedding-venues/).
 - **National and enterprise brands:** $8,000 to $30,000+ a month, with dedicated teams and governance. See [enterprise SEO](/enterprise-seo/).

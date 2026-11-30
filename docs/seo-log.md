@@ -13,6 +13,15 @@ Running record of SEO, AEO and GEO work on www.rankempire.us: what was done, the
 | Indexed pages | 131 of 131 |
 | GA4 | Installed 2026-11-10 (G-LJCCYX956M); data starts from this date |
 
+## 2026-11-30 (full SEO, AEO and GEO run)
+
+- New pages: SEO ROI calculator, Texas, California and Florida SEO company pages, posts "SEO vs PPC" and "How Long Does SEO Take to Work?".
+- Upgraded to the page standard: Chicago, Houston, Dallas, Phoenix, keyword rank checker, About (brand fact page with AboutPage schema).
+- Technical: WebSite schema on all pages, 404 noindex, image dimensions, stale "17 metros" count fixed to 29.
+- Crawl after changes: 160 pages, 0 title/description/H1/canonical/schema issues, 0 broken links; only privacy and terms have under 3 contextual links.
+- Found: Hostinger answers bingbot user agent with 403 and GPTBot with 429 (owner to check hPanel bot protection).
+- Next run: home page FAQs (20 to 33 words) to standard; our-team page is thin (443 words).
+
 ## 2026-11-30 (12-hour run, 1:17 PM PKT)
 
 Pages improved (from the last saved Search Console snapshot, 18-24 Nov): keyword research tool (website keyword checker section, 3 FAQs), SERP checker (SERP tool section, 2 FAQs), website SEO checker (SEO page checker section, 2 FAQs). Post for today already published this morning. Tracking still blocked: .secrets missing.

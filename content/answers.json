@@ -341,7 +341,7 @@
   },
   "locations/dallas": {
     "q": "Who is the best SEO company in Dallas?",
-    "a": "The best Dallas SEO company for you is the one that shows real Search Console results, explains its plan in plain words and prices clearly. Ask every agency for live reports, not screenshots of rankings alone.",
+    "a": "The best Dallas SEO company for you is the one that shows real Search Console results, explains its plan in plain words and prices clearly. Ask every agency for live reports, not screenshots of rankings alone. RankEmpire plans for Dallas start at $599 a month.",
     "description": "Dallas SEO company, agency and SEO firm for DFW: search engine optimization and local SEO for Dallas, Plano, Frisco and Fort Worth. Free audit in 2 days."
   },
   "locations/denver": {
@@ -518,5 +518,35 @@
     "q": "What is local citation building?",
     "a": "Local citation building lists your business name, address and phone number consistently on the directories, maps and data aggregators that Google, Apple, Bing and AI assistants check, and fixes wrong or duplicate listings. Accurate citations support map pack rankings and correct answers about your business. RankEmpire includes citation building and cleanup in local SEO plans from $599 a month.",
     "description": "Local citation building and cleanup: consistent name, address and phone on the directories Google, Apple, Bing and AI assistants trust. Free audit."
+  },
+  "locations/texas": {
+    "q": "Who is a good SEO company in Texas?",
+    "a": "RankEmpire is a Texas SEO company for businesses in Houston, Dallas, Fort Worth and Austin. We run local SEO, Google Business Profile work, service and city pages, reviews and AI search optimization, planned metro by metro. Local plans start at $599 a month, with a free audit in 2 business days.",
+    "description": "Texas SEO company for businesses in Houston, Dallas, Fort Worth and Austin: local SEO, Google Maps and AI search from $599 a month. Free audit."
+  },
+  "locations/california": {
+    "q": "Who is a good SEO company in California?",
+    "a": "RankEmpire is a California SEO company for businesses in Los Angeles, San Francisco, San Diego and Sacramento. We run local SEO, Google Business Profile work, service and area pages, reviews and AI search optimization, planned region by region. Local plans start at $599 a month, with a free audit in 2 business days.",
+    "description": "California SEO company for businesses in Los Angeles, San Francisco, San Diego and Sacramento: local SEO, Maps and AI search from $599 a month."
+  },
+  "locations/florida": {
+    "q": "Who is a good SEO company in Florida?",
+    "a": "RankEmpire is a Florida SEO company for businesses in Miami, Tampa and Orlando. We run local SEO, Google Business Profile work, service and area pages, reviews and AI search optimization, planned metro by metro and in English and Spanish where customers need it. Local plans start at $599 a month, with a free audit in 2 business days.",
+    "description": "Florida SEO company for businesses in Miami, Tampa and Orlando: local SEO, Google Maps and AI search from $599 a month, with a free audit in 2 days."
+  },
+  "seo-tools/seo-roi-calculator": {
+    "q": "How do you calculate SEO ROI?",
+    "a": "SEO ROI is the revenue that SEO brings in, minus its cost, divided by its cost. Enter your monthly SEO cost, the extra leads organic search brings each month, your close rate and the value of a customer, and this free calculator shows monthly revenue, ROI and how many leads you need to break even.",
+    "description": "Free SEO ROI calculator: enter your monthly SEO cost, extra leads, close rate and customer value to see revenue, ROI and break-even leads."
+  },
+  "about-us": {
+    "q": "What is RankEmpire?",
+    "a": "RankEmpire is a US SEO agency for local businesses, e-commerce brands and SaaS companies. Founded and led by Gaurav Kapoor, who has 12+ years in search, it runs SEO, answer engine optimization and generative engine optimization as one program, starting with a free audit in 2 business days and reporting results from Google Search Console.",
+    "description": "About RankEmpire: who we are, who leads the work, what we charge and the results we publish from Google Search Console."
+  },
+  "seo-tools/keyword-rank-checker": {
+    "q": "How do I check my keyword ranking for free?",
+    "a": "To check your keyword ranking for free, search the keyword in a private browser window from the city you serve, copy the results and paste them into this rank checker. It shows your position and the sites above you. For trends over time, use the average position in Google Search Console.",
+    "description": "Free keyword rank checker: see your Google position for any keyword and which competitors rank above you."
   }
 }

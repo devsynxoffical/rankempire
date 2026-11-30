@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import WhatsAppButton from '@/components/layout/WhatsAppButton';
 import Analytics from '@/components/seo/Analytics';
+import WebSiteSchema from '@/components/seo/WebSiteSchema';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -102,6 +103,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <noscript>
           <img height="1" width="1" style={{ display: 'none' }} alt="" src={`https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1`} />
         </noscript>
+        <WebSiteSchema />
         {children}
         <WhatsAppButton />
         <Analytics />

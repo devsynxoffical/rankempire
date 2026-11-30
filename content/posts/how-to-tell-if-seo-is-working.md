@@ -74,7 +74,7 @@ If a report contains none of these, ask for access to your own Search Console an
 
 ## How long before SEO should work?
 
-Most sites see impressions rise within the first two months, meaningful position gains for target searches within four to six months, and lead growth after that. Low-competition and local searches move faster; competitive national terms take longer. See [how much SEO costs](/blog/how-much-does-seo-cost/) for what to expect at each budget.
+Most sites see impressions rise within the first two months, meaningful position gains for target searches within four to six months, and lead growth after that. Low-competition and local searches move faster; competitive national terms take longer. See [how much SEO costs](/blog/how-much-does-seo-cost/) for what to expect at each budget, and [how long SEO takes](/blog/how-long-does-seo-take/) for the full timeline.
 
 ## Sources
 

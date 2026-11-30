@@ -32,3 +32,26 @@ def add_faqs(route, items):
             s = s.replace(m.group(1), json.dumps(json.dumps(o, ensure_ascii=False), ensure_ascii=False), 1); break
     else: raise SystemExit('no FAQPage ' + route)
     open(p, 'w').write(s); LOG.append((route, 'faqs', [q for q, _ in new]))
+def extend_faq(route, q, extra):
+    """Append text to an existing FAQ answer in both the visible FXDATA and the FAQPage schema."""
+    nodash(extra); d = route.replace('/', '__')
+    f = f'components/pages/{d}/Faq.tsx'; s = open(f).read()
+    m = re.search(r'__html: ("(?:[^"\\]|\\.)*")', s); raw = json.loads(m.group(1))
+    pre, arr = raw.split('window.FXDATA=', 1); data, rest = arr.split(';window.FXMAIL', 1)
+    fx = json.loads(data); hit = [x for x in fx if x['q'] == q]; assert hit, (route, q)
+    if extra in hit[0]['a']: return
+    old = hit[0]['a']; new = old.rstrip() + ' ' + extra; hit[0]['a'] = new
+    s = s.replace(m.group(1), json.dumps(pre + 'window.FXDATA=' + json.dumps(fx, ensure_ascii=False) + ';window.FXMAIL' + rest, ensure_ascii=False), 1); open(f, 'w').write(s)
+    p = f'app/{route}/page.tsx'; s = open(p).read()
+    for m in re.finditer(r'__html: ("(?:[^"\\]|\\.)*")', s):
+        o = json.loads(json.loads(m.group(1)))
+        if o.get('@type') == 'FAQPage':
+            e = [x for x in o['mainEntity'] if x['name'] == q]; assert e and e[0]['acceptedAnswer']['text'] == old, (route, q, 'schema mismatch')
+            e[0]['acceptedAnswer']['text'] = new
+            s = s.replace(m.group(1), json.dumps(json.dumps(o, ensure_ascii=False), ensure_ascii=False), 1); break
+    else: raise SystemExit('no FAQPage ' + route)
+    open(p, 'w').write(s); LOG.append((route, 'extend', q))
+def faq_words(route):
+    d = route.replace('/', '__'); s = open(f'components/pages/{d}/Faq.tsx').read()
+    m = re.search(r'__html: ("(?:[^"\\]|\\.)*")', s); raw = json.loads(m.group(1))
+    return [(x['q'], len(x['a'].split())) for x in json.loads(raw.split('window.FXDATA=', 1)[1].split(';window.FXMAIL')[0])]

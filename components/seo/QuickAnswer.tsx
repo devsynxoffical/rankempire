@@ -3,7 +3,7 @@ import lastmod from '@/content/lastmod.json';
 
 // Answer-first block for answer engines and AI assistants (AEO/GEO): the page's core question,
 // a complete answer in one paragraph, marked up with Speakable so assistants can read it aloud.
-export default function QuickAnswer({ slug }: { slug: string }) {
+export default function QuickAnswer({ slug, type = 'WebPage' }: { slug: string; type?: 'WebPage' | 'AboutPage' }) {
   const qa = (answers as Record<string, { q: string; a: string }>)[slug];
   if (!qa) return null;
   const url = `https://www.rankempire.us/${slug}/`;
@@ -11,8 +11,9 @@ export default function QuickAnswer({ slug }: { slug: string }) {
   const shown = updated ? new Date(updated + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : '';
   const speakable = {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
+    '@type': type,
     '@id': url,
+    ...(type === 'AboutPage' ? { about: { '@id': 'https://www.rankempire.us/#org' }, mainEntity: { '@id': 'https://www.rankempire.us/#org' } } : {}),
     url,
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.qa-q', '.qa-a'] },
     ...(updated ? { dateModified: updated } : {}),

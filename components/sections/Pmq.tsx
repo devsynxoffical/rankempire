@@ -39,7 +39,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-anastasia.webp" alt="Recorded client strategy call on Zoom" loading="lazy" />
+                  <img src="/img/pf-anastasia.webp" alt="Recorded client strategy call on Zoom" width="1200" height="678" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -66,7 +66,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-ann.webp" alt="Recorded call with a client reviewing growth" loading="lazy" />
+                  <img src="/img/pf-ann.webp" alt="Recorded call with a client reviewing growth" width="1200" height="378" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -93,7 +93,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-analytics.webp" alt="Screen share of a live tracking report during a client call" loading="lazy" />
+                  <img src="/img/pf-analytics.webp" alt="Screen share of a live tracking report during a client call" width="1200" height="696" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -120,7 +120,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-george.webp" alt="Recorded group call reviewing a client's conversion setup" loading="lazy" />
+                  <img src="/img/pf-george.webp" alt="Recorded group call reviewing a client's conversion setup" width="1200" height="678" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -147,7 +147,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-edgar_jeermei.webp" alt="Recorded call with two clients mapping offers" loading="lazy" />
+                  <img src="/img/pf-edgar_jeermei.webp" alt="Recorded call with two clients mapping offers" width="1200" height="802" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -174,7 +174,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-guilia.webp" alt="Recorded onboarding call with a client" loading="lazy" />
+                  <img src="/img/pf-guilia.webp" alt="Recorded onboarding call with a client" width="1200" height="342" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -201,7 +201,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-ig_shot.webp" alt="Recorded call with a client sharing results" loading="lazy" />
+                  <img src="/img/pf-ig_shot.webp" alt="Recorded call with a client sharing results" width="1200" height="900" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -228,7 +228,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-owne.webp" alt="Recorded workshop call reviewing an analytics report" loading="lazy" />
+                  <img src="/img/pf-owne.webp" alt="Recorded workshop call reviewing an analytics report" width="1200" height="541" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -255,7 +255,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-sina.webp" alt="Recorded pipeline review call with two clients" loading="lazy" />
+                  <img src="/img/pf-sina.webp" alt="Recorded pipeline review call with two clients" width="1200" height="694" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -284,7 +284,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-anastasia.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-anastasia.webp" alt="" width="1200" height="678" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -311,7 +311,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-ann.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-ann.webp" alt="" width="1200" height="378" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -338,7 +338,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-analytics.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-analytics.webp" alt="" width="1200" height="696" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -365,7 +365,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-george.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-george.webp" alt="" width="1200" height="678" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -392,7 +392,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-edgar_jeermei.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-edgar_jeermei.webp" alt="" width="1200" height="802" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -419,7 +419,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-guilia.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-guilia.webp" alt="" width="1200" height="342" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -446,7 +446,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-ig_shot.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-ig_shot.webp" alt="" width="1200" height="900" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -473,7 +473,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-owne.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-owne.webp" alt="" width="1200" height="541" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">
@@ -500,7 +500,7 @@ export default function Pmq() {
                   </span>
                 </div>
                 <div className="pw-s">
-                  <img src="/img/pf-sina.webp" alt="" loading="lazy" />
+                  <img src="/img/pf-sina.webp" alt="" width="1200" height="694" loading="lazy" decoding="async" />
                   <span className="pw-g"></span>
                 </div>
                 <div className="pw-f">

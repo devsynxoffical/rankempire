@@ -1,5 +1,33 @@
 [
   {
+    "slug": "how-long-does-seo-take",
+    "title": "How Long Does SEO Take to Work?",
+    "metaTitle": "How Long Does SEO Take to Work?",
+    "description": "How long SEO takes, with the timeline Google states, what moves first, what slows it down and how to tell if your SEO is on track.",
+    "category": "SEO Strategy",
+    "image": "/img/p2.webp",
+    "imageAlt": "Search Console chart showing growth over time",
+    "published": "2026-11-30",
+    "modified": "2026-11-30",
+    "readTime": 5,
+    "imageWidth": 1000,
+    "imageHeight": 1339
+  },
+  {
+    "slug": "seo-vs-ppc",
+    "title": "SEO vs PPC: Which Is Better for Your Business?",
+    "metaTitle": "SEO vs PPC: Which Is Better for You?",
+    "description": "SEO vs PPC compared on cost, speed and long-term value, with a table, when to choose each and how to run both together.",
+    "category": "SEO Strategy",
+    "image": "/img/x-price.webp",
+    "imageAlt": "Comparing the cost of SEO and paid search ads",
+    "published": "2026-11-30",
+    "modified": "2026-11-30",
+    "readTime": 6,
+    "imageWidth": 1100,
+    "imageHeight": 821
+  },
+  {
     "slug": "ai-search-optimization",
     "title": "AI Search Optimization: A Practical Guide for 2026",
     "metaTitle": "AI Search Optimization: A Practical Guide",
@@ -64,7 +92,7 @@
     "image": "/img/p2.webp",
     "imageAlt": "Reviewing SEO results and Search Console data",
     "published": "2026-11-18",
-    "modified": "2026-11-18",
+    "modified": "2026-11-30",
     "readTime": 8,
     "imageWidth": 1000,
     "imageHeight": 1339
@@ -106,7 +134,7 @@
     "image": "/img/b-strat.webp",
     "imageAlt": "SEO strategy planning for a small business website",
     "published": "2026-11-13",
-    "modified": "2026-11-17",
+    "modified": "2026-11-30",
     "readTime": 8,
     "imageWidth": 900,
     "imageHeight": 1205
@@ -176,7 +204,7 @@
     "image": "/img/x-hands.webp",
     "imageAlt": "Handshake representing hiring the right SEO company",
     "published": "2026-11-02",
-    "modified": "2026-11-17",
+    "modified": "2026-11-30",
     "readTime": 10,
     "imageWidth": 886,
     "imageHeight": 1100
@@ -190,7 +218,7 @@
     "image": "/img/x-price.webp",
     "imageAlt": "Price tags and a rising chart representing SEO cost and return",
     "published": "2026-10-30",
-    "modified": "2026-11-18",
+    "modified": "2026-11-30",
     "readTime": 10,
     "imageWidth": 1100,
     "imageHeight": 821
@@ -274,7 +302,7 @@
     "image": "/img/b3.webp",
     "imageAlt": "Gears and code representing technical SEO",
     "published": "2026-10-01",
-    "modified": "2026-10-28",
+    "modified": "2026-11-30",
     "readTime": 9,
     "imageWidth": 1100,
     "imageHeight": 738

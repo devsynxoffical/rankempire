@@ -49,7 +49,7 @@ Volumes and KD are Semrush US figures from the owner's 23-24 Nov keyword reports
 | 20 | 18 Dec | Generative Engine Optimization Strategies That Work | generative engine optimization strategies | 390 | 29 | /geo/ | Planned |
 | 21 | 19 Dec | How to Track AI Search Visibility Each Month | track ai search visibility | - | - | /geo/ | Planned |
 | 22 | 20 Dec | SERP Features Explained: Which Ones You Can Win | serp features | - | - | /seo-tools/serp-checker/ | Planned |
-| 23 | 21 Dec | How Long Does SEO Take for a New Website? | how long does seo take new website | - | - | /seo-services/ | Planned |
+| 23 | 21 Dec | Local SEO for Service Area Businesses | service area business seo | - | - | /local-seo/ | Planned (replaces "how long does SEO take", published early on 30 Nov) |
 | 24 | 22 Dec | Local Citations in 2026: Do They Still Matter? | do citations still matter | - | - | /local-citation-building/ | Planned |
 | 25 | 23 Dec | Shopify SEO Checklist: 20 Fixes for Your Store | shopify seo checklist | - | - | /shopify-seo/ | Planned |
 | 26 | 24 Dec | How to Write Content That AI Assistants Quote | content for ai search | - | - | /aeo/ | Planned |
@@ -58,9 +58,16 @@ Volumes and KD are Semrush US figures from the owner's 23-24 Nov keyword reports
 | 29 | 28 Dec | Technical SEO Audit Checklist for 2026 | technical seo audit checklist | - | - | /technical-seo/, /seo-audit/ | Planned |
 | 30 | 29 Dec | SEO Trends for 2027: What to Plan For | seo trends 2027 | - | - | /seo-services/ | Planned |
 
+## Extra posts published 30 Nov
+
+| Date | Title | Main keyword | Money page linked | Status |
+| --- | --- | --- | --- | --- |
+| 30 Nov | SEO vs PPC: Which Is Better for Your Business? | seo vs ppc | /seo-services/, /seo-packages/ | Published |
+| 30 Nov | How Long Does SEO Take to Work? | how long does seo take | /seo-services/, /local-seo/ | Published |
+
 ## Existing coverage (do not duplicate)
 
-Posts: AEO vs GEO vs SEO; AI agent optimization; how to rank in ChatGPT; best GEO tools; how much SEO costs; how to choose an SEO company; what an SEO company does; who is the best local SEO company; best SEO company in the USA; how to tell if SEO is working; local SEO checklist; local SEO 90-day roadmap; Google Business Profile checklist; technical SEO basics; SEO for contractors; SEO keywords by industry; how we got our pages indexed; why SEO campaigns fail.
+Posts: SEO vs PPC; how long SEO takes; AI search optimization; how to show up in Google AI Overviews; AEO vs GEO vs SEO; AI agent optimization; how to rank in ChatGPT; best GEO tools; how much SEO costs; how to choose an SEO company; what an SEO company does; who is the best local SEO company; best SEO company in the USA; how to tell if SEO is working; local SEO checklist; local SEO 90-day roadmap; Google Business Profile checklist; technical SEO basics; SEO for contractors; SEO keywords by industry; how we got our pages indexed; why SEO campaigns fail.
 
 ## Landing page work (29 Nov)
 

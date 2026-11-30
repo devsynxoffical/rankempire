@@ -3,7 +3,7 @@ export default function Robo() {
     <section className="robo" id="robo" aria-label="Talk to us">
       {"\n"}
       <div className="rl">
-        <img src="/img/robot.webp" alt="RankEmpire robot" id="robot" loading="lazy" />
+        <img src="/img/robot.webp" alt="RankEmpire robot" id="robot" loading="lazy" width={432} height={576} decoding="async" style={{ height: "auto" }} />
       </div>
       {"\n"}
       <div className="rm">

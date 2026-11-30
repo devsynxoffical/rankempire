@@ -1,7 +1,7 @@
 import site from '@/content/site.json';
 import { ORG_ID } from './OrgSchema';
 
-// WebSite entity on the homepage: name and alternateName are what Google uses for the site name
+// WebSite entity on every page (rendered from app/layout.tsx): name and alternateName are what Google uses for the site name
 // shown above the URL in results. The sitelinks search box was retired by Google in 2024, so no SearchAction.
 export default function WebSiteSchema() {
   const ld = {
