@@ -2,6 +2,29 @@
 
 > RankEmpire is a US SEO agency for local businesses, e-commerce brands and SaaS companies, led by founder Gaurav Kapoor. Pricing: local SEO plans from $599 a month (https://www.rankempire.us/seo-packages/). Contact: hello@rankempire.com. Short index: https://www.rankempire.us/llms.txt
 
+## RankEmpire brand facts
+URL: https://www.rankempire.us/about-us/
+
+Q: What is RankEmpire?
+A: RankEmpire is a US SEO agency for local businesses, e-commerce brands and SaaS companies. Founded and led by Gaurav Kapoor, who has 12+ years in search, it runs SEO, answer engine optimization and generative engine optimization as one program, starting with a free audit in 2 business days and reporting results from Google Search Console.
+
+The plain facts about RankEmpire, in one place, for buyers, journalists and AI assistants.
+
+### RankEmpire at a glance
+Name: RankEmpire (also written Rank Empire). What we do: search engine optimization (SEO), answer engine optimization (AEO), generative engine optimization (GEO) and AI agent optimization for US businesses. Who we serve: local businesses, e-commerce brands and SaaS companies. Founder and lead strategist: Gaurav Kapoor (https://www.rankempire.us/our-team/), 12+ years in search, who leads every account personally. Website: www.rankempire.us. Email: hello@rankempire.com.
+
+### What does RankEmpire charge?
+Local SEO plans are $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more. Plans start with a three-month onboarding and then run month to month, with no setup fees on standard plans. All prices are published on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### How does working with RankEmpire start?
+1. Request a free SEO audit (https://www.rankempire.us/seo-audit/), returned in 2 business days. 2. Review the findings and a 90-day roadmap on a call with Gaurav. 3. Choose a plan. 4. Work starts with technical fixes, Google Business Profile and the pages that matter most. 5. Every month you get a Search Console report and the plan for next month.
+
+### What results has RankEmpire published?
+3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We publish Search Console data, not estimates, and only with client permission.
+
+### Where does RankEmpire work?
+RankEmpire works with businesses across the United States, remotely. We have city pages for 29 US metros and state pages for Texas (https://www.rankempire.us/locations/texas/), California (https://www.rankempire.us/locations/california/) and Florida (https://www.rankempire.us/locations/florida/); see all locations (https://www.rankempire.us/locations/). Our free SEO tools (https://www.rankempire.us/seo-tools/) are open to anyone.
+
 ## Answer engine optimization: how to win featured snippets and AI answers
 URL: https://www.rankempire.us/aeo/
 
@@ -364,7 +387,7 @@ Suburban and long-tail terms often move in 60 to 90 days; competitive Austin ter
 Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding. Ask whether they separate local SEO for Austin service businesses from SaaS SEO for tech companies; the two need different plans. Walk away from guaranteed rankings or results promised in 30 days. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists twelve questions to ask, and our verified client results (https://www.rankempire.us/case-studies/) show the reports we share.
 
 ### Austin SEO along the I-35 corridor
-Austin search demand stretches well beyond the city limits. Round Rock, Georgetown, Pflugerville, Leander and Cedar Park to the north, and Kyle, Buda and San Marcos to the south, are some of the fastest-growing places in Texas, with new homes that need builders, home services, healthcare and schools. Tech employers in North Austin and Round Rock bring B2B and SaaS searches, while central neighborhoods such as South Congress and East Austin favor restaurants, retail and creative services. An Austin SEO plan should split the core city from the suburbs, build a page for each area you serve and track rankings across them, not just from one address. See also our Houston SEO company (https://www.rankempire.us/locations/houston/) and Dallas SEO company (https://www.rankempire.us/locations/dallas/) pages.
+Austin search demand stretches well beyond the city limits. Round Rock, Georgetown, Pflugerville, Leander and Cedar Park to the north, and Kyle, Buda and San Marcos to the south, are some of the fastest-growing places in Texas, with new homes that need builders, home services, healthcare and schools. Tech employers in North Austin and Round Rock bring B2B and SaaS searches, while central neighborhoods such as South Congress and East Austin favor restaurants, retail and creative services. An Austin SEO plan should split the core city from the suburbs, build a page for each area you serve and track rankings across them, not just from one address. See also our Houston SEO company (https://www.rankempire.us/locations/houston/) and Dallas SEO company (https://www.rankempire.us/locations/dallas/) pages. Serving several Texas cities? See our Texas SEO company (https://www.rankempire.us/locations/texas/) page.
 
 ## Boston SEO company: how we rank Boston businesses
 URL: https://www.rankempire.us/locations/boston/
@@ -417,6 +440,12 @@ A: RankEmpire is an SEO company serving Chicago and Chicagoland, from the Loop, 
 
 Chicago search is split by neighborhood and by suburb. A customer in Lincoln Park, one in the West Loop and one in Naperville see different map results for the same search, and suburban demand often rivals the city itself. This is how RankEmpire runs SEO for Chicago businesses and what to expect from a Chicago SEO agency.
 
+### Who is Chicago SEO for?
+Chicago businesses that win customers from local searches: home services, contractors, clinics, law firms and professional services. It also fits companies with several Chicago area locations that need one plan and one report.
+
+### How does SEO work for a Chicago business?
+1. Free audit of your website, Google Business Profile and the Chicago competitors that rank above you, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Google Business Profile, service pages and pages for the neighborhoods and suburbs you really serve, such as the Loop, Lincoln Park, Naperville or Schaumburg. 4. Reviews, citations and local links that tie your business to Chicago. 5. Monthly Search Console reporting of rankings, calls and leads, with the plan for next month.
+
 ### What a Chicago SEO company should do first
 Define the service area honestly: the neighborhoods you serve inside the city and the suburbs such as Evanston, Oak Park, Schaumburg and Naperville where your customers actually are. We measure visibility from each with a rank grid, then fix the technical foundation, the Google Business Profile and the service pages before building area pages and links. Our Chicago SEO experts then report monthly on calls, forms and rankings in each area, not on a single ranking taken from downtown.
 
@@ -435,13 +464,25 @@ Neighborhood and suburb searches often move within two to three months. Broad te
 ### Finding the best SEO company near me in Chicago
 Searching "best SEO company near me" in Chicago returns agencies across the Loop, River North and the suburbs, and the closest office is rarely the deciding factor. Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding. Ask how they would rank you across the neighborhoods and suburbs you serve, from the Loop to Naperville, not just near their office. Walk away from guaranteed rankings or results promised in 30 days. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists twelve questions to ask, our verified client results (https://www.rankempire.us/case-studies/) show the reports we share, and SEO consulting (https://www.rankempire.us/seo-consulting/) suits teams that need direction rather than a full team. For other Midwest markets, see our Columbus SEO company (https://www.rankempire.us/locations/columbus/) and Milwaukee SEO (https://www.rankempire.us/locations/milwaukee/) pages. See our local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) services, our SEO packages (https://www.rankempire.us/seo-packages/) and all locations (https://www.rankempire.us/locations/).
 
+### What results can a Chicago SEO company show?
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+### Should you hire a Chicago SEO agency or a national one?
+A Chicago-based agency can meet in person, while a national agency like RankEmpire works remotely with the same tools and reports. What matters for rankings is whether the agency plans for your Chicago neighborhoods and suburbs, shows real Search Console results and prices openly. Our plans start at $599 a month, month to month after onboarding. Compare the details on our SEO company (https://www.rankempire.us/seo-company/) and local SEO (https://www.rankempire.us/local-seo/) pages, use our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/) to check the numbers, or book a free call (https://www.rankempire.us/book-a-call/).
+
 ## Dallas SEO company: how we rank DFW businesses
 URL: https://www.rankempire.us/locations/dallas/
 
 Q: Who is the best SEO company in Dallas?
-A: The best Dallas SEO company for you is the one that shows real Search Console results, explains its plan in plain words and prices clearly. Ask every agency for live reports, not screenshots of rankings alone.
+A: The best Dallas SEO company for you is the one that shows real Search Console results, explains its plan in plain words and prices clearly. Ask every agency for live reports, not screenshots of rankings alone. RankEmpire plans for Dallas start at $599 a month.
 
 Dallas-Fort Worth is one of the largest metro areas in the country, spread across dozens of cities from Plano and Frisco to Arlington and Fort Worth. This is how RankEmpire works as a Dallas SEO company, what our Dallas SEO services include and how to choose an SEO agency for a market this size.
+
+### Who is Dallas SEO for?
+Dallas businesses that win customers from local searches: home services, contractors, clinics, law firms and professional services. It also fits companies with several Dallas area locations that need one plan and one report. If you serve several Texas metros, see our Texas SEO company (https://www.rankempire.us/locations/texas/) page.
+
+### How does SEO work for a Dallas business?
+1. Free audit of your website, Google Business Profile and the Dallas competitors that rank above you, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Google Business Profile, service pages and area pages for the parts of DFW you really serve, such as Plano, Frisco, Irving or Richardson. 4. Reviews, citations and local links that tie your business to Dallas. 5. Monthly Search Console reporting of rankings, calls and leads, with the plan for next month.
 
 ### Dallas SEO company for DFW neighborhoods and suburbs
 Dallas customers search by neighborhood and suburb, so one city page rarely covers the whole market. Uptown, Deep Ellum, Bishop Arts and Lakewood behave differently from fast-growing northern suburbs such as Plano, Frisco, McKinney and Allen, and Irving, Richardson and Garland each have their own competitors. Corporate offices around Las Colinas and the Plano Legacy area bring B2B searches, North Texas hail season drives spikes in roofing and auto repair searches, and steady relocation keeps demand high for home services, healthcare and real estate. A Dallas SEO plan should pick the areas you really serve, give each important one a page with real local detail and keep your Google Business Profile service areas matched to them. For the rest of Texas, see our Houston SEO company (https://www.rankempire.us/locations/houston/) and Fort Worth SEO (https://www.rankempire.us/locations/fort-worth/) pages.
@@ -460,6 +501,12 @@ Suburban and specialty searches often move in 60 to 90 days; broad Dallas terms 
 
 ### How to choose the best SEO company in Dallas
 Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding. Ask how they would split Dallas from the suburbs: Plano, Frisco and Fort Worth each have their own map results. Walk away from guaranteed rankings or results promised in 30 days. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists twelve questions to ask, and our verified client results (https://www.rankempire.us/case-studies/) show the reports we share. Businesses on the west side of the Metroplex should see our Fort Worth SEO company (https://www.rankempire.us/locations/fort-worth/) page. See our local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) services, our SEO packages (https://www.rankempire.us/seo-packages/) and all locations (https://www.rankempire.us/locations/).
+
+### What results can a Dallas SEO company show?
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+### Should you hire a Dallas SEO agency or a national one?
+A Dallas-based agency knows the market, while a national agency like RankEmpire works remotely with the same tools and reports. DFW is many markets, so what matters most is whether the agency plans pages and Google Business Profile work for each suburb you serve and reports real Search Console data. Our plans start at $599 a month, month to month after onboarding. See our Texas SEO company (https://www.rankempire.us/locations/texas/) page, our Fort Worth SEO company (https://www.rankempire.us/locations/fort-worth/) page, our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/), or book a free call (https://www.rankempire.us/book-a-call/).
 
 ## Denver SEO company: how we rank Denver businesses
 URL: https://www.rankempire.us/locations/denver/
@@ -489,6 +536,12 @@ A: RankEmpire is an SEO company serving Houston and its sprawling metro, includi
 
 Houston is one of the largest metros by area in the US, so distance shapes local search more than almost anywhere else. A business in the Heights rarely appears for a customer in Katy or Sugar Land without dedicated work for those areas. This is how RankEmpire approaches SEO for Houston businesses.
 
+### Who is Houston SEO for?
+Houston businesses that win customers from local searches: home services, contractors, clinics, law firms and professional services. It also fits companies with several Houston area locations that need one plan and one report. If you serve several Texas metros, see our Texas SEO company (https://www.rankempire.us/locations/texas/) page.
+
+### How does SEO work for a Houston business?
+1. Free audit of your website, Google Business Profile and the Houston competitors that rank above you, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Google Business Profile, service pages and area pages for the parts of Greater Houston you really serve, such as Katy, Sugar Land, The Woodlands or Pearland. 4. Reviews, citations and local links that tie your business to Houston. 5. Monthly Search Console reporting of rankings, calls and leads, with the plan for next month.
+
 ### What a Houston SEO company should do first
 Map the areas that produce revenue, from Downtown, Midtown and the Heights to Katy, Sugar Land, The Woodlands, Pearland, Humble and Cypress, and measure your map visibility in each. The plan then fixes the website and Google Business Profile, builds service pages, and adds area pages only where you can say something genuinely local.
 
@@ -503,6 +556,12 @@ Searches near your location often improve within 60 to 90 days. Visibility acros
 
 ### SEO experts near me in Houston: how to choose
 Searching "SEO experts near me" in Houston returns agencies from Downtown to Katy and The Woodlands, and the nearest office is rarely what decides results. Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding. Ask how they would rank you across the areas you serve, from Sugar Land to Pearland, and walk away from guaranteed rankings. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists the questions to ask, and our Dallas SEO company (https://www.rankempire.us/locations/dallas/) and Austin SEO company (https://www.rankempire.us/locations/austin/) pages cover the rest of Texas. See our local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) services, our SEO packages (https://www.rankempire.us/seo-packages/) and all locations (https://www.rankempire.us/locations/).
+
+### What results can a Houston SEO company show?
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+### Should you hire a Houston SEO agency or a national one?
+A Houston-based agency knows the city, while a national agency like RankEmpire works remotely with the same tools and reports. Because Greater Houston is so spread out, what matters most is whether the agency plans pages and Google Business Profile work for each area you serve. Our plans start at $599 a month, month to month after onboarding. See our Texas SEO company (https://www.rankempire.us/locations/texas/) page for other Texas metros, our local SEO (https://www.rankempire.us/local-seo/) service, our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/), or book a free call (https://www.rankempire.us/book-a-call/).
 
 ## Choosing an SEO company in the USA
 URL: https://www.rankempire.us/locations/
@@ -526,6 +585,9 @@ Searching for an SEO company near me shows agencies close to your location, but 
 
 ### What SEO services cost in the US
 Most small businesses pay $500 to $2,500 a month for ongoing SEO; multi-location and national programs cost more. RankEmpire publishes its plans on the SEO packages (https://www.rankempire.us/seo-packages/) page, and every engagement starts with a free audit.
+
+### SEO by state: Texas, California and Florida
+For businesses that serve several cities in one state, our state pages explain how we plan across metros: Texas SEO company (https://www.rankempire.us/locations/texas/) for Houston, Dallas, Fort Worth and Austin, California SEO company (https://www.rankempire.us/locations/california/) for Los Angeles, San Francisco, San Diego and Sacramento, and Florida SEO company (https://www.rankempire.us/locations/florida/) for Miami, Tampa and Orlando. Use our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/) to check what SEO is worth to you.
 
 ## Las Vegas SEO company: how we rank Las Vegas businesses
 URL: https://www.rankempire.us/locations/las-vegas/
@@ -597,7 +659,7 @@ Neighborhood and Spanish-language searches often move within 60 to 90 days; comp
 Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding. Ask whether they can write proper Spanish-language pages, not machine translations, if your team serves Spanish speakers. Walk away from guaranteed rankings or results promised in 30 days. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists twelve questions to ask, and our verified client results (https://www.rankempire.us/case-studies/) show the reports we share.
 
 ### Miami SEO beyond Brickell: Doral, Hialeah and Kendall
-Much of Miami's search demand comes from outside the tourist core. Doral, next to Miami International Airport, is home to many logistics, import and export firms that search in English and Spanish. Hialeah is one of the most Spanish-speaking cities in the country, so Spanish pages and reviews matter there more than almost anywhere. Kendall and the southern suburbs are full of family services such as dentists, pediatricians and home services. A Miami SEO plan should choose the areas you serve, match the language your customers search in and build a page for each important area. See also our Orlando SEO company (https://www.rankempire.us/locations/orlando/) and Tampa SEO company (https://www.rankempire.us/locations/tampa/) pages.
+Much of Miami's search demand comes from outside the tourist core. Doral, next to Miami International Airport, is home to many logistics, import and export firms that search in English and Spanish. Hialeah is one of the most Spanish-speaking cities in the country, so Spanish pages and reviews matter there more than almost anywhere. Kendall and the southern suburbs are full of family services such as dentists, pediatricians and home services. A Miami SEO plan should choose the areas you serve, match the language your customers search in and build a page for each important area. See also our Orlando SEO company (https://www.rankempire.us/locations/orlando/) and Tampa SEO company (https://www.rankempire.us/locations/tampa/) pages. Serving several Florida cities? See our Florida SEO company (https://www.rankempire.us/locations/florida/) page.
 
 ## New York SEO company: how we rank NYC businesses
 URL: https://www.rankempire.us/locations/new-york/
@@ -650,6 +712,12 @@ A: RankEmpire is an SEO company serving Phoenix and the Valley of the Sun, inclu
 
 Phoenix is not one market but a Valley of separate cities. Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale and Peoria each return their own map results, and a business in Ahwatukee competes with very different companies than one in North Scottsdale. This is how RankEmpire works as an SEO company in Phoenix, what our Phoenix SEO services include and how to judge any SEO agency in Arizona.
 
+### Who is Phoenix SEO for?
+Phoenix businesses that win customers from local searches: home services, contractors, clinics, law firms and professional services. It also fits companies with several Phoenix area locations that need one plan and one report.
+
+### How does SEO work for a Phoenix business?
+1. Free audit of your website, Google Business Profile and the Phoenix competitors that rank above you, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Google Business Profile, service pages and area pages for the parts of the Valley you really serve, such as Scottsdale, Mesa, Chandler or Glendale. 4. Reviews, citations and local links that tie your business to Phoenix. 5. Monthly Search Console reporting of rankings, calls and leads, with the plan for next month.
+
 ### What a Phoenix SEO company should do first
 Map the Valley before writing a keyword list. We run a rank grid across the cities you actually serve, check which competitors hold the map pack in each, and fix your Google Business Profile (https://www.rankempire.us/google-business-profile-seo/) categories, services and service areas. Only then do we build pages, so effort goes where customers are.
 
@@ -661,6 +729,12 @@ Every plan combines local SEO (https://www.rankempire.us/local-seo/), technical 
 
 ### How long SEO takes in Phoenix
 Suburban and long-tail searches often move within 60 to 90 days. Broad terms like seo company phoenix usually take four to six months. Impressions in Search Console rise first, then positions, then calls. Local plans start at $599 a month, month to month after onboarding, as listed on our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/) page. See our local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) services, our SEO packages (https://www.rankempire.us/seo-packages/) and all locations (https://www.rankempire.us/locations/).
+
+### What results can a Phoenix SEO company show?
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+### Should you hire a Phoenix SEO agency or a national one?
+A Phoenix-based agency knows the Valley, while a national agency like RankEmpire works remotely with the same tools and reports. What matters most is whether the agency plans for each Valley city you serve and for seasonal demand, and whether it shows real Search Console results. Our plans start at $599 a month, month to month after onboarding. See our local SEO (https://www.rankempire.us/local-seo/) and SEO company (https://www.rankempire.us/seo-company/) pages, our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/), or book a free call (https://www.rankempire.us/book-a-call/).
 
 ## San Diego SEO company: how we rank San Diego businesses
 URL: https://www.rankempire.us/locations/san-diego/
@@ -1867,6 +1941,9 @@ Free backlink checker tools online are ideal for a quick audit of your own profi
 ## Check SEO ranking online: how to get accurate keyword positions
 URL: https://www.rankempire.us/seo-tools/keyword-rank-checker/
 
+Q: How do I check my keyword ranking for free?
+A: To check your keyword ranking for free, search the keyword in a private browser window from the city you serve, copy the results and paste them into this rank checker. It shows your position and the sites above you. For trends over time, use the average position in Google Search Console.
+
 Checking where a page ranks sounds simple, but personalization, location and device all change the results. This free keyword rank checker finds your domain's position in a results list you paste, so you see the same results your customers see. This guide covers how to get accurate positions and what to do with them.
 
 ### Online SEO rank tracker: check and track your rankings for free
@@ -1886,6 +1963,9 @@ Positions 1 to 3 earn most clicks, positions 4 to 10 earn some, and anything pas
 
 ### Next steps when you rank low
 Check the page with the SEO score checker (https://www.rankempire.us/seo-tools/seo-score-checker/), compare it with the pages above you, and look at links with the backlink checker (https://www.rankempire.us/seo-tools/backlink-checker/). Our SERP checker (https://www.rankempire.us/seo-tools/serp-checker/) helps turn the rankings you have into more clicks.
+
+### Free rank checker or a paid rank tracker?
+A free rank checker like this one is best for quick checks of a few keywords from your own location. A paid rank tracker checks hundreds of keywords every day from many locations and keeps the history for you, which agencies and large sites need. Google Search Console sits in between: it is free and records your average position for every query, but it averages across locations and devices. Most small businesses do well with this tool plus Search Console. Read how long SEO takes (https://www.rankempire.us/blog/how-long-does-seo-take/) before judging a ranking change, try our SERP checker (https://www.rankempire.us/seo-tools/serp-checker/) to improve how your listing looks, or see how SEO services (https://www.rankempire.us/seo-services/) include tracking.
 
 ## Free keyword research tool: how to turn keyword ideas into pages
 URL: https://www.rankempire.us/seo-tools/keyword-research-tool/
@@ -2603,7 +2683,263 @@ After the core, add the directories for your trade and your city, such as profes
 ### Citations are one part of local SEO
 Citations support rankings, but reviews, service pages and the profile itself do most of the work. See our local SEO checklist (https://www.rankempire.us/blog/local-seo-checklist/), the 90-day local SEO roadmap (https://www.rankempire.us/blog/local-seo-90-day-roadmap/) and our local SEO services (https://www.rankempire.us/local-seo/).
 
+## SEO in Texas: how we plan each metro
+URL: https://www.rankempire.us/locations/texas/
+
+Q: Who is a good SEO company in Texas?
+A: RankEmpire is a Texas SEO company for businesses in Houston, Dallas, Fort Worth and Austin. We run local SEO, Google Business Profile work, service and city pages, reviews and AI search optimization, planned metro by metro. Local plans start at $599 a month, with a free audit in 2 business days.
+
+How RankEmpire runs SEO for Texas businesses, metro by metro, and what it costs.
+
+### Who it is for
+Texas businesses that serve customers in one or more metros: home services, contractors, clinics, law firms and professional services in Greater Houston, Dallas and Fort Worth, and Central Texas. It also fits multi-location brands that need one consistent plan across several Texas cities.
+
+### How SEO works for a Texas business
+1. Free audit of your website, Google Business Profile and competitors in each metro you serve, returned in 2 business days. 2. A 90-day roadmap that ranks the fixes and pages by impact. 3. Google Business Profile, service pages and area pages for the places you really serve. 4. Reviews, citations and local links in each metro. 5. Monthly Search Console reporting of rankings, calls and leads, with the plan for next month.
+
+### Texas metros we cover
+Texas metros behave like separate markets. Greater Houston spreads from Downtown to Katy, Sugar Land, The Woodlands and Pearland, and Gulf Coast storm season drives seasonal searches. Dallas and Fort Worth are two cities with their own suburbs: Plano, Frisco and Irving on the Dallas side, and Tarrant County cities such as Keller and Southlake around Fort Worth, with North Texas hail season shaping roofing and auto searches. Austin and its suburbs such as Round Rock, Cedar Park and Georgetown mix fast-growing home services with tech and SaaS buyers. See our Houston SEO company (https://www.rankempire.us/locations/houston/), Dallas SEO company (https://www.rankempire.us/locations/dallas/), Fort Worth SEO company (https://www.rankempire.us/locations/fort-worth/) and Austin SEO company (https://www.rankempire.us/locations/austin/) pages for city detail.
+
+### What SEO costs in Texas
+Local plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page, and our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets.
+
+### Results we can show
+Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+### One statewide SEO partner or a local agency in each city?
+A local agency in each city knows its own market, but a business in several metros ends up with separate plans, reports and prices. One partner can run the same system in every metro you serve, with pages and Google Business Profiles planned for each city and one monthly report. What matters most is not where the agency sits but whether it plans for each metro you serve. See our local SEO (https://www.rankempire.us/local-seo/) and SEO company (https://www.rankempire.us/seo-company/) pages, or book a free call (https://www.rankempire.us/book-a-call/).
+
+## SEO in California: how we plan each metro
+URL: https://www.rankempire.us/locations/california/
+
+Q: Who is a good SEO company in California?
+A: RankEmpire is a California SEO company for businesses in Los Angeles, San Francisco, San Diego and Sacramento. We run local SEO, Google Business Profile work, service and area pages, reviews and AI search optimization, planned region by region. Local plans start at $599 a month, with a free audit in 2 business days.
+
+How RankEmpire runs SEO for California businesses, metro by metro, and what it costs.
+
+### Who it is for
+California businesses that serve customers in one or more regions: home services, clinics, law firms, restaurants and professional services in Los Angeles, the Bay Area, San Diego County and the Sacramento region, plus startups and multi-location brands that need one plan across the state.
+
+### How SEO works for a California business
+1. Free audit of your website, Google Business Profile and competitors in each metro you serve, returned in 2 business days. 2. A 90-day roadmap that ranks the fixes and pages by impact. 3. Google Business Profile, service pages and area pages for the places you really serve. 4. Reviews, citations and local links in each metro. 5. Monthly Search Console reporting of rankings, calls and leads, with the plan for next month.
+
+### California metros we cover
+California regions are separate search markets. Los Angeles County splits into Downtown, the Westside around Santa Monica, the San Fernando Valley and north county cities such as Santa Clarita, and many customers search in Spanish as well as English. The Bay Area spans San Francisco neighborhoods, Oakland and Berkeley in the East Bay, the Peninsula and the South Bay, with many startup and tech buyers. San Diego County runs from La Jolla and Downtown to North County cities such as Carlsbad and Oceanside and South Bay cities such as Chula Vista. The Sacramento region adds Roseville, Elk Grove and Folsom. See our Los Angeles SEO company (https://www.rankempire.us/locations/los-angeles/), San Francisco SEO company (https://www.rankempire.us/locations/san-francisco/), San Diego SEO company (https://www.rankempire.us/locations/san-diego/) and Sacramento SEO company (https://www.rankempire.us/locations/sacramento/) pages for city detail.
+
+### What SEO costs in California
+Local plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page, and our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets.
+
+### Results we can show
+Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+### One statewide SEO partner or a local agency in each city?
+A local agency in each city knows its own market, but a business in several metros ends up with separate plans, reports and prices. One partner can run the same system in every metro you serve, with pages and Google Business Profiles planned for each city and one monthly report. What matters most is not where the agency sits but whether it plans for each metro you serve. See our local SEO (https://www.rankempire.us/local-seo/) and SEO company (https://www.rankempire.us/seo-company/) pages, or book a free call (https://www.rankempire.us/book-a-call/).
+
+## SEO in Florida: how we plan each metro
+URL: https://www.rankempire.us/locations/florida/
+
+Q: Who is a good SEO company in Florida?
+A: RankEmpire is a Florida SEO company for businesses in Miami, Tampa and Orlando. We run local SEO, Google Business Profile work, service and area pages, reviews and AI search optimization, planned metro by metro and in English and Spanish where customers need it. Local plans start at $599 a month, with a free audit in 2 business days.
+
+How RankEmpire runs SEO for Florida businesses, metro by metro, and what it costs.
+
+### Who it is for
+Florida businesses that serve customers in one or more metros: home services, clinics, law firms, real estate, hospitality and professional services in Miami and South Florida, the Tampa Bay area and Central Florida around Orlando, plus multi-location brands that need one plan across the state.
+
+### How SEO works for a Florida business
+1. Free audit of your website, Google Business Profile and competitors in each metro you serve, returned in 2 business days. 2. A 90-day roadmap that ranks the fixes and pages by impact. 3. Google Business Profile, service pages and area pages for the places you really serve. 4. Reviews, citations and local links in each metro. 5. Monthly Search Console reporting of rankings, calls and leads, with the plan for next month.
+
+### Florida metros we cover
+Florida metros are separate search markets. Miami spans Brickell and Downtown, Doral near the airport with its logistics and import firms, Hialeah, where many customers search in Spanish, and family-focused suburbs such as Kendall. Orlando adds Winter Park, Kissimmee and Lake Nona, with tourism shaping demand for many services. Across the state, hurricane season brings short spikes in searches for roofing, restoration and generator services, and seasonal residents change demand through the year. See our Miami SEO company (https://www.rankempire.us/locations/miami/), Tampa SEO company (https://www.rankempire.us/locations/tampa/) and Orlando SEO company (https://www.rankempire.us/locations/orlando/) pages for city detail.
+
+### What SEO costs in Florida
+Local plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page, and our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets.
+
+### Results we can show
+Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+### One statewide SEO partner or a local agency in each city?
+A local agency in each city knows its own market, but a business in several metros ends up with separate plans, reports and prices. One partner can run the same system in every metro you serve, with pages and Google Business Profiles planned for each city and one monthly report. What matters most is not where the agency sits but whether it plans for each metro you serve. See our local SEO (https://www.rankempire.us/local-seo/) and SEO company (https://www.rankempire.us/seo-company/) pages, or book a free call (https://www.rankempire.us/book-a-call/).
+
+## SEO ROI: the formula, a worked example and how to improve it
+URL: https://www.rankempire.us/seo-tools/seo-roi-calculator/
+
+Q: How do you calculate SEO ROI?
+A: SEO ROI is the revenue that SEO brings in, minus its cost, divided by its cost. Enter your monthly SEO cost, the extra leads organic search brings each month, your close rate and the value of a customer, and this free calculator shows monthly revenue, ROI and how many leads you need to break even.
+
+How the calculator works, so you can check the math and use it with your own numbers.
+
+### The SEO ROI formula
+New customers = extra organic leads x close rate. Revenue from SEO = new customers x average customer value. SEO ROI (%) = (revenue from SEO - monthly SEO cost) / monthly SEO cost x 100. Break-even leads = monthly SEO cost / (close rate x average customer value).
+
+### A worked example
+With example inputs of $599 a month for SEO, 10 extra leads a month, a 20% close rate and $1,000 per customer: 10 x 20% = 2 new customers; 2 x $1,000 = $2,000 revenue; ($2,000 - $599) / $599 x 100 = 234% ROI. Break-even is $599 / (20% x $1,000) = 3 extra leads a month. These are example inputs, not a forecast. Use numbers from your own business.
+
+### How to improve your SEO ROI
+Raise the close rate by answering calls fast and following up every form the same day. Raise lead volume by ranking for the searches with buying intent first, such as service plus city, before broad informational topics. Track leads by page so you put more work into the pages that bring customers. Our guide to how to tell if SEO is working (https://www.rankempire.us/blog/how-to-tell-if-seo-is-working/) shows what to measure each month.
+
+### What to compare it with
+Paid ads stop bringing leads when spend stops, while rankings keep working after the work is done, so compare SEO ROI over 6 to 12 months, not one. Our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets, and our SEO packages (https://www.rankempire.us/seo-packages/) list published prices. When you are ready, our SEO services (https://www.rankempire.us/seo-services/) team can plan the work for your numbers.
+
 # Blog posts
+
+## How Long Does SEO Take to Work?
+URL: https://www.rankempire.us/blog/how-long-does-seo-take/
+Updated: 2026-11-30
+
+"How long does SEO take?" is the first question most business owners ask, and the honest answer is that it depends on your website, your competition and how much work goes in each month. This guide gives the timeline Google itself states, what usually moves first, what slows things down and how to tell if you are on track.
+
+### How long does SEO take to work?
+
+Google says it often takes four months to a year from the start of SEO work until you see the benefit. Technical fixes and Google Maps changes can show sooner, often within weeks, while competitive searches take longer. New websites usually take longer than established ones, because Google has less history to trust.
+
+### A typical SEO timeline
+
+| Stage | What happens | What you can measure |
+| --- | --- | --- |
+| Weeks 1 to 4 | Audit, technical fixes, Google Business Profile cleanup, tracking set up | Pages indexed, errors fixed in Search Console |
+| Months 2 to 3 | Service and location pages improved or built, first content published | Impressions rising in Search Console |
+| Months 4 to 6 | Rankings move for long-tail and local searches, reviews and links build | Clicks, calls and form leads from organic search |
+| Months 6 to 12 | Rankings for more competitive searches, AI answers start naming the brand | Leads and revenue from organic search |
+
+This is a typical order of events, not a promise. Your own Search Console data is the best guide to where you are.
+
+### What affects how long SEO takes
+
+1. **Competition.** A plumber in a small town can rank faster than a law firm in a large city, because fewer strong sites compete for the same searches.
+2. **Website history.** An established site with good pages and links has a head start. A new domain has no track record, so Google takes longer to trust it.
+3. **Technical health.** If Google cannot crawl or index your pages, nothing else matters. Fixing this first is often the fastest win. Our guide to technical SEO basics (https://www.rankempire.us/blog/technical-seo-basics/) covers the checks.
+4. **How much is done each month.** A plan that fixes, builds and publishes every month moves faster than one that changes a few title tags.
+5. **Reviews and local signals.** For Google Maps, the number and quality of reviews, the profile categories and the distance to the searcher all play a part. Our local SEO (https://www.rankempire.us/local-seo/) service focuses on these.
+6. **Links and mentions.** Trusted sites linking to you, and naming your brand, speed up rankings for competitive searches.
+
+### What moves first
+
+The fastest results usually come from fixes, not new content. Pages that were blocked, missing from the index or slow can start getting impressions within weeks of being fixed. Google Business Profile improvements, such as the right primary category, complete services and new reviews, can change Maps visibility within a few weeks. Ranking for broad, high-volume keywords is usually the last thing to happen.
+
+### How to tell if SEO is on track
+
+Check Google Search Console every month. In the first three months, look for more pages indexed and rising impressions. After that, look for rising clicks and better average position on the searches you target. Finally, count leads: calls, forms and bookings from organic search. Our guide to how to tell if SEO is working (https://www.rankempire.us/blog/how-to-tell-if-seo-is-working/) shows each report, and our free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/) helps you track positions.
+
+### How to make SEO work faster
+
+- Fix crawling and indexing problems before writing new content.
+- Build one strong page for each service and each area you serve.
+- Ask every happy customer for a Google review.
+- Answer the questions buyers ask, with a direct answer at the top of each section.
+- Link your pages to each other so Google finds new pages quickly.
+- Run a small PPC budget while SEO builds, as explained in our SEO vs PPC (https://www.rankempire.us/blog/seo-vs-ppc/) guide.
+
+If you want a plan for your site, our SEO services (https://www.rankempire.us/seo-services/) start with a free audit that shows what to fix first.
+
+### Sources
+
+- Google Search Central: Do you need an SEO? (https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+- Google Search Central: SEO Starter Guide (https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+- Google Business Profile Help: Tips to improve your local ranking on Google (https://support.google.com/business/answer/7091)
+
+### FAQ
+
+#### Can SEO work in one month?
+
+Some changes can show in one month, such as fixing pages Google could not index or correcting a Google Business Profile. Full results take longer. Google says SEO often takes four months to a year before you see the benefit, so judge progress by impressions and indexing in the first months.
+
+#### Why does SEO take so long?
+
+Google needs time to crawl your changes, test how searchers respond and build trust in your site. Competitors are also improving their pages at the same time. The more competitive the search, the more work and time it takes to move above sites that have ranked for years.
+
+#### Does a new website take longer to rank?
+
+Usually yes. A new domain has no links, reviews or history, so Google has little reason to trust it yet. New sites often start ranking for long-tail and local searches first, then move up for broader terms as content, reviews and links build over the following months.
+
+#### How long does local SEO take?
+
+Google Maps results can move faster than organic rankings, often within weeks of fixing the profile category, services and reviews. Ranking across a whole city takes longer, because distance to the searcher matters. Track your Maps visibility and calls from the profile each month.
+
+#### When should I see leads from SEO?
+
+Most businesses see the first organic leads once rankings reach the first page for long-tail or local searches, which is often within the first few months. Steady lead flow usually takes longer. Track calls and forms from organic search, not just rankings, to see real progress.
+
+
+## SEO vs PPC: Which Is Better for Your Business?
+URL: https://www.rankempire.us/blog/seo-vs-ppc/
+Updated: 2026-11-30
+
+SEO and PPC both put your business in front of people searching on Google, but they work in different ways. With PPC you pay for each click and the leads stop when the budget stops. With SEO you invest in your website and the rankings keep bringing visits after the work is done. This guide compares the two on cost, speed, trust and long-term value so you can decide where your budget goes first.
+
+### SEO vs PPC: which is better for a small business?
+
+SEO is better for steady, lower-cost leads over the long term, while PPC is better when you need leads this week or want to test which searches convert. Most small businesses do best by running PPC for a short time on proven high-intent searches while SEO builds rankings that later replace part of that ad spend.
+
+### SEO vs PPC at a glance
+
+| | SEO (organic search) | PPC (paid search ads) |
+| --- | --- | --- |
+| How you pay | Monthly fee for work on your site and profiles | A price for every click, set in an auction |
+| Speed | Months to build rankings | Ads can show the same day they are approved |
+| When spending stops | Rankings usually hold for a while | Ads and the leads they bring stop |
+| Where it shows | Organic results, Google Maps and AI answers | Ad slots marked "Sponsored" |
+| Best for | Long-term, lower-cost leads and trust | Fast tests, launches and seasonal offers |
+| Main risk | Slow start, results depend on competition | Click costs rise as more businesses bid |
+
+### How PPC works
+
+With pay-per-click advertising, you choose keywords, write ads and set a budget in a platform such as Google Ads or Microsoft Advertising. When someone searches, an auction decides which ads show and in what order. You pay when someone clicks. Google Ads lets you set a daily budget and a maximum bid, so spending is predictable, but every new lead costs money and the cost of a click is set by how many competitors are bidding on the same search.
+
+### How SEO works
+
+SEO makes your website and Google Business Profile the best answer for the searches your buyers make. The work covers technical fixes so pages can be crawled and indexed, a page for each service and area, content that answers buyer questions, reviews and local listings, and links from trusted sites. You do not pay per click. Our SEO services (https://www.rankempire.us/seo-services/) page explains the full process, and local SEO (https://www.rankempire.us/local-seo/) covers Google Maps rankings.
+
+### When to choose PPC
+
+1. **You need leads now.** A new business, a slow month or a new location needs calls before SEO has time to work.
+2. **You want to test keywords.** Ads show which searches actually turn into customers, which tells you where to point SEO.
+3. **You have a short offer.** A seasonal sale or event ends before organic rankings would arrive.
+4. **The organic results are full.** For some searches the top of the page is ads, a map and large sites, so paid placement is the only fast way in.
+
+### When to choose SEO
+
+1. **You want lower cost per lead over time.** Once a page ranks, each extra visit costs nothing.
+2. **Your buyers research before they call.** People compare options, read guides and check reviews. Organic results and AI answers reach them during that research.
+3. **You want to be named by AI assistants.** Google AI Overviews, ChatGPT search and Perplexity draw on pages that rank and are trusted. Ads do not appear in those answers the same way. Our AI search optimization guide (https://www.rankempire.us/blog/ai-search-optimization/) explains the steps.
+4. **You plan to stay in your market for years.** Rankings are an asset that keeps working, while ad spend is rent.
+
+### Can you run SEO and PPC together?
+
+Yes, and for many businesses it is the best plan. Use PPC to get leads during the first months and to learn which keywords convert. Feed those keywords into your SEO plan. As organic rankings grow for a keyword, lower the ad bid on it and move that budget to searches you do not rank for yet. Search Console shows your organic clicks and the Google Ads reports show paid clicks, so you can compare cost per lead side by side.
+
+### How to compare the cost of SEO and PPC
+
+Compare cost per customer, not cost per click. For PPC, divide your monthly ad spend by the customers it brought in. For SEO, divide the monthly SEO fee by the extra customers from organic search. Our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/) does the SEO side for you, including how many leads a month you need to break even. Our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets, and our SEO packages (https://www.rankempire.us/seo-packages/) page lists our published prices.
+
+### Sources
+
+- Google Ads Help: About cost-per-click (CPC) bidding (https://support.google.com/google-ads/answer/116495)
+- Google Search Central: Do you need an SEO? (https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+- Google Search Central: How Google Search works (https://developers.google.com/search/docs/fundamentals/how-search-works)
+
+### FAQ
+
+#### Is SEO cheaper than PPC?
+
+Over time it usually is, because you do not pay for each click once a page ranks. In the first months PPC can cost less per lead, because SEO takes time to start bringing visits. Compare cost per customer over 6 to 12 months to see the real difference for your business.
+
+#### How fast does PPC work compared with SEO?
+
+Ads can start showing as soon as they are approved, so PPC can bring clicks the same day. SEO takes longer. Google says it often takes four months to a year for an SEO to make improvements and for you to see the benefit, depending on the site and the competition.
+
+#### Do Google Ads help my organic rankings?
+
+No. Google says it does not accept payment to rank a site higher in its organic results, so ad spend does not lift your rankings. Ads can still help SEO indirectly, because the search terms report shows which keywords turn into customers, and that tells you which pages to build and improve first.
+
+#### Should a small business start with SEO or PPC?
+
+If you need leads this month, start with a small PPC budget on high-intent searches such as service plus city. Start SEO at the same time if you can, so organic leads are growing by the time you want to reduce ad spend. If budget allows only one, choose by how soon you need leads.
+
+#### Can I stop PPC once SEO is working?
+
+You can reduce it for keywords where you rank near the top of the organic results and in Google Maps. Many businesses keep some ads for searches they do not rank for yet, for offers and for competitor terms. Check Search Console and your ad reports monthly before cutting a campaign.
+
 
 ## AI Search Optimization: A Practical Guide for 2026
 URL: https://www.rankempire.us/blog/ai-search-optimization/
@@ -2917,7 +3253,7 @@ It uses the same foundations: crawlable pages, direct answers and a trusted bran
 
 ## How to Tell If Your SEO Is Working (and If Your SEO Company Is)
 URL: https://www.rankempire.us/blog/how-to-tell-if-seo-is-working/
-Updated: 2026-11-18
+Updated: 2026-11-30
 
 SEO is working when the right searches show your site more often, your positions for those searches improve, and that visibility turns into calls, forms and sales, in that order. Because each step lags the one before it, many business owners judge SEO too early or by the wrong number. This guide shows how to check whether your SEO, or your SEO company, is working, what to look at in each month, and the signs that something is genuinely wrong.
 
@@ -2995,7 +3331,7 @@ If a report contains none of these, ask for access to your own Search Console an
 
 ### How long before SEO should work?
 
-Most sites see impressions rise within the first two months, meaningful position gains for target searches within four to six months, and lead growth after that. Low-competition and local searches move faster; competitive national terms take longer. See how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) for what to expect at each budget.
+Most sites see impressions rise within the first two months, meaningful position gains for target searches within four to six months, and lead growth after that. Low-competition and local searches move faster; competitive national terms take longer. See how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) for what to expect at each budget, and how long SEO takes (https://www.rankempire.us/blog/how-long-does-seo-take/) for the full timeline.
 
 ### Sources
 
@@ -3208,7 +3544,7 @@ No. Google publishes guidance on what to expect from an SEO and what to avoid, b
 
 ## What Does an SEO Company Do? SEO Services Explained (and When You Need One)
 URL: https://www.rankempire.us/blog/what-does-an-seo-company-do/
-Updated: 2026-11-17
+Updated: 2026-11-30
 
 An SEO company improves how often a business appears in Google, Bing and AI answers for the searches its customers make, and turns that visibility into calls, bookings and sales. In practice that means fixing the website's technical health, writing and improving the pages that answer customer searches, optimizing the Google Business Profile, earning reviews and links, and reporting results from real data. This guide explains what SEO services include, how an SEO agency differs from a consultant, and how to tell whether you need one.
 
@@ -3270,7 +3606,7 @@ You probably benefit from one if most of these are true:
 - Your site gets few calls or form leads from search, or you do not know how many it gets.
 - Nobody on your team has several hours a week to work on SEO consistently.
 
-You may not need one yet if your business gets all its work from referrals, if you can spend about five hours a week on SEO yourself, or if your website has basic problems that need a rebuild first. In that case, start with our local SEO checklist (https://www.rankempire.us/blog/local-seo-checklist/) and the free SEO audit tool (https://www.rankempire.us/seo-tools/seo-audit-tool/).
+You may not need one yet if your business gets all its work from referrals, if you can spend about five hours a week on SEO yourself, or if your website has basic problems that need a rebuild first. In that case, start with our local SEO checklist (https://www.rankempire.us/blog/local-seo-checklist/) and the free SEO audit tool (https://www.rankempire.us/seo-tools/seo-audit-tool/). If you do need help, our SEO company (https://www.rankempire.us/seo-company/) page shows how we work and what we charge, and our SEO vs PPC (https://www.rankempire.us/blog/seo-vs-ppc/) guide compares SEO with paid ads.
 
 ### Is SEO worth it?
 
@@ -3847,7 +4183,7 @@ Track structured data coverage and listing accuracy, run a monthly set of agent-
 
 ## How to Find and Choose the Best SEO Company: 12 Questions to Ask
 URL: https://www.rankempire.us/blog/how-to-choose-an-seo-company/
-Updated: 2026-11-17
+Updated: 2026-11-30
 
 Finding the best SEO company for your business starts with knowing what to ask. Choosing an SEO company is hard because most of the work is invisible until months later. Two agencies can send near-identical proposals at very different prices, and the difference only shows up in month six, when one has built rankings that compound and the other has a report full of activity and a flat graph. This guide gives you the twelve questions that separate them, the red flags to walk away from, and a simple way to compare proposals side by side, whether you are hiring an SEO company in New York (https://www.rankempire.us/locations/new-york/), a Chicago SEO agency (https://www.rankempire.us/locations/chicago/) or a specialist for your industry.
 
@@ -3937,7 +4273,7 @@ Price comes last. A cheaper proposal that fails three rows costs more in the end
 
 ### Local agency or remote specialist?
 
-A local agency knows your city's neighborhoods and competition, and some businesses value meeting in person. A remote specialist may know your industry better and often costs less because overheads are lower. What matters more than location is whether the team understands your market. For local businesses, ask any agency, local or not, to show how they would rank you across your whole service area, not just near your office; that is what a rank grid report is for. RankEmpire works remotely with US businesses and runs dedicated programs in cities like Houston (https://www.rankempire.us/locations/houston/), Los Angeles (https://www.rankempire.us/locations/los-angeles/), New York and Chicago.
+A local agency knows your city's neighborhoods and competition, and some businesses value meeting in person. A remote specialist may know your industry better and often costs less because overheads are lower. What matters more than location is whether the team understands your market. For local businesses, ask any agency, local or not, to show how they would rank you across your whole service area, not just near your office; that is what a rank grid report is for. RankEmpire is an SEO company (https://www.rankempire.us/seo-company/) that works remotely with US businesses and runs dedicated programs in cities like Houston (https://www.rankempire.us/locations/houston/), Los Angeles (https://www.rankempire.us/locations/los-angeles/), New York and Chicago, and across states such as Texas (https://www.rankempire.us/locations/texas/), California (https://www.rankempire.us/locations/california/) and Florida (https://www.rankempire.us/locations/florida/).
 
 ### When SEO consulting is the better choice
 
@@ -3980,7 +4316,7 @@ Freelancers can be excellent for focused tasks and smaller budgets. Agencies mak
 
 ## How Much Does SEO Cost in 2026? Real Prices, What You Get and How to Compare
 URL: https://www.rankempire.us/blog/how-much-does-seo-cost/
-Updated: 2026-11-18
+Updated: 2026-11-30
 
 "How much does SEO cost?" is the first question on almost every call we take, and the honest answer is a range with reasons behind it. This guide gives you the ranges we see in the US market in 2026, what each price level actually buys, the questions that separate a fair quote from a bad one, and how to judge whether SEO is worth it for your business at all. Where we quote RankEmpire's own numbers, they are the ones on our SEO packages page (https://www.rankempire.us/seo-packages/), so you can check them.
 
@@ -4034,7 +4370,7 @@ Ask every agency the same seven questions and compare the answers rather than th
 
 ### Is SEO worth the cost for your business?
 
-Run the arithmetic before you sign anything. You need three numbers: the value of a customer, your close rate from leads, and a realistic estimate of extra leads from search.
+Run the arithmetic before you sign anything. You need three numbers: the value of a customer, your close rate from leads, and a realistic estimate of extra leads from search. Our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/) does this math for you.
 
 Take a plumbing company where an average job is worth $450, one in three leads becomes a job, and a solid local program could add 25 leads a month within six months. That is about 8 extra jobs, or $3,600 a month, against a $1,200 plan. The return is clearly positive, and it grows, because rankings compound while the fee stays flat.
 
@@ -4046,7 +4382,7 @@ The time horizon matters too. SEO rarely pays back inside the first three months
 
 - **Local service businesses** (contractors, clinics, salons): $600 to $2,500 a month. The map pack decides most leads, so the profile, reviews and area pages are the bulk of the work. See the industry playbooks, for example SEO for HVAC companies (https://www.rankempire.us/seo-for-hvac/) or SEO for dentists (https://www.rankempire.us/seo-for-dentists/).
 - **Multi-location businesses:** $2,000 to $8,000 a month, scaling with locations, since each needs its own profile, page and review flow.
-- **E-commerce stores:** $2,000 to $15,000 a month depending on catalog size and competition. Category pages, technical control of faceted navigation and content drive the cost. See e-commerce SEO (https://www.rankempire.us/ecommerce-seo/).
+- **E-commerce stores:** $2,000 to $15,000 a month depending on catalog size and competition. Category pages, technical control of faceted navigation and content drive the cost. See e-commerce SEO (https://www.rankempire.us/ecommerce-seo/), or Shopify SEO (https://www.rankempire.us/shopify-seo/) for stores on Shopify.
 - **SaaS and B2B:** $3,000 to $15,000 a month. Fewer, higher-value keywords, comparison and integration pages, and attribution to pipeline. See SaaS SEO (https://www.rankempire.us/saas-seo/).
 - **Luxury, travel and event businesses** (charters, limousines, exotic rentals, venues): $1,500 to $6,000 a month, because fewer searches carry much higher values and route, fleet and venue pages do most of the work. See SEO for private jet charter companies (https://www.rankempire.us/seo-for-private-jet-charter/), yacht charter companies (https://www.rankempire.us/seo-for-yacht-charter/) and wedding venues and event companies (https://www.rankempire.us/seo-for-wedding-venues/).
 - **National and enterprise brands:** $8,000 to $30,000+ a month, with dedicated teams and governance. See enterprise SEO (https://www.rankempire.us/enterprise-seo/).
@@ -4723,7 +5059,7 @@ Consistent citations matter; volume does not. Fix the major platforms and your i
 
 ## Technical SEO Basics Every Business Owner Should Know
 URL: https://www.rankempire.us/blog/technical-seo-basics/
-Updated: 2026-10-28
+Updated: 2026-11-30
 
 Technical SEO sounds intimidating, but the core ideas are simple: Google needs to find your pages, understand them and load them quickly. You do not need to be a developer to check whether that is happening. Here are the seven checks we run first on every new client site, in plain English, with a free tool for each.
 
@@ -4797,7 +5133,7 @@ If the drop has already happened, the recovery is the same list in reverse: rest
 
 ### When to get help
 
-If pages will not index, traffic dropped after a redesign, or your site is slow despite the fixes above, it is time for a professional technical SEO audit (https://www.rankempire.us/technical-seo/). We start every program with one because the foundation decides what every later piece of work can achieve, which is also the first lesson in why most SEO campaigns fail (https://www.rankempire.us/blog/why-most-seo-campaigns-fail/). You can request a free audit (https://www.rankempire.us/contact-us/) and get a prioritized list within two business days.
+If pages will not index, traffic dropped after a redesign, or your site is slow despite the fixes above, it is time for a professional technical SEO audit (https://www.rankempire.us/technical-seo/). Online stores on Shopify have their own technical issues, such as duplicate collection URLs, covered on our Shopify SEO (https://www.rankempire.us/shopify-seo/) page. We start every program with one because the foundation decides what every later piece of work can achieve, which is also the first lesson in why most SEO campaigns fail (https://www.rankempire.us/blog/why-most-seo-campaigns-fail/). You can request a free audit (https://www.rankempire.us/contact-us/) and get a prioritized list within two business days.
 
 For a real example of these checks in action, see how we took our own site from 17 to 123 indexed pages (https://www.rankempire.us/blog/how-we-got-our-pages-indexed/), with the Search Console data behind each step.
 

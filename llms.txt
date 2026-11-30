@@ -118,8 +118,13 @@ Published results: 3.5M+ clicks and 435M+ impressions tracked in client Google S
 - [SEO company in Fort Worth, TX](https://www.rankempire.us/locations/fort-worth/): RankEmpire is an SEO company serving Fort Worth and Tarrant County, including Downtown, the Near Southside, the Cultural District, the Stockyards, Alliance, Keller, Southlake, Arlington, Burleson and Weatherford.
 - [SEO company in Kansas City, MO](https://www.rankempire.us/locations/kansas-city/): RankEmpire is an SEO agency serving Kansas City in Missouri and Kansas, including Downtown, the Crossroads, Westport, the Country Club Plaza, the River Market, Overland Park, Olathe, Lee's Summit, Independence and Kansas City, Kansas.
 - [SEO company in Sacramento, CA](https://www.rankempire.us/locations/sacramento/): RankEmpire is an SEO company serving Sacramento and the capital region, including Downtown, Midtown, East Sacramento, Land Park, Natomas, Roseville, Elk Grove, Folsom, Rocklin and Davis.
+- [Texas SEO company (Houston, Dallas, Fort Worth, Austin)](https://www.rankempire.us/locations/texas/): RankEmpire is a Texas SEO company for businesses in Houston, Dallas, Fort Worth and Austin.
+- [California SEO company (Los Angeles, San Francisco, San Diego, Sacramento)](https://www.rankempire.us/locations/california/): RankEmpire is a California SEO company for businesses in Los Angeles, San Francisco, San Diego and Sacramento.
+- [Florida SEO company (Miami, Tampa, Orlando)](https://www.rankempire.us/locations/florida/): RankEmpire is a Florida SEO company for businesses in Miami, Tampa and Orlando.
 
 ## Guides
+- [How Long Does SEO Take to Work?](https://www.rankempire.us/blog/how-long-does-seo-take/): How long SEO takes, with the timeline Google states, what moves first, what slows it down and how to tell if your SEO is on track.
+- [SEO vs PPC: Which Is Better for Your Business?](https://www.rankempire.us/blog/seo-vs-ppc/): SEO vs PPC compared on cost, speed and long-term value, with a table, when to choose each and how to run both together.
 - [AI Search Optimization: A Practical Guide for 2026](https://www.rankempire.us/blog/ai-search-optimization/): How Google AI Overviews, ChatGPT, Perplexity, Copilot and Gemini find sources, and an 8-step checklist to get your business recommended.
 - [How to Show Up in Google AI Overviews: 7 Steps](https://www.rankempire.us/blog/how-to-show-up-in-google-ai-overviews/): How Google picks the pages it links in AI Overviews, what Google says is required, and 7 steps to get your pages cited, plus how to track it.
 - [Best Generative Engine Optimization Tools for Tracking AI Visibility](https://www.rankempire.us/blog/best-generative-engine-optimization-tools/): The best generative engine optimization tools to track brand mentions and citations in ChatGPT, Perplexity, Gemini and AI Overviews.
@@ -143,9 +148,12 @@ Published results: 3.5M+ clicks and 435M+ impressions tracked in client Google S
 
 ## Free SEO tools
 - [All tools](https://www.rankempire.us/seo-tools/): eleven browser-based checkers for audits, meta tags, schema, sitemaps, robots.txt, keywords, rankings and backlinks. Nothing is sent to a server.
+- [SEO ROI calculator](https://www.rankempire.us/seo-tools/seo-roi-calculator/): SEO ROI is the revenue that SEO brings in, minus its cost, divided by its cost.
+- [Keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/): To check your keyword ranking for free, search the keyword in a private browser window from the city you serve, copy the results and paste them into this rank checker.
+- [Website SEO checker](https://www.rankempire.us/seo-tools/website-seo-checker/)
 
 ## Company
-- [About](https://www.rankempire.us/about-us/)
+- [About RankEmpire: brand facts](https://www.rankempire.us/about-us/)
 - [Team and founder](https://www.rankempire.us/our-team/)
 - [Contact and free audit](https://www.rankempire.us/contact-us/)
 
