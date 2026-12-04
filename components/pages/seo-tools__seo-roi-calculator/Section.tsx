@@ -1,4 +1,3 @@
-import Script from 'next/script';
 
 export default function Section() {
     return (
@@ -34,7 +33,7 @@ export default function Section() {
           </span>
         </div>
       </div>
-      <Script src="/assets/roi.js?v=1" strategy="lazyOnload" />
+      <script src="/assets/roi.js?v=1" defer />
     </section>
   );
 }

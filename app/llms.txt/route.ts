@@ -48,6 +48,10 @@ ${line('seo-tools/website-seo-checker', 'Website SEO checker')}
 - [Sitemap index](${site.url}/sitemap.xml)
 - [Blog RSS](${site.url}/blog/feed.xml)
 - [Full text for AI assistants](${site.url}/llms-full.txt): every page's direct answer and guide, plus all blog posts.
+
+## For AI agents
+- Markdown: request any page with \`Accept: text/markdown\`, or add \`index.md\` to its URL (e.g. ${site.url}/seo-packages/index.md).
+- [MCP server card](${site.url}/.well-known/mcp/server-card.json): a read-only MCP server at ${site.url}/mcp with tools to search pages, read a page as Markdown and list a section.
 `;
   return new Response(txt, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600' } });
 }

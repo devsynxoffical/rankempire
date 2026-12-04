@@ -1,7 +1,7 @@
 import site from '@/content/site.json';
 import cities from '@/content/cities.json';
 
-// The one Organization entity for the whole site (same @id everywhere). Typed OnlineBusiness, a
+// The one Organization entity for the whole site (same @id everywhere). Typed Organization plus OnlineBusiness, a
 // schema.org Organization subtype Google supports, because RankEmpire has no public street address:
 // LocalBusiness types (e.g. ProfessionalService) require one and fail validation without it.
 export const ORG_ID = `${site.url}/#org`;
@@ -10,7 +10,7 @@ export function orgJson() {
   const sameAs = Object.values(site.socials).filter(Boolean);
   return {
     '@context': 'https://schema.org',
-    '@type': 'OnlineBusiness',
+    '@type': ['Organization', 'OnlineBusiness'],
     '@id': ORG_ID,
     name: site.name,
     alternateName: site.alternateName,

@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import site from '@/content/site.json';
 
 // Google Analytics 4 plus lead-action tracking.
@@ -30,11 +29,11 @@ export default function Analytics() {
     <>
       {id && (
         <>
-          <Script src={`https://www.googletagmanager.com/gtag/js?id=${id}`} strategy="afterInteractive" />
-          <Script id="ga4" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${id}');` }} />
+          <script src={`https://www.googletagmanager.com/gtag/js?id=${id}`} async />
+          <script id="ga4" dangerouslySetInnerHTML={{ __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${id}');` }} />
         </>
       )}
-      <Script id="lead-events" strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: TRACK }} />
+      <script id="lead-events" dangerouslySetInnerHTML={{ __html: TRACK }} />
     </>
   );
 }

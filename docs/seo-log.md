@@ -384,3 +384,10 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 8. **Real client case study** once the details of the work behind a verified result are shared.
 9. **Bing:** all 131 URLs submitted; watch InIndex (1 on 12 Nov) and URL crawl dates; add RankEmpire to Bing Places (owner).
 10. **OpenSEO credits** for search volume data on new targets.
+
+## 4 Dec 2026: agent readiness
+- MCP server card at /.well-known/mcp/server-card.json, read-only MCP endpoint at /mcp (search_pages, get_page, list_pages).
+- Organization schema: the #org node is now typed Organization plus OnlineBusiness.
+- robots.txt: Content-Signal search=yes, ai-input=yes, ai-train=yes (matches the open AI crawler policy).
+- Page weight: the static build no longer ships the unused React runtime and inline payload; homepage HTML 428 KB to 145 KB. Tracking scripts unchanged in code, now plain script tags.
+- Markdown twin (index.md) for every page, served for Accept: text/markdown; Link headers point to llms.txt, the Markdown twin and the MCP card.

@@ -4,6 +4,7 @@
 set -euo pipefail
 ROOT=$(git rev-parse --show-toplevel); cd "$ROOT"
 STATIC_EXPORT=1 NODE_OPTIONS=--max-old-space-size=3072 npx next build >/dev/null
+node scripts/agent-ready.mjs out   # strip unused React runtime, write Markdown twins and the MCP page index
 WT=$(mktemp -d); git fetch -q origin hostinger
 git worktree add -q "$WT" origin/hostinger --detach
 ( cd "$WT" && git checkout -q -B hostinger origin/hostinger \

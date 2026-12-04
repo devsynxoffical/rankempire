@@ -15,7 +15,7 @@ export default function PostSchema({ post, wordCount, faq }: { post: Post; wordC
       description: post.description,
       image: [{ '@type': 'ImageObject', url: `${site.url}${post.image}`, width: post.imageWidth, height: post.imageHeight, caption: post.imageAlt }],
       author: [{ '@type': 'Person', '@id': PERSON_ID, name: site.founder.name, url: site.founder.url, jobTitle: site.founder.jobTitle }],
-      publisher: { '@type': 'OnlineBusiness', '@id': ORG_ID, name: site.name, url: `${site.url}/`, logo: { '@type': 'ImageObject', url: site.logo.url, width: site.logo.width, height: site.logo.height } },
+      publisher: { '@type': ['Organization', 'OnlineBusiness'], '@id': ORG_ID, name: site.name, url: `${site.url}/`, logo: { '@type': 'ImageObject', url: site.logo.url, width: site.logo.width, height: site.logo.height } },
       datePublished: post.published,
       dateModified: post.modified,
       wordCount,
