@@ -1,0 +1,22 @@
+{
+  "name": "rankempire-site",
+  "title": "RankEmpire",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for www.rankempire.us, a US SEO, AEO and GEO agency. Search the site's services, industry playbooks, city pages, guides and free SEO tools, and read any page as Markdown.",
+  "websiteUrl": "https://www.rankempire.us/",
+  "documentationUrl": "https://www.rankempire.us/llms.txt",
+  "iconUrl": "https://www.rankempire.us/img/logo.png",
+  "endpoint": "https://www.rankempire.us/mcp",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": { "name": "rankempire-site", "title": "RankEmpire", "version": "1.0.0" },
+  "transport": { "type": "streamable-http", "endpoint": "https://www.rankempire.us/mcp" },
+  "remotes": [{ "type": "streamable-http", "url": "https://www.rankempire.us/mcp" }],
+  "capabilities": { "tools": { "listChanged": false } },
+  "authentication": { "required": false, "schemes": [] },
+  "tools": [
+    { "name": "search_pages", "description": "Search the site's pages by keyword. Returns paths, titles and summaries." },
+    { "name": "get_page", "description": "Return one page as Markdown, by path." },
+    { "name": "list_pages", "description": "List the pages in a section: services, industries, locations, blog, tools or company." }
+  ],
+  "contact": { "url": "https://www.rankempire.us/contact-us/" }
+}

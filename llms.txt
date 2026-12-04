@@ -161,3 +161,7 @@ Published results: 3.5M+ clicks and 435M+ impressions tracked in client Google S
 - [Sitemap index](https://www.rankempire.us/sitemap.xml)
 - [Blog RSS](https://www.rankempire.us/blog/feed.xml)
 - [Full text for AI assistants](https://www.rankempire.us/llms-full.txt): every page's direct answer and guide, plus all blog posts.
+
+## For AI agents
+- Markdown: request any page with `Accept: text/markdown`, or add `index.md` to its URL (e.g. https://www.rankempire.us/seo-packages/index.md).
+- [MCP server card](https://www.rankempire.us/.well-known/mcp/server-card.json): a read-only MCP server at https://www.rankempire.us/mcp with tools to search pages, read a page as Markdown and list a section.

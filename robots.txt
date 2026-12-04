@@ -29,10 +29,14 @@ User-agent: Bingbot
 Allow: /
 
 User-agent: *
+# Content Signals (https://contentsignals.org): how this site's content may be used
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://www.rankempire.us/sitemap.xml
 # AI-readable site summary
 # https://www.rankempire.us/llms.txt
+# Markdown version of any page: send Accept: text/markdown, or add index.md to the page URL
+# MCP server card: https://www.rankempire.us/.well-known/mcp/server-card.json
 Host: https://www.rankempire.us
 
