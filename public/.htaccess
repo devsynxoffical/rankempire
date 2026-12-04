@@ -53,11 +53,11 @@ AddCharset UTF-8 .html .txt .xml .css .js .md .json
   </FilesMatch>
   # Agent discovery (RFC 8288): every page points at llms.txt, its Markdown twin and the MCP server card
   <FilesMatch "^index\.html$">
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", <index.md>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", <index.md>; rel="alternate"; type="text/markdown", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
     Header append Vary "Accept"
   </FilesMatch>
   <FilesMatch "^index\.md$">
-    Header set Link "<./>; rel=\"canonical\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header set Link '<./>; rel="canonical", </llms.txt>; rel="describedby"; type="text/plain"'
     Header append Vary "Accept"
   </FilesMatch>
   <FilesMatch "^server-card\.json$">
