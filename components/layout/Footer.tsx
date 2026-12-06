@@ -1,5 +1,9 @@
 import PreferredSource from '@/components/sections/PreferredSource';
 import site from '@/content/site.json';
+import posts from '@/content/posts.json';
+
+// Newest guides linked from every page so new posts get crawled and indexed quickly.
+const LATEST = [...posts].sort((a, b) => (b.published || '').localeCompare(a.published || '')).slice(0, 4);
 
 const LABELS: Record<string, string> = { facebook: 'Facebook', linkedin: 'LinkedIn', instagram: 'Instagram', youtube: 'YouTube', x: 'X/Twitter' };
 
@@ -101,6 +105,13 @@ export default function Footer() {
           </a>
         </nav>
         {"\n"}
+        <div className="ffl">
+          <span className="fh">{"Latest guides"}</span>
+          {LATEST.map((p) => (
+            <a key={p.slug} href={`/blog/${p.slug}/`} style={{ whiteSpace: 'normal', fontSize: '15px', lineHeight: 1.3, maxWidth: '100%' }}>{p.title.split(':')[0]}</a>
+          ))}
+          <a href="/seo-tools/seo-roi-calculator/" style={{ whiteSpace: 'normal', fontSize: '15px', lineHeight: 1.3, maxWidth: '100%' }}>{"SEO ROI calculator"}</a>
+        </div>
         <div className="ffl">
           <span className="fh">
             {socials.length ? "Follow us" : "Explore"}
