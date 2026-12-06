@@ -111,9 +111,7 @@ export default function Footer() {
             <a key={p.slug} href={`/blog/${p.slug}/`} style={{ whiteSpace: 'normal', fontSize: '15px', lineHeight: 1.3, maxWidth: '100%' }}>{p.title.split(':')[0]}</a>
           ))}
           <a href="/seo-tools/seo-roi-calculator/" style={{ whiteSpace: 'normal', fontSize: '15px', lineHeight: 1.3, maxWidth: '100%' }}>{"SEO ROI calculator"}</a>
-        </div>
-        <div className="ffl">
-          <span className="fh">
+          <span className="fh" style={{ display: 'block', marginTop: '28px' }}>
             {socials.length ? "Follow us" : "Explore"}
           </span>
           {socials.length ? socials.map(([label, href]) => (
