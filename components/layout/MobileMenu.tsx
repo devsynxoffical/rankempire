@@ -247,6 +247,21 @@ export default function MobileMenu() {
           <a href="/locations/orlando/">
             {"Orlando"}
           </a>
+          <a href="/locations/uk/">
+            {"SEO Agency for the UK"}
+          </a>
+          <a href="/locations/australia/">
+            {"SEO Agency for Australia"}
+          </a>
+          <a href="/locations/canada/">
+            {"SEO Agency for Canada"}
+          </a>
+          <a href="/locations/germany/">
+            {"SEO Agency for Germany"}
+          </a>
+          <a href="/locations/uae/">
+            {"SEO Agency for Dubai and the UAE"}
+          </a>
         </div>
       </details>
       <details>

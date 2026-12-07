@@ -548,5 +548,45 @@
     "q": "How do I check my keyword ranking for free?",
     "a": "To check your keyword ranking for free, search the keyword in a private browser window from the city you serve, copy the results and paste them into this rank checker. It shows your position and the sites above you. For trends over time, use the average position in Google Search Console.",
     "description": "Free keyword rank checker: see your Google position for any keyword and which competitors rank above you."
+  },
+  "seo-experts": {
+    "q": "Who are the SEO experts at RankEmpire?",
+    "a": "RankEmpire's SEO experts are a senior team led by founder Gaurav Kapoor, who has 12+ years in search and leads every account personally. They handle technical SEO, local SEO, content and links, and report results from Google Search Console. Plans start at $599 a month, with a free audit in 2 business days.",
+    "description": "Hire SEO experts led by a strategist with 12+ years in search. Technical, local and content SEO, a free audit in 2 business days, month to month."
+  },
+  "aeo-experts": {
+    "q": "What does an AEO expert do?",
+    "a": "An AEO expert finds the questions your buyers ask and structures your pages so search engines and AI assistants quote your answer. RankEmpire's AEO experts handle question research, answer-first writing, schema markup, featured snippets and AI Overview citations. AEO is included in every plan, from $599 a month, with a free audit in 2 business days.",
+    "description": "AEO experts who get your pages into featured snippets, People Also Ask, voice answers and AI Overviews. Free audit in 2 business days, month to month."
+  },
+  "geo-experts": {
+    "q": "What does a GEO expert do?",
+    "a": "A GEO expert makes AI assistants such as ChatGPT, Perplexity, Gemini and Copilot name and cite your business. RankEmpire's GEO experts audit how AI describes you today, fix crawler access, publish clear brand facts and citable content, and track your mentions. GEO is included in every plan, from $599 a month, with a free audit.",
+    "description": "GEO experts who get your brand named and cited in ChatGPT, Perplexity, Gemini, Copilot and Google AI Overviews. Free audit in 2 business days."
+  },
+  "locations/uk": {
+    "q": "Who is a good SEO agency for UK businesses?",
+    "a": "RankEmpire is an SEO agency that works with UK businesses in London, Manchester, Birmingham, Leeds, Glasgow and beyond. We run local SEO, Google Business Profile work, UK-spelling content, reviews and AI search optimisation for google.co.uk. Plans start at $599 a month, priced in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for UK businesses in London, Manchester, Birmingham and beyond: local SEO, Google Maps and AI search from $599 a month. Free audit."
+  },
+  "locations/australia": {
+    "q": "Who is a good SEO agency for Australian businesses?",
+    "a": "RankEmpire is an SEO agency that works with Australian businesses in Sydney, Melbourne, Brisbane, Perth, Adelaide and beyond. We run local SEO, Google Business Profile work, Australian-spelling content, reviews and AI search optimisation for google.com.au. Plans start at $599 a month, priced in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for Australian businesses in Sydney, Melbourne, Brisbane and Perth: local SEO, Google Maps and AI search from $599 a month. Free audit."
+  },
+  "locations/canada": {
+    "q": "Who is a good SEO company for Canadian businesses?",
+    "a": "RankEmpire is an SEO company that works with Canadian businesses in Toronto, Vancouver, Montreal, Calgary, Ottawa and beyond. We run local SEO, Google Business Profile work, content, reviews and AI search optimization for google.ca, with French pages planned where customers search in French. Plans start at $599 a month in US dollars, with a free audit.",
+    "description": "SEO company for Canadian businesses in Toronto, Vancouver, Montreal and Calgary: local SEO, Google Maps and AI search from $599 a month. Free audit."
+  },
+  "locations/germany": {
+    "q": "Who is a good SEO agency for Germany?",
+    "a": "RankEmpire is an SEO agency that works with businesses in Germany and with international brands entering the German market. We run technical SEO, local SEO, Google Business Profile work, content planning and AI search optimization for google.de, in English and German. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for businesses in Germany and for brands entering the German market: SEO, AEO and AI search for google.de from $599 a month. Free audit."
+  },
+  "locations/uae": {
+    "q": "Who is a good SEO agency in Dubai and the UAE?",
+    "a": "RankEmpire is an SEO agency that works with businesses in Dubai, Abu Dhabi, Sharjah and across the UAE. We run local SEO, Google Business Profile and Maps work, content, reviews and AI search optimization for google.ae, planned in English and Arabic. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for businesses in Dubai, Abu Dhabi and Sharjah: local SEO, Google Maps and AI search in English and Arabic from $599 a month. Free audit."
   }
 }

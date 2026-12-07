@@ -20,6 +20,7 @@ import WhoItIsFor from '@/components/pages/international-seo/WhoItIsFor';
 import Comparison from '@/components/pages/international-seo/Comparison';
 import Pricing from '@/components/pages/international-seo/Pricing';
 import Faq from '@/components/pages/international-seo/Faq';
+import RelatedLinks from '@/components/sections/RelatedLinks';
 import Pmq from '@/components/sections/Pmq';
 import Related from '@/components/pages/international-seo/Related';
 import Robo from '@/components/sections/Robo';
@@ -59,6 +60,7 @@ export default function Page() {
         <Comparison />
         <DeepGuide slug="international-seo" />
         <Pricing />
+        <RelatedLinks eyebrow="By country" title="SEO by country" items={[{"href": "/locations/uk/", "label": "SEO agency for the UK"}, {"href": "/locations/australia/", "label": "SEO agency for Australia"}, {"href": "/locations/canada/", "label": "SEO agency for Canada"}, {"href": "/locations/germany/", "label": "SEO agency for Germany"}, {"href": "/locations/uae/", "label": "SEO agency for Dubai and the UAE"}]} />
         <Faq />
         <Pmq />
         <Related />

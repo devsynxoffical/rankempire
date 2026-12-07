@@ -17,6 +17,7 @@ import Process from '@/components/pages/aeo/Process';
 import WhoItIsFor from '@/components/pages/aeo/WhoItIsFor';
 import Pricing from '@/components/pages/aeo/Pricing';
 import Faq from '@/components/pages/aeo/Faq';
+import RelatedLinks from '@/components/sections/RelatedLinks';
 import Pmq from '@/components/sections/Pmq';
 import Related from '@/components/pages/aeo/Related';
 import Robo from '@/components/sections/Robo';
@@ -53,6 +54,7 @@ export default function Page() {
         <WhoItIsFor />
         <DeepGuide slug="aeo" />
         <Pricing />
+        <RelatedLinks eyebrow="Meet the experts" title="Talk to the people who do the work" items={[{"href": "/seo-experts/", "label": "SEO Experts"}, {"href": "/aeo-experts/", "label": "AEO Experts"}, {"href": "/geo-experts/", "label": "GEO Experts"}]} />
         <Faq />
         <Pmq />
         <Related />

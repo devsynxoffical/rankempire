@@ -10,6 +10,7 @@ import SearchSurfaces from '@/components/sections/SearchSurfaces';
 import V0 from '@/components/pages/locations/V0';
 import Cities from '@/components/pages/locations/Cities';
 import WhyItMatters from '@/components/pages/locations/WhyItMatters';
+import RelatedLinks from '@/components/sections/RelatedLinks';
 import Pmq from '@/components/sections/Pmq';
 import Robo from '@/components/sections/Robo';
 
@@ -35,6 +36,7 @@ export default function Page() {
         <V0 />
         <SearchSurfaces slug="locations" kind="hub" audience="your business" kw="local seo company near me" question="Do I need a local SEO company in my city?" />
         <Cities />
+        <RelatedLinks eyebrow="Outside the United States" title="Countries we work in" items={[{"href": "/locations/uk/", "label": "SEO agency for the UK"}, {"href": "/locations/australia/", "label": "SEO agency for Australia"}, {"href": "/locations/canada/", "label": "SEO agency for Canada"}, {"href": "/locations/germany/", "label": "SEO agency for Germany"}, {"href": "/locations/uae/", "label": "SEO agency for Dubai and the UAE"}]} />
         <WhyItMatters />
         <DeepGuide slug="locations" />
         <Pmq />

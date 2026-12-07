@@ -30,6 +30,18 @@ ${line('locations/texas', 'Texas SEO company (Houston, Dallas, Fort Worth, Austi
 ${line('locations/california', 'California SEO company (Los Angeles, San Francisco, San Diego, Sacramento)')}
 ${line('locations/florida', 'Florida SEO company (Miami, Tampa, Orlando)')}
 
+## International markets
+${line('locations/uk', 'SEO agency for the UK')}
+${line('locations/australia', 'SEO agency for Australia')}
+${line('locations/canada', 'SEO agency for Canada')}
+${line('locations/germany', 'SEO agency for Germany')}
+${line('locations/uae', 'SEO agency for Dubai and the UAE')}
+
+## Our experts
+${line('seo-experts', 'SEO Experts')}
+${line('aeo-experts', 'AEO Experts')}
+${line('geo-experts', 'GEO Experts')}
+
 ## Guides
 ${posts.map((p) => `- [${p.title}](${site.url}/blog/${p.slug}/): ${p.description}`).join('\n')}
 

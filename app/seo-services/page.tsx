@@ -22,6 +22,7 @@ import WhoItIsFor from '@/components/pages/seo-services/WhoItIsFor';
 import Comparison from '@/components/pages/seo-services/Comparison';
 import Pricing from '@/components/pages/seo-services/Pricing';
 import Faq from '@/components/pages/seo-services/Faq';
+import RelatedLinks from '@/components/sections/RelatedLinks';
 import Pmq from '@/components/sections/Pmq';
 import Related from '@/components/pages/seo-services/Related';
 import Robo from '@/components/sections/Robo';
@@ -63,6 +64,7 @@ export default function Page() {
         <Comparison />
         <DeepGuide slug="seo-services" />
         <Pricing />
+        <RelatedLinks eyebrow="Meet the experts" title="Talk to the people who do the work" items={[{"href": "/seo-experts/", "label": "SEO Experts"}, {"href": "/aeo-experts/", "label": "AEO Experts"}, {"href": "/geo-experts/", "label": "GEO Experts"}]} />
         <Faq />
         <Pmq />
         <Related />
