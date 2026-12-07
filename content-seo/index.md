@@ -326,7 +326,7 @@ Content SEO is the planning, writing and updating of pages so they match what pe
 
 ### Key facts
 
-Who it is for: businesses that need pages and articles that rank and convert. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: search intent research, content briefs, writing, updates and internal links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: businesses that need pages and articles that rank and convert. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: search intent research, content briefs, writing, updates and internal links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### Start with search intent
 

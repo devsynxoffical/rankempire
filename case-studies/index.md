@@ -1,6 +1,6 @@
 ---
 title: "SEO Case Studies & Results: 3.5M+ Clicks | RankEmpire"
-description: "9 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands."
+description: "13 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands."
 url: https://www.rankempire.us/case-studies/
 ---
 
@@ -188,13 +188,13 @@ No mockups and no estimates. These are live performance reports from client acco
 
 **435M+**impressions in Search Console
 
-**9**verified reports published
+**13**verified reports published
 
 **100%**real screenshots, zero mockups
 
 Jump to verified report
 
-01 Progenius Students02 Education website03 Publisher network04 Digital agency, France05 SaaS analytics blog06 Home services company07 SEO consultant site08 E-commerce store09 B2B SaaS tool
+01 Progenius Students02 Education website03 Publisher network04 Digital agency, France05 SaaS analytics blog06 Home services company07 SEO consultant site08 E-commerce store09 B2B SaaS tool10 149K clicks, 16 months11 Growth account, 6 months12 High-CTR account, 12 months13 Early-stage account, 7 months
 
 Verified client result · Case 01
 
@@ -429,6 +429,118 @@ search.google.com / search-console / performance *Live client data*
 **+104% CTR Increase**metadata & title impact
 
 **+47% Clicks Lift**quarter-over-quarter growth
+
+Verified client result · Case 10
+
+### 149K Clicks and 1.03M Impressions in 16 Months
+
+Verified Google Search Console report from a client account: 149K clicks, 1.03M impressions, 14.5% CTR and 11.3 average position across 16 months.
+
+**149 K**Total clicks from Google
+
+**1.03 M**Total impressions
+
+**14.5%**Average click-through rate
+
+**11.3**Average position
+
+Client account Search type: Web 16 months, Aug 2025 to Dec 2026
+
+[Read the full case study](https://www.rankempire.us/case-studies/149k-clicks-16-months/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 149K clicks, 1.03M impressions, 14.5% CTR and 11.3 average position across 16 months.](https://www.rankempire.us/img/r-gsc11.webp)
+
+**14.5% CTR** 16-month average
+
+**149K clicks**counted by Google
+
+Verified client result · Case 11
+
+### From Near Zero to 468K Impressions in 6 Months
+
+Verified Google Search Console report from a client account: 6.91K clicks, 468K impressions and 8.6 average position, grown from near zero in 6 months.
+
+**6.91 K**Total clicks from Google
+
+**468 K**Total impressions
+
+**1.5%**Average click-through rate
+
+**8.6**Average position
+
+Client account Search type: Web 6 months, Aug 2025 to Feb 2026
+
+[Read the full case study](https://www.rankempire.us/case-studies/468k-impressions-6-months/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 6.91K clicks, 468K impressions and 8.6 average position, grown from near zero in 6 months.](https://www.rankempire.us/img/r-gsc12.webp)
+
+**468K impressions**from near zero
+
+**Avg. position 8.6**page one average
+
+Verified client result · Case 12
+
+### 74.7K Clicks at a 16% CTR Over 12 Months
+
+Verified Google Search Console report from a client account: 74.7K clicks, 465K impressions, 16% CTR and an average position of 8 across 12 months.
+
+**74.7 K**Total clicks from Google
+
+**465 K**Total impressions
+
+**16%**Average click-through rate
+
+**8**Average position
+
+Client account Search type: Web 12 months, Dec 2025 to Dec 2026
+
+[Read the full case study](https://www.rankempire.us/case-studies/74k-clicks-16-percent-ctr/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 74.7K clicks, 465K impressions, 16% CTR and an average position of 8 across 12 months.](https://www.rankempire.us/img/r-gsc13.webp)
+
+**16% CTR** 12-month average
+
+**Avg. position 8**page one average
+
+Verified client result · Case 13
+
+### 1.97K Clicks and 34.9K Impressions in Under 7 Months
+
+Verified Google Search Console report from a client account: 1.97K clicks, 34.9K impressions and a 5.6% CTR, grown from a few clicks a week in 7 months.
+
+**1.97 K**Total clicks from Google
+
+**34.9 K**Total impressions
+
+**5.6%**Average click-through rate
+
+**7 mo**Reporting period
+
+Client account Search Console report Under 7 months, May to Dec 2026
+
+[Read the full case study](https://www.rankempire.us/case-studies/1-97k-clicks-7-months/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 1.97K clicks, 34.9K impressions and a 5.6% CTR, grown from a few clicks a week in 7 months.](https://www.rankempire.us/img/r-gsc14.webp)
+
+**5.6% CTR**above typical levels
+
+**About 10x impressions** May to November
 
 [Get results like this](https://www.rankempire.us/contact-us/)
 

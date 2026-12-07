@@ -45,7 +45,7 @@ The numbers behind our national SEO work come straight from clients' Search Cons
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 9 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 13 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Overview
 
@@ -345,7 +345,7 @@ National SEO services help brands that sell everywhere rank for competitive, non
 
 ### Key facts
 
-Who it is for: brands that sell across the whole United States. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: keyword strategy, content at scale, digital PR and technical SEO. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: brands that sell across the whole United States. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: keyword strategy, content at scale, digital PR and technical SEO. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### What our national SEO services include
 

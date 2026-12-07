@@ -45,7 +45,7 @@ The numbers behind our UAE SEO work come straight from clients' Search Console a
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 9 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 13 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Guide
 
@@ -85,7 +85,7 @@ Our team works US business hours. Calls are booked in Gulf Standard Time at a ti
 
 ### Results we can show
 
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
 
 ### Other countries we work in
 

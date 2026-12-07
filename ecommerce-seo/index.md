@@ -332,7 +332,7 @@ Ecommerce SEO helps online stores rank category and product pages for the search
 
 ### Key facts
 
-Who it is for: online stores that want more organic revenue. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and product page optimization, technical fixes, product schema, content and links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: online stores that want more organic revenue. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and product page optimization, technical fixes, product schema, content and links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### Category pages carry the most demand
 

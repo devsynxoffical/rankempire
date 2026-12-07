@@ -130,7 +130,7 @@ RankEmpire's SEO packages are monthly plans for local businesses, e-commerce sto
 
 ### Key facts
 
-Who it is for: small businesses comparing monthly SEO plans. Price: Local plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: clear monthly deliverables, reporting and no long-term contract. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: small businesses comparing monthly SEO plans. Price: Local plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: clear monthly deliverables, reporting and no long-term contract. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### Local SEO packages
 
