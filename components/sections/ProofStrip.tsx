@@ -32,7 +32,7 @@ export default function ProofStrip({ context, text }: { context: string; text?: 
             ))}
           </ul>
           <div className="prf-ft">
-            <a className="tlink" href="/case-studies/">See all 9 verified reports</a>
+            <a className="tlink" href="/case-studies/">See all 13 verified reports</a>
             <a className="btn ac sm" href="/contact-us/">
               Get a free SEO audit
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

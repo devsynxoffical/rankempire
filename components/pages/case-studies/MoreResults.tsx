@@ -332,6 +332,86 @@ export default function MoreResults() {
         title: "+47% Clicks Lift",
         subtitle: "quarter-over-quarter growth"
       }
+    },
+    {
+      id: "case-149k-clicks-16-months",
+      num: "10",
+      name: "149K clicks, 16 months",
+      eyebrow: "Verified client result · Case 10",
+      title: "149K Clicks and 1.03M Impressions in 16 Months",
+      description: "Verified Google Search Console report from a client account: 149K clicks, 1.03M impressions, 14.5% CTR and 11.3 average position across 16 months.",
+      clicksCount: "149", clicksNum: "149", clicksSuffix: "K", clicksLabel: "Total clicks from Google",
+      impressionsCount: "1.03", impressionsNum: "1.03", impressionsSuffix: "M", impressionsLabel: "Total impressions",
+      ctrCount: "14.5", ctrNum: "14.5", ctrSuffix: "%", ctrLabel: "Average click-through rate",
+      posCount: "11.3", posNum: "11.3", posSuffix: "", posLabel: "Average position",
+      tags: ["Client account", "Search type: Web", "16 months, Aug 2025 to Dec 2026"],
+      image: "/img/r-gsc11.webp",
+      alt: "Google Search Console performance report for a client account: 149K clicks, 1.03M impressions, 14.5% CTR and 11.3 average position across 16 months.",
+      width: 2000,
+      height: 1017,
+      badgeA: { title: "14.5% CTR", subtitle: "16-month average" },
+      badgeB: { title: "149K clicks", subtitle: "counted by Google" },
+      href: "/case-studies/149k-clicks-16-months/"
+    },
+    {
+      id: "case-468k-impressions-6-months",
+      num: "11",
+      name: "Growth account, 6 months",
+      eyebrow: "Verified client result · Case 11",
+      title: "From Near Zero to 468K Impressions in 6 Months",
+      description: "Verified Google Search Console report from a client account: 6.91K clicks, 468K impressions and 8.6 average position, grown from near zero in 6 months.",
+      clicksCount: "6.91", clicksNum: "6.91", clicksSuffix: "K", clicksLabel: "Total clicks from Google",
+      impressionsCount: "468", impressionsNum: "468", impressionsSuffix: "K", impressionsLabel: "Total impressions",
+      ctrCount: "1.5", ctrNum: "1.5", ctrSuffix: "%", ctrLabel: "Average click-through rate",
+      posCount: "8.6", posNum: "8.6", posSuffix: "", posLabel: "Average position",
+      tags: ["Client account", "Search type: Web", "6 months, Aug 2025 to Feb 2026"],
+      image: "/img/r-gsc12.webp",
+      alt: "Google Search Console performance report for a client account: 6.91K clicks, 468K impressions and 8.6 average position, grown from near zero in 6 months.",
+      width: 2000,
+      height: 849,
+      badgeA: { title: "468K impressions", subtitle: "from near zero" },
+      badgeB: { title: "Avg. position 8.6", subtitle: "page one average" },
+      href: "/case-studies/468k-impressions-6-months/"
+    },
+    {
+      id: "case-74k-clicks-16-percent-ctr",
+      num: "12",
+      name: "High-CTR account, 12 months",
+      eyebrow: "Verified client result · Case 12",
+      title: "74.7K Clicks at a 16% CTR Over 12 Months",
+      description: "Verified Google Search Console report from a client account: 74.7K clicks, 465K impressions, 16% CTR and an average position of 8 across 12 months.",
+      clicksCount: "74.7", clicksNum: "74.7", clicksSuffix: "K", clicksLabel: "Total clicks from Google",
+      impressionsCount: "465", impressionsNum: "465", impressionsSuffix: "K", impressionsLabel: "Total impressions",
+      ctrCount: "16", ctrNum: "16", ctrSuffix: "%", ctrLabel: "Average click-through rate",
+      posCount: "8", posNum: "8", posSuffix: "", posLabel: "Average position",
+      tags: ["Client account", "Search type: Web", "12 months, Dec 2025 to Dec 2026"],
+      image: "/img/r-gsc13.webp",
+      alt: "Google Search Console performance report for a client account: 74.7K clicks, 465K impressions, 16% CTR and an average position of 8 across 12 months.",
+      width: 2000,
+      height: 828,
+      badgeA: { title: "16% CTR", subtitle: "12-month average" },
+      badgeB: { title: "Avg. position 8", subtitle: "page one average" },
+      href: "/case-studies/74k-clicks-16-percent-ctr/"
+    },
+    {
+      id: "case-1-97k-clicks-7-months",
+      num: "13",
+      name: "Early-stage account, 7 months",
+      eyebrow: "Verified client result · Case 13",
+      title: "1.97K Clicks and 34.9K Impressions in Under 7 Months",
+      description: "Verified Google Search Console report from a client account: 1.97K clicks, 34.9K impressions and a 5.6% CTR, grown from a few clicks a week in 7 months.",
+      clicksCount: "1.97", clicksNum: "1.97", clicksSuffix: "K", clicksLabel: "Total clicks from Google",
+      impressionsCount: "34.9", impressionsNum: "34.9", impressionsSuffix: "K", impressionsLabel: "Total impressions",
+      ctrCount: "5.6", ctrNum: "5.6", ctrSuffix: "%", ctrLabel: "Average click-through rate",
+      posCount: "7", posNum: "7", posSuffix: " mo", posLabel: "Reporting period",
+      tags: ["Client account", "Search Console report", "Under 7 months, May to Dec 2026"],
+      image: "/img/r-gsc14.webp",
+      alt: "Google Search Console performance report for a client account: 1.97K clicks, 34.9K impressions and a 5.6% CTR, grown from a few clicks a week in 7 months.",
+      width: 2000,
+      height: 806,
+      badgeA: { title: "5.6% CTR", subtitle: "above typical levels" },
+      badgeB: { title: "About 10x impressions", subtitle: "May to November" },
+      href: "/case-studies/1-97k-clicks-7-months/"
     }
   ];
 
@@ -361,7 +441,7 @@ export default function MoreResults() {
             <span>{"impressions in Search Console"}</span>
           </div>
           <div>
-            <b>{"9"}</b>
+            <b>{"13"}</b>
             <span>{"verified reports published"}</span>
           </div>
           <div>
@@ -383,7 +463,7 @@ export default function MoreResults() {
           </div>
         </div>
 
-        {/* 9 Rich Case Studies Cards */}
+        {/* Rich Case Studies Cards */}
         <div className="cs-list">
           {caseStudies.map((cs) => (
             <article key={cs.id} id={cs.id} className="cs-card" data-r="">
@@ -446,6 +526,12 @@ export default function MoreResults() {
                       <span key={tag}>{tag}</span>
                     ))}
                   </div>
+
+                  {"href" in cs && cs.href ? (
+                    <p style={{marginTop: "18px"} as React.CSSProperties}>
+                      <a className="tlink" href={cs.href as string}>{"Read the full case study"}</a>
+                    </p>
+                  ) : null}
 
                   {/* CTA Buttons */}
                   <div style={{marginTop: "24px", display: "flex", gap: "10px", flexWrap: "wrap"} as React.CSSProperties}>

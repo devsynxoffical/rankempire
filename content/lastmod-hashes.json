@@ -1,10 +1,10 @@
 {
  "about-us": {
-  "hash": "6b7fb522a370",
+  "hash": "1076ff28b4cb",
   "date": "2026-11-30"
  },
  "aeo": {
-  "hash": "46184b96e5d6",
+  "hash": "fe10e5196904",
   "date": "2026-11-29"
  },
  "b2b-seo": {
@@ -64,11 +64,11 @@
   "date": ""
  },
  "content-seo": {
-  "hash": "cf1b54861e6f",
+  "hash": "9034e7ee3c6c",
   "date": "2026-11-29"
  },
  "ecommerce-seo": {
-  "hash": "563fe3750a06",
+  "hash": "a1bf5fc36cac",
   "date": "2026-11-29"
  },
  "enterprise-seo": {
@@ -76,11 +76,11 @@
   "date": "2026-11-14"
  },
  "geo": {
-  "hash": "7c12046357ab",
+  "hash": "948d3e29f04e",
   "date": "2026-11-29"
  },
  "google-business-profile-seo": {
-  "hash": "62acc5f9871d",
+  "hash": "e404bd333931",
   "date": "2026-11-29"
  },
  "": {
@@ -100,11 +100,11 @@
   "date": "2026-11-11"
  },
  "link-building": {
-  "hash": "18f6aaee5937",
+  "hash": "94a90b265d8c",
   "date": "2026-11-29"
  },
  "local-seo": {
-  "hash": "c785e99cf4e1",
+  "hash": "5339cd487185",
   "date": "2026-11-29"
  },
  "locations/atlanta": {
@@ -124,11 +124,11 @@
   "date": "2026-11-14"
  },
  "locations/chicago": {
-  "hash": "a58efb2a5f69",
+  "hash": "26e13c79ec3c",
   "date": "2026-11-30"
  },
  "locations/dallas": {
-  "hash": "7d1f202afe32",
+  "hash": "69d06c2d9faf",
   "date": "2026-11-30"
  },
  "locations/denver": {
@@ -136,7 +136,7 @@
   "date": "2026-11-26"
  },
  "locations/houston": {
-  "hash": "25cf71533317",
+  "hash": "44467e9596a7",
   "date": "2026-11-30"
  },
  "locations": {
@@ -164,7 +164,7 @@
   "date": "2026-11-26"
  },
  "locations/phoenix": {
-  "hash": "2af09c8d81f9",
+  "hash": "c4ad91a30a37",
   "date": "2026-11-30"
  },
  "locations/san-diego": {
@@ -180,7 +180,7 @@
   "date": ""
  },
  "national-seo": {
-  "hash": "d46a12cfb338",
+  "hash": "72301e7a890c",
   "date": "2026-11-29"
  },
  "off-page-seo": {
@@ -204,15 +204,15 @@
   "date": "2026-11-12"
  },
  "seo-audit": {
-  "hash": "d0d5f0300a2b",
+  "hash": "9705d5666419",
   "date": "2026-11-29"
  },
  "seo-company": {
-  "hash": "737c2762efa0",
+  "hash": "dc7505144bfc",
   "date": "2026-11-29"
  },
  "seo-consulting": {
-  "hash": "fd47e8f19ee4",
+  "hash": "0bd4df42ee6d",
   "date": "2026-11-29"
  },
  "seo-for-accountants": {
@@ -400,7 +400,7 @@
   "date": "2026-11-11"
  },
  "seo-packages": {
-  "hash": "0bd771489edc",
+  "hash": "7ccafc2997e2",
   "date": "2026-11-29"
  },
  "seo-packages/local-seo": {
@@ -412,7 +412,7 @@
   "date": "2026-11-13"
  },
  "seo-services": {
-  "hash": "9bc6b32afdf2",
+  "hash": "f186f7a5f520",
   "date": "2026-11-29"
  },
  "seo-tools/backlink-checker": {
@@ -464,7 +464,7 @@
   "date": "2026-11-30"
  },
  "technical-seo": {
-  "hash": "4aa2401d62cc",
+  "hash": "b31f3e68a063",
   "date": "2026-11-29"
  },
  "terms": {
@@ -588,15 +588,15 @@
   "date": "2026-11-26"
  },
  "small-business-seo": {
-  "hash": "8f3ef283ef23",
+  "hash": "38928dc5284e",
   "date": "2026-11-29"
  },
  "shopify-seo": {
-  "hash": "38ebb7ac9af3",
+  "hash": "9252b6fdaa37",
   "date": "2026-11-29"
  },
  "local-citation-building": {
-  "hash": "fa900fdc4cc3",
+  "hash": "6b90a6e36afa",
   "date": "2026-11-29"
  },
  "blog/how-to-rank-in-chatgpt": {
@@ -616,15 +616,15 @@
   "date": "2026-11-29"
  },
  "locations/texas": {
-  "hash": "8bc300c8db5e",
+  "hash": "3798be4513b7",
   "date": "2026-11-30"
  },
  "locations/california": {
-  "hash": "69fb857c382d",
+  "hash": "447471ccee3f",
   "date": "2026-11-30"
  },
  "locations/florida": {
-  "hash": "cf3c1d150387",
+  "hash": "ecc4ffe2fd60",
   "date": "2026-11-30"
  },
  "seo-tools/seo-roi-calculator": {
@@ -640,35 +640,51 @@
   "date": "2026-11-30"
  },
  "seo-experts": {
-  "hash": "fcd356d519a9",
+  "hash": "041d2822a951",
   "date": "2026-12-07"
  },
  "aeo-experts": {
-  "hash": "e8f39b5c9e7f",
+  "hash": "e4361292664d",
   "date": "2026-12-07"
  },
  "geo-experts": {
-  "hash": "eccbb1a5dbf1",
+  "hash": "7d722deb540c",
   "date": "2026-12-07"
  },
  "locations/uk": {
-  "hash": "f81c270fd148",
+  "hash": "ccb3794acfd9",
   "date": "2026-12-07"
  },
  "locations/australia": {
-  "hash": "d3a3f0ed680e",
+  "hash": "b02a061970a7",
   "date": "2026-12-07"
  },
  "locations/canada": {
-  "hash": "7ef07d1e4b39",
+  "hash": "eaadf508e782",
   "date": "2026-12-07"
  },
  "locations/germany": {
-  "hash": "03a064537cbb",
+  "hash": "4e07c19f3f2f",
   "date": "2026-12-07"
  },
  "locations/uae": {
-  "hash": "d9519b9713ee",
+  "hash": "b6b2052d268b",
+  "date": "2026-12-07"
+ },
+ "case-studies/149k-clicks-16-months": {
+  "hash": "cfb8b8bedd96",
+  "date": "2026-12-07"
+ },
+ "case-studies/468k-impressions-6-months": {
+  "hash": "7f0e4ad53dda",
+  "date": "2026-12-07"
+ },
+ "case-studies/74k-clicks-16-percent-ctr": {
+  "hash": "17dd890b71ca",
+  "date": "2026-12-07"
+ },
+ "case-studies/1-97k-clicks-7-months": {
+  "hash": "666f7c4c2b3a",
   "date": "2026-12-07"
  }
 }

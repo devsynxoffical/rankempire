@@ -6,7 +6,7 @@ G = json.load(open('content/guides.json'))
 STD = 'Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page'
 LOC = 'Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more'
 COMMON = ('Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. '
-          'Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 9 verified reports on our [case studies](/case-studies/) page.')
+          'Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](/case-studies/) page.')
 PAGES = {
  'seo-services': ('US businesses that want more calls, leads and sales from Google and AI search', STD, 'technical SEO, on-page and content work, local SEO, link building, AEO and GEO, with monthly Search Console reporting'),
  'seo-company': ('local, e-commerce and SaaS businesses choosing an SEO company', STD, 'audit, strategy, technical fixes, content, links, local SEO and AI search optimization in one program'),
