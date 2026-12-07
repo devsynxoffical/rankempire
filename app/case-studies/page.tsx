@@ -16,11 +16,11 @@ import Robo from '@/components/sections/Robo';
 
 export const metadata: Metadata = {
   title: { absolute: "SEO Case Studies & Results: 3.5M+ Clicks | RankEmpire" },
-  description: "13 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands.",
+  description: "17 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands.",
   alternates: { canonical: "https://www.rankempire.us/case-studies/" },
   robots: "index,follow,max-image-preview:large,max-snippet:-1",
-  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "SEO Case Studies & Results: 3.5M+ Clicks | RankEmpire", description: "13 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands.", url: "https://www.rankempire.us/case-studies/", images: ["https://www.rankempire.us/img/w2.webp"] },
-  twitter: { card: 'summary_large_image', title: "SEO Case Studies & Results: 3.5M+ Clicks | RankEmpire", description: "13 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands." },
+  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "SEO Case Studies & Results: 3.5M+ Clicks | RankEmpire", description: "17 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands.", url: "https://www.rankempire.us/case-studies/", images: ["https://www.rankempire.us/img/w2.webp"] },
+  twitter: { card: 'summary_large_image', title: "SEO Case Studies & Results: 3.5M+ Clicks | RankEmpire", description: "17 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands." },
 };
 
 export default function Page() {

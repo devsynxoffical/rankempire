@@ -1,4 +1,4 @@
-# Adds client Search Console reports 10 to 13 to the case studies hub and builds one page per report
+# Adds client Search Console reports 10 to 17 to the case studies hub and builds one page per report
 # (/case-studies/<slug>/). Every number comes from the client's own Search Console screenshot.
 # Client names and business types are not published.
 # Run from the repo root: python3 scripts/gen-cases.py
@@ -15,7 +15,7 @@ PROGRAM = ('Every RankEmpire account runs on the same program. It starts with a 
            'Then comes the work itself: [technical SEO](/technical-seo/) so Google can crawl and index every important page, [content SEO](/content-seo/) that matches each page to the words buyers type, '
            'and answer-first sections and schema so the pages can be quoted by answer boxes and AI search (see our [AEO experts](/aeo-experts/) and [GEO experts](/geo-experts/)). '
            'Results are reviewed every month in Search Console. We do not publish this client\'s name or the page-level details of the account.')
-VERIFY = ('The image on this page is the client\'s own Google Search Console performance report, shown as Search Console displays it. Nothing has been edited, cropped to hide a period, or estimated. '
+VERIFY = ('Every image on this page is the client\'s own Google Search Console performance report, shown as Search Console displays it. No number has been edited, no period has been hidden, and nothing is estimated. '
           'Clicks and impressions are counted by Google, not by us. We share Search Console access or screenshots only with the client\'s permission. You can see the other reports on our [case studies](/case-studies/) page.')
 
 CASES = [
@@ -93,6 +93,85 @@ CASES = [
   ]),
 ]
 
+VISIBILITY = ('Impressions come before clicks. Google first shows a page for a search, then watches how it performs, then moves it up or down. A site that is gaining impressions quickly at positions beyond page one is at the stage where the next block of work, stronger pages for the best searches, internal links and earned links, turns visibility into visits. Our guide on [how long SEO takes to work](/blog/how-long-does-seo-take/) explains the stages.')
+CASES += [
+ dict(num='14', slug='189k-impressions-28-days', src='c14.webp', img='r-gsc15.webp', name='New visibility, 28 days',
+  extra=('c14b.webp', 'r-gsc15b.webp', 'Google Search Console 24 hour view for the same client account: 11.9K impressions, 1 click and 28.8 average position, shown hour by hour.', 'The 24 hour view on 6 December 2026: 11.9K impressions, shown hour by hour.'),
+  title='Case Study: 189K Impressions in 28 Days', card='From Zero to 189K Impressions in 28 Days',
+  desc='Verified Google Search Console report from a client account: 189K impressions and 24.8 average position in 28 days, from a standing start. Clicks: 7.',
+  h1='From zero to 189K impressions in 28 days',
+  lead='A client account whose Search Console data begins in mid November 2026. Within three weeks Google was showing it thousands of times a day. Clicks have not followed yet, and we say so.',
+  metrics=[('189', 'K', 'Total impressions'), ('11.9', 'K', 'Impressions in the latest 24 hours'), ('24.8', '', 'Average position'), ('7', '', 'Clicks so far')],
+  tags=['Client account', 'Search type: Web', '28 days to 5 Dec 2026'],
+  badgeA=('189K impressions', 'in 28 days'), badgeB=('Visibility stage', 'clicks come next'),
+  q='How quickly can a new site start showing in Google?',
+  answer='In the 28 days to 5 December 2026, this client account went from no search visibility to 189K impressions in Google Search, at an average position of 24.8. It earned 7 clicks in that time, so this is a visibility result, not a traffic result yet. The figures come from the client\'s Search Console report.',
+  sections=[
+   ('The result in numbers', 'In the 28 days to 5 December 2026 the site was shown 189,000 times in Google Search at an average position of 24.8. It received 7 clicks, which Search Console rounds to a 0% click-through rate. The graph begins on 17 November 2026, so nearly all of this happened in under three weeks.'),
+   ('What the graph shows', 'From 17 to 28 November impressions sit close to the baseline while clicks arrive one or two at a time. On 29 November impressions jump, and on 30 November they peak at more than 50,000 in a single day. The following two days stay between 30,000 and 40,000, then the line settles at a lower level of several thousand a day. A second report, the 24 hour view shown below the headline numbers, confirms that level: 11,900 impressions in a day at an average position of 28.8, spread evenly across the hours.'),
+   ('What these numbers mean, honestly', 'This is an early-stage result and we present it as one. An average position of 24.8 is page three, where almost nobody clicks, which is why 189,000 impressions produced only 7 visits. What the report does prove is that Google has crawled and indexed the site and is testing it for a large number of searches very soon after launch. The late November spike is typical of that testing: Google shows a new site widely for a few days, measures the response, then settles on a more modest level.'),
+   ('What comes next on an account like this', VISIBILITY),
+   ('The program behind it', PROGRAM),
+   ('How this result is verified', VERIFY),
+  ]),
+ dict(num='15', slug='159k-impressions-28-days', src='c15.webp', img='r-gsc16.webp', name='Rising impressions, 28 days',
+  title='Case Study: 159K Impressions in 28 Days', card='Daily Impressions Nearly Tripled in 28 Days',
+  desc='Verified Google Search Console report from a client account: 159K impressions in 28 days, with daily impressions rising from about 3K to over 8K.',
+  h1='159K impressions in 28 days, with daily impressions nearly tripled',
+  lead='A client account where Google went from showing the site about 3,000 times a day to more than 8,000 times a day inside four weeks. Rankings are still deep, and clicks are still few.',
+  metrics=[('159', 'K', 'Total impressions'), ('14', '', 'Total clicks'), ('74.9', '', 'Average position'), ('28', ' days', 'Reporting period')],
+  tags=['Client account', 'Search type: Web', '28 days, 8 Nov to 5 Dec 2026'],
+  badgeA=('159K impressions', 'in 28 days'), badgeB=('About 3K to 8K a day', 'daily impressions'),
+  q='What does early SEO progress look like in Search Console?',
+  answer='Between 8 November and 5 December 2026, this client account was shown 159K times in Google Search, and daily impressions rose from about 3,000 to more than 8,000. Average position was 74.9 and the site earned 14 clicks, so this is early visibility, not traffic yet. The figures come from the client\'s Search Console report.',
+  sections=[
+   ('The result in numbers', 'Between 8 November and 5 December 2026 the site was shown 159,000 times in Google Search and received 14 clicks, at an average position of 74.9. Search Console rounds the click-through rate to 0%.'),
+   ('What the graph shows', 'For the first twelve days impressions run between about 2,000 and 3,500 a day. From 19 November the line starts to climb and does not fall back: about 5,000 a day by 20 November, about 9,000 by 26 November and a peak near 10,000 on 30 November. The final week holds between 8,000 and 9,500 a day. Clicks appear as single visits on scattered days, with three days reaching two or three clicks.'),
+   ('What these numbers mean, honestly', 'An average position of 74.9 means the site is mostly on pages seven and eight of Google, far from where clicks happen. So this report is not evidence of traffic, and we do not present it as that. It is evidence of the first stage: Google is indexing more of the site and matching it to more searches each week, and the rise has held for more than two weeks instead of spiking and vanishing. The work now is to move the most valuable of those searches from deep pages toward page one.'),
+   ('Why impressions rise before clicks', VISIBILITY),
+   ('The program behind it', PROGRAM),
+   ('How this result is verified', VERIFY),
+  ]),
+ dict(num='16', slug='4-86k-clicks-15-percent-ctr', src='c16.webp', img='r-gsc17.webp', name='High-CTR account, 28 days',
+  extra=('c16b.webp', 'r-gsc17b.webp', 'Google Search Console 7 day view for the same client account: 1.17K clicks, 10K impressions, 11.7% CTR and 9.5 average position.', 'The 7 day view, 29 November to 5 December 2026: 1.17K clicks from 10K impressions.'),
+  title='Case Study: 4.86K Clicks at a 15.1% CTR', card='4.86K Clicks at a 15.1% CTR in 28 Days',
+  desc='Verified Google Search Console report from a client account: 4.86K clicks, 32.2K impressions, 15.1% CTR and 7.5 average position in 28 days.',
+  h1='4.86K clicks at a 15.1% click-through rate in 28 days',
+  lead='A client account where about one in seven Google impressions became a visit, with impressions close to doubling across the four weeks.',
+  metrics=[('4.86', 'K', 'Total clicks from Google'), ('32.2', 'K', 'Total impressions'), ('15.1', '%', 'Average click-through rate'), ('7.5', '', 'Average position')],
+  tags=['Client account', 'Search type: Web', '28 days, 8 Nov to 5 Dec 2026'],
+  badgeA=('15.1% CTR', '28-day average'), badgeB=('Avg. position 7.5', 'page one average'),
+  q='What does a strong month in Google Search look like?',
+  answer='Between 8 November and 5 December 2026, this client account earned 4.86K clicks from 32.2K impressions in Google Search. That is a 15.1% click-through rate at an average position of 7.5, with 110 to 240 visits a day. In the final 7 days it earned 1.17K clicks. The figures come from the client\'s Search Console report.',
+  sections=[
+   ('The result in numbers', 'Between 8 November and 5 December 2026 the site received 4,860 clicks from 32,200 impressions in Google Search. The average click-through rate was 15.1% and the average position was 7.5. A second report covers the last seven of those days, 29 November to 5 December: 1,170 clicks from 10,000 impressions, an 11.7% click-through rate at an average position of 9.5.'),
+   ('What the graph shows', 'Clicks stay in a band between about 110 and 240 a day for the whole month, with the best day, close to 240 clicks, at the end of November. Impressions tell the growth story. They begin near 700 a day, pass 1,200 by mid November and reach about 1,600 at the end of the month, roughly double the starting level.'),
+   ('What these numbers mean, honestly', 'A 15.1% click-through rate at an average position of 7.5 is far above what page one results usually earn, which means the site holds top positions for the searches that bring most of its visits. The last seven days show a lower rate, 11.7%, and a lower average position, 9.5. That is what growth looks like in this report: Google started showing the site for more and broader searches, where it ranks lower, so impressions grew faster than clicks. Clicks in the final days were also below the late November peak, and we show that as it is.'),
+   ('How click-through rate is kept high', 'Three things keep click-through rate high as a site grows. Titles that state exactly what the page gives the searcher. Descriptions that answer the question in a sentence. Structured data that earns extra detail in the result. Our [on-page SEO](/on-page-seo/) work covers all three, and our free [meta tag checker](/seo-tools/meta-tag-checker/) shows how your own pages appear in Google.'),
+   ('The program behind it', PROGRAM),
+   ('How this result is verified', VERIFY),
+  ]),
+ dict(num='17', slug='41k-impressions-4-months', src='c17.webp', img='r-gsc18.webp', name='Breakout account, 4 months',
+  extra=('c17b.webp', 'r-gsc18b.webp', 'Google Search Console 3 month view for the same client account: 135 clicks, 40.2K impressions, 0.3% CTR and 42 average position.', 'The 3 month view, 6 September to 5 December 2026: 135 clicks from 40.2K impressions.'),
+  title='Case Study: 41.7K Impressions in 4 Months', card='From a Flat Line to 41.7K Impressions in 4 Months',
+  desc='Verified Google Search Console report from a client account: 171 clicks, 41.7K impressions and 42.6 average position in 4 months, most of it in November.',
+  h1='From a flat line to 41.7K impressions in 4 months',
+  lead='A client account that showed almost no movement for three months, then broke out in November 2026 with daily impressions climbing from under 100 to more than 1,300.',
+  metrics=[('41.7', 'K', 'Total impressions'), ('171', '', 'Total clicks from Google'), ('0.4', '%', 'Average click-through rate'), ('42.6', '', 'Average position')],
+  tags=['Client account', 'Search Console report', '4 months, Aug to Dec 2026'],
+  badgeA=('41.7K impressions', 'most of it in November'), badgeB=('Under 100 to 1,300 a day', 'daily impressions'),
+  q='How long before SEO work shows up in Search Console?',
+  answer='Across four months, from 9 August to 4 December 2026, this client account earned 171 clicks and 41.7K impressions at an average position of 42.6. For the first three months impressions stayed under 100 a day. In November they climbed past 1,300 a day. The figures come from the client\'s Google Search Console report.',
+  sections=[
+   ('The result in numbers', 'Between 9 August and 4 December 2026 the site received 171 clicks from 41,700 impressions in Google Search, a 0.4% click-through rate at an average position of 42.6. The three month view of the same account, 6 September to 5 December, shows 135 clicks from 40,200 impressions. Put together, the two reports show that almost all of the impressions arrived in the final weeks.'),
+   ('What the graph shows', 'From August to late October the impressions line barely leaves the baseline, while clicks come in ones and twos, with a few days of four or five. In the second week of November impressions start to rise, reach about 1,300 a day by the middle of the month, and peak above 3,000 on a single day in late November. Clicks rise with them: the best day of the whole period, six clicks, falls in late November, and most days in the final three weeks show two to five.'),
+   ('What these numbers mean, honestly', 'These are small numbers. An average position of 42.6 is page five, so most of these impressions are for searches where the site is not yet competitive, and 171 clicks in four months is a modest total. The value of the report is the change in direction. After three flat months, Google began showing the site more than ten times as often, and clicks moved up at the same time. That is the moment an SEO programme starts to pay back, and it usually arrives later than owners hope.'),
+   ('Why the flat months matter', 'Almost every SEO programme has a quiet start. Google has to crawl and index the fixed and new pages, then test them on small numbers of searches before it trusts them with more. The flat months are when the foundations are laid. Our guide on [how long SEO takes to work](/blog/how-long-does-seo-take/) explains the timeline, and the [SEO ROI calculator](/seo-tools/seo-roi-calculator/) shows what added visits are worth.'),
+   ('The program behind it', PROGRAM),
+   ('How this result is verified', VERIFY),
+  ]),
+]
+
 G = json.load(open('content/guides.json')); A = json.load(open('content/answers.json'))
 R = json.load(open('content/routes.json'))
 IMGDIR = os.environ.get('CASE_IMG_DIR', '')
@@ -111,9 +190,16 @@ for C in CASES:
     assert len(full) <= 60, (route, len(full)); assert len(C['desc']) <= 155, (route, len(C['desc']))
     assert 40 <= len(C['answer'].split()) <= 62, (route, len(C['answer'].split()))
     dst = f'public/img/{C["img"]}'
-    if IMGDIR:
-        im = Image.open(os.path.join(IMGDIR, C['src'])); im.save(dst, 'WEBP', quality=88)
+    if IMGDIR and os.path.exists(os.path.join(IMGDIR, C['src'])):
+        Image.open(os.path.join(IMGDIR, C['src'])).save(dst, 'WEBP', quality=88)
     w, h = Image.open(dst).size
+    extra = None
+    if C.get('extra'):
+        esrc, eimg, ealt, ecap = C['extra']; edst = f'public/img/{eimg}'
+        if IMGDIR and os.path.exists(os.path.join(IMGDIR, esrc)):
+            Image.open(os.path.join(IMGDIR, esrc)).save(edst, 'WEBP', quality=88)
+        ew, eh = Image.open(edst).size
+        extra = {'image': f'/img/{eimg}', 'alt': nd(ealt), 'width': ew, 'height': eh, 'caption': nd(ecap)}
     alt = nd(f'Google Search Console performance report for a client account: {C["desc"].split(": ", 1)[1]}')
     for hd, p in C['sections']:
         nd(p)
@@ -153,6 +239,7 @@ for C in CASES:
     sj = lambda o: json.dumps(json.dumps(o, ensure_ascii=False), ensure_ascii=False)
     hero = dict(num=C['num'], h1=C['h1'], lead=C['lead'], metrics=[{'value': v, 'suffix': s, 'label': l} for v, s, l in C['metrics']], tags=C['tags'],
                 image=f'/img/{C["img"]}', alt=alt, width=w, height=h, badgeA={'title': C['badgeA'][0], 'subtitle': C['badgeA'][1]}, badgeB={'title': C['badgeB'][0], 'subtitle': C['badgeB'][1]})
+    if extra: hero['extra'] = extra
     related = [{'href': f'/case-studies/{o["slug"]}/', 'label': o['card']} for o in CASES if o is not C] + \
               [{'href': '/case-studies/', 'label': 'All verified reports'}, {'href': '/seo-experts/', 'label': 'Our SEO experts'}, {'href': '/seo-packages/', 'label': 'Plans and pricing'}, {'href': '/seo-audit/', 'label': 'Free SEO audit'}]
     page = f'''import type {{ Metadata }} from 'next';

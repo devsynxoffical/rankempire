@@ -5,7 +5,7 @@ STEPS = lambda city, extra: (f'1. Free audit of your website, Google Business Pr
     f'2. A 90-day roadmap that ranks fixes and pages by impact. 3. {extra} 4. Reviews, citations and local links that tie your business to {city}. '
     '5. Monthly Search Console reporting of rankings, calls and leads, with the plan for next month.')
 RESULTS = ('Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, '
-    'with 13 verified reports on our [case studies](/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.')
+    'with 17 verified reports on our [case studies](/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.')
 CITY = {
  'locations/chicago': dict(city='Chicago', state=None,
    extra='Google Business Profile, service pages and pages for the neighborhoods and suburbs you really serve, such as the Loop, Lincoln Park, Naperville or Schaumburg.',

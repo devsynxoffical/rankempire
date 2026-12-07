@@ -412,6 +412,86 @@ export default function MoreResults() {
       badgeA: { title: "5.6% CTR", subtitle: "above typical levels" },
       badgeB: { title: "About 10x impressions", subtitle: "May to November" },
       href: "/case-studies/1-97k-clicks-7-months/"
+    },
+    {
+      id: "case-189k-impressions-28-days",
+      num: "14",
+      name: "New visibility, 28 days",
+      eyebrow: "Verified client result · Case 14",
+      title: "From Zero to 189K Impressions in 28 Days",
+      description: "Verified Google Search Console report from a client account: 189K impressions and 24.8 average position in 28 days, from a standing start. Clicks: 7.",
+      clicksCount: "189", clicksNum: "189", clicksSuffix: "K", clicksLabel: "Total impressions",
+      impressionsCount: "11.9", impressionsNum: "11.9", impressionsSuffix: "K", impressionsLabel: "Impressions in the latest 24 hours",
+      ctrCount: "24.8", ctrNum: "24.8", ctrSuffix: "", ctrLabel: "Average position",
+      posCount: "7", posNum: "7", posSuffix: "", posLabel: "Clicks so far",
+      tags: ["Client account", "Search type: Web", "28 days to 5 Dec 2026"],
+      image: "/img/r-gsc15.webp",
+      alt: "Google Search Console performance report for a client account: 189K impressions and 24.8 average position in 28 days, from a standing start. Clicks: 7.",
+      width: 2000,
+      height: 1077,
+      badgeA: { title: "189K impressions", subtitle: "in 28 days" },
+      badgeB: { title: "Visibility stage", subtitle: "clicks come next" },
+      href: "/case-studies/189k-impressions-28-days/"
+    },
+    {
+      id: "case-159k-impressions-28-days",
+      num: "15",
+      name: "Rising impressions, 28 days",
+      eyebrow: "Verified client result · Case 15",
+      title: "Daily Impressions Nearly Tripled in 28 Days",
+      description: "Verified Google Search Console report from a client account: 159K impressions in 28 days, with daily impressions rising from about 3K to over 8K.",
+      clicksCount: "159", clicksNum: "159", clicksSuffix: "K", clicksLabel: "Total impressions",
+      impressionsCount: "14", impressionsNum: "14", impressionsSuffix: "", impressionsLabel: "Total clicks",
+      ctrCount: "74.9", ctrNum: "74.9", ctrSuffix: "", ctrLabel: "Average position",
+      posCount: "28", posNum: "28", posSuffix: " days", posLabel: "Reporting period",
+      tags: ["Client account", "Search type: Web", "28 days, 8 Nov to 5 Dec 2026"],
+      image: "/img/r-gsc16.webp",
+      alt: "Google Search Console performance report for a client account: 159K impressions in 28 days, with daily impressions rising from about 3K to over 8K.",
+      width: 2000,
+      height: 947,
+      badgeA: { title: "159K impressions", subtitle: "in 28 days" },
+      badgeB: { title: "About 3K to 8K a day", subtitle: "daily impressions" },
+      href: "/case-studies/159k-impressions-28-days/"
+    },
+    {
+      id: "case-4-86k-clicks-15-percent-ctr",
+      num: "16",
+      name: "High-CTR account, 28 days",
+      eyebrow: "Verified client result · Case 16",
+      title: "4.86K Clicks at a 15.1% CTR in 28 Days",
+      description: "Verified Google Search Console report from a client account: 4.86K clicks, 32.2K impressions, 15.1% CTR and 7.5 average position in 28 days.",
+      clicksCount: "4.86", clicksNum: "4.86", clicksSuffix: "K", clicksLabel: "Total clicks from Google",
+      impressionsCount: "32.2", impressionsNum: "32.2", impressionsSuffix: "K", impressionsLabel: "Total impressions",
+      ctrCount: "15.1", ctrNum: "15.1", ctrSuffix: "%", ctrLabel: "Average click-through rate",
+      posCount: "7.5", posNum: "7.5", posSuffix: "", posLabel: "Average position",
+      tags: ["Client account", "Search type: Web", "28 days, 8 Nov to 5 Dec 2026"],
+      image: "/img/r-gsc17.webp",
+      alt: "Google Search Console performance report for a client account: 4.86K clicks, 32.2K impressions, 15.1% CTR and 7.5 average position in 28 days.",
+      width: 2000,
+      height: 827,
+      badgeA: { title: "15.1% CTR", subtitle: "28-day average" },
+      badgeB: { title: "Avg. position 7.5", subtitle: "page one average" },
+      href: "/case-studies/4-86k-clicks-15-percent-ctr/"
+    },
+    {
+      id: "case-41k-impressions-4-months",
+      num: "17",
+      name: "Breakout account, 4 months",
+      eyebrow: "Verified client result · Case 17",
+      title: "From a Flat Line to 41.7K Impressions in 4 Months",
+      description: "Verified Google Search Console report from a client account: 171 clicks, 41.7K impressions and 42.6 average position in 4 months, most of it in November.",
+      clicksCount: "41.7", clicksNum: "41.7", clicksSuffix: "K", clicksLabel: "Total impressions",
+      impressionsCount: "171", impressionsNum: "171", impressionsSuffix: "", impressionsLabel: "Total clicks from Google",
+      ctrCount: "0.4", ctrNum: "0.4", ctrSuffix: "%", ctrLabel: "Average click-through rate",
+      posCount: "42.6", posNum: "42.6", posSuffix: "", posLabel: "Average position",
+      tags: ["Client account", "Search Console report", "4 months, Aug to Dec 2026"],
+      image: "/img/r-gsc18.webp",
+      alt: "Google Search Console performance report for a client account: 171 clicks, 41.7K impressions and 42.6 average position in 4 months, most of it in November.",
+      width: 2000,
+      height: 784,
+      badgeA: { title: "41.7K impressions", subtitle: "most of it in November" },
+      badgeB: { title: "Under 100 to 1,300 a day", subtitle: "daily impressions" },
+      href: "/case-studies/41k-impressions-4-months/"
     }
   ];
 
@@ -441,7 +521,7 @@ export default function MoreResults() {
             <span>{"impressions in Search Console"}</span>
           </div>
           <div>
-            <b>{"13"}</b>
+            <b>{"17"}</b>
             <span>{"verified reports published"}</span>
           </div>
           <div>

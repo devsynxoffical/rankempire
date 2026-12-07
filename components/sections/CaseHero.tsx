@@ -12,6 +12,8 @@ export type CaseHeroProps = {
   height: number;
   badgeA: { title: string; subtitle: string };
   badgeB: { title: string; subtitle: string };
+  // Optional second Search Console view of the same account (for example the 7 day view).
+  extra?: { image: string; alt: string; width: number; height: number; caption: string };
 };
 
 const Arrow = () => (
@@ -107,6 +109,20 @@ export default function CaseHero(p: CaseHeroProps) {
               </div>
             </div>
           </div>
+          {p.extra ? (
+            <figure style={{ margin: '40px auto 0', maxWidth: '980px' }}>
+              <div className="bframe" style={{ transform: 'none' }}>
+                <div className="bb">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <span>search.google.com / search-console / performance</span>
+                </div>
+                <img src={p.extra.image} alt={p.extra.alt} loading="lazy" width={p.extra.width} height={p.extra.height} style={{ width: '100%', height: 'auto' }} />
+              </div>
+              <figcaption style={{ marginTop: '12px', fontSize: '14px', color: 'var(--ink2)' }}>{p.extra.caption}</figcaption>
+            </figure>
+          ) : null}
         </article>
       </div>
     </section>

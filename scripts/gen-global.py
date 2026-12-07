@@ -14,7 +14,7 @@ def nd(t):
 J = lambda t: '{' + json.dumps(nd(t), ensure_ascii=False) + '}'
 COST = ('Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a '
         'three-month onboarding. {extra} Full details are on our [SEO packages](/seo-packages/) page.')
-RESULTS = ('Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 13 verified '
+RESULTS = ('Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified '
            'reports on our [case studies](/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.')
 
 EXPERTS = {

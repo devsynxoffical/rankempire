@@ -608,5 +608,25 @@
     "q": "What can a small site achieve in its first 7 months of SEO?",
     "a": "In under seven months, from 18 May to early December 2026, this client account grew from a few clicks a week to 1.97K clicks and 34.9K impressions, with a 5.6% average click-through rate. Daily impressions rose about tenfold, from around 30 to around 300. The figures come from the client's Google Search Console report.",
     "description": "Verified Google Search Console report from a client account: 1.97K clicks, 34.9K impressions and a 5.6% CTR, grown from a few clicks a week in 7 months."
+  },
+  "case-studies/189k-impressions-28-days": {
+    "q": "How quickly can a new site start showing in Google?",
+    "a": "In the 28 days to 5 December 2026, this client account went from no search visibility to 189K impressions in Google Search, at an average position of 24.8. It earned 7 clicks in that time, so this is a visibility result, not a traffic result yet. The figures come from the client's Search Console report.",
+    "description": "Verified Google Search Console report from a client account: 189K impressions and 24.8 average position in 28 days, from a standing start. Clicks: 7."
+  },
+  "case-studies/159k-impressions-28-days": {
+    "q": "What does early SEO progress look like in Search Console?",
+    "a": "Between 8 November and 5 December 2026, this client account was shown 159K times in Google Search, and daily impressions rose from about 3,000 to more than 8,000. Average position was 74.9 and the site earned 14 clicks, so this is early visibility, not traffic yet. The figures come from the client's Search Console report.",
+    "description": "Verified Google Search Console report from a client account: 159K impressions in 28 days, with daily impressions rising from about 3K to over 8K."
+  },
+  "case-studies/4-86k-clicks-15-percent-ctr": {
+    "q": "What does a strong month in Google Search look like?",
+    "a": "Between 8 November and 5 December 2026, this client account earned 4.86K clicks from 32.2K impressions in Google Search. That is a 15.1% click-through rate at an average position of 7.5, with 110 to 240 visits a day. In the final 7 days it earned 1.17K clicks. The figures come from the client's Search Console report.",
+    "description": "Verified Google Search Console report from a client account: 4.86K clicks, 32.2K impressions, 15.1% CTR and 7.5 average position in 28 days."
+  },
+  "case-studies/41k-impressions-4-months": {
+    "q": "How long before SEO work shows up in Search Console?",
+    "a": "Across four months, from 9 August to 4 December 2026, this client account earned 171 clicks and 41.7K impressions at an average position of 42.6. For the first three months impressions stayed under 100 a day. In November they climbed past 1,300 a day. The figures come from the client's Google Search Console report.",
+    "description": "Verified Google Search Console report from a client account: 171 clicks, 41.7K impressions and 42.6 average position in 4 months, most of it in November."
   }
 }
