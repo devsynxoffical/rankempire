@@ -1,6 +1,6 @@
 ---
 title: "SEO Case Studies & Results: 3.5M+ Clicks | RankEmpire"
-description: "13 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands."
+description: "17 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands."
 url: https://www.rankempire.us/case-studies/
 ---
 
@@ -188,13 +188,13 @@ No mockups and no estimates. These are live performance reports from client acco
 
 **435M+**impressions in Search Console
 
-**13**verified reports published
+**17**verified reports published
 
 **100%**real screenshots, zero mockups
 
 Jump to verified report
 
-01 Progenius Students02 Education website03 Publisher network04 Digital agency, France05 SaaS analytics blog06 Home services company07 SEO consultant site08 E-commerce store09 B2B SaaS tool10 149K clicks, 16 months11 Growth account, 6 months12 High-CTR account, 12 months13 Early-stage account, 7 months
+01 Progenius Students02 Education website03 Publisher network04 Digital agency, France05 SaaS analytics blog06 Home services company07 SEO consultant site08 E-commerce store09 B2B SaaS tool10 149K clicks, 16 months11 Growth account, 6 months12 High-CTR account, 12 months13 Early-stage account, 7 months14 New visibility, 28 days15 Rising impressions, 28 days16 High-CTR account, 28 days17 Breakout account, 4 months
 
 Verified client result · Case 01
 
@@ -541,6 +541,118 @@ search.google.com / search-console / performance *Live client data*
 **5.6% CTR**above typical levels
 
 **About 10x impressions** May to November
+
+Verified client result · Case 14
+
+### From Zero to 189K Impressions in 28 Days
+
+Verified Google Search Console report from a client account: 189K impressions and 24.8 average position in 28 days, from a standing start. Clicks: 7.
+
+**189 K**Total impressions
+
+**11.9 K**Impressions in the latest 24 hours
+
+**24.8**Average position
+
+**7**Clicks so far
+
+Client account Search type: Web 28 days to 5 Dec 2026
+
+[Read the full case study](https://www.rankempire.us/case-studies/189k-impressions-28-days/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 189K impressions and 24.8 average position in 28 days, from a standing start. Clicks: 7.](https://www.rankempire.us/img/r-gsc15.webp)
+
+**189K impressions**in 28 days
+
+**Visibility stage**clicks come next
+
+Verified client result · Case 15
+
+### Daily Impressions Nearly Tripled in 28 Days
+
+Verified Google Search Console report from a client account: 159K impressions in 28 days, with daily impressions rising from about 3K to over 8K.
+
+**159 K**Total impressions
+
+**14**Total clicks
+
+**74.9**Average position
+
+**28 days**Reporting period
+
+Client account Search type: Web 28 days, 8 Nov to 5 Dec 2026
+
+[Read the full case study](https://www.rankempire.us/case-studies/159k-impressions-28-days/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 159K impressions in 28 days, with daily impressions rising from about 3K to over 8K.](https://www.rankempire.us/img/r-gsc16.webp)
+
+**159K impressions**in 28 days
+
+**About 3K to 8K a day**daily impressions
+
+Verified client result · Case 16
+
+### 4.86K Clicks at a 15.1% CTR in 28 Days
+
+Verified Google Search Console report from a client account: 4.86K clicks, 32.2K impressions, 15.1% CTR and 7.5 average position in 28 days.
+
+**4.86 K**Total clicks from Google
+
+**32.2 K**Total impressions
+
+**15.1%**Average click-through rate
+
+**7.5**Average position
+
+Client account Search type: Web 28 days, 8 Nov to 5 Dec 2026
+
+[Read the full case study](https://www.rankempire.us/case-studies/4-86k-clicks-15-percent-ctr/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 4.86K clicks, 32.2K impressions, 15.1% CTR and 7.5 average position in 28 days.](https://www.rankempire.us/img/r-gsc17.webp)
+
+**15.1% CTR** 28-day average
+
+**Avg. position 7.5**page one average
+
+Verified client result · Case 17
+
+### From a Flat Line to 41.7K Impressions in 4 Months
+
+Verified Google Search Console report from a client account: 171 clicks, 41.7K impressions and 42.6 average position in 4 months, most of it in November.
+
+**41.7 K**Total impressions
+
+**171**Total clicks from Google
+
+**0.4%**Average click-through rate
+
+**42.6**Average position
+
+Client account Search Console report 4 months, Aug to Dec 2026
+
+[Read the full case study](https://www.rankempire.us/case-studies/41k-impressions-4-months/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 171 clicks, 41.7K impressions and 42.6 average position in 4 months, most of it in November.](https://www.rankempire.us/img/r-gsc18.webp)
+
+**41.7K impressions**most of it in November
+
+**Under 100 to 1,300 a day**daily impressions
 
 [Get results like this](https://www.rankempire.us/contact-us/)
 

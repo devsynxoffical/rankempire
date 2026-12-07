@@ -45,7 +45,7 @@ The numbers behind our Local Citation Building work come straight from clients' 
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 13 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Overview
 
@@ -339,7 +339,7 @@ Citation work pays off when it is done in the right order. This is the order we 
 
 ### Key facts
 
-Who it is for: local businesses with wrong, missing or duplicate listings. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: citation audit, core listings, NAP cleanup, industry and city directories and duplicate removal. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: local businesses with wrong, missing or duplicate listings. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: citation audit, core listings, NAP cleanup, industry and city directories and duplicate removal. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### Agree one exact version of your details
 

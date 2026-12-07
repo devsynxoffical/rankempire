@@ -45,7 +45,7 @@ The numbers behind our Chicago SEO work come straight from clients' Search Conso
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 13 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Local search in Chicago
 
@@ -255,7 +255,7 @@ Searching "best SEO company near me" in Chicago returns agencies across the Loop
 
 ### What results can a Chicago SEO company show?
 
-Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### Should you hire a Chicago SEO agency or a national one?
 

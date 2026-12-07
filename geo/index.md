@@ -245,7 +245,7 @@ Generative engine optimization (GEO) is the work of making a brand easy for AI s
 
 ### Key facts
 
-Who it is for: brands that want to be named and cited by ChatGPT, Perplexity, Gemini and Google AI Mode. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; GEO is included in every plan. What is included: AI crawler access, quotable facts, entity and schema work, brand mentions and prompt tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: brands that want to be named and cited by ChatGPT, Perplexity, Gemini and Google AI Mode. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; GEO is included in every plan. What is included: AI crawler access, quotable facts, entity and schema work, brand mentions and prompt tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### Generative engine optimization best practices: a checklist
 

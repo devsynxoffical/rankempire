@@ -45,7 +45,7 @@ The numbers behind our AEO experts work come straight from clients' Search Conso
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 13 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Guide
 
@@ -81,7 +81,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 
 ### Results we can show
 
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 

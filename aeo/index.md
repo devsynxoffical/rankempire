@@ -45,7 +45,7 @@ The numbers behind our answer engine optimization work come straight from client
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 13 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Overview
 
@@ -258,7 +258,7 @@ Answer engine optimization (AEO) is the practice of structuring pages so search 
 
 ### Key facts
 
-Who it is for: brands that want to be the direct answer in featured snippets, People Also Ask and AI Overviews. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; AEO is included in every plan. What is included: question research, answer-first page sections, tables and steps, FAQ schema and snippet tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: brands that want to be the direct answer in featured snippets, People Also Ask and AI Overviews. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; AEO is included in every plan. What is included: question research, answer-first page sections, tables and steps, FAQ schema and snippet tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### How to optimize for answer engines in 2026
 

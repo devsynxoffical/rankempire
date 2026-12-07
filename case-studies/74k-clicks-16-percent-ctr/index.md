@@ -70,7 +70,7 @@ Every RankEmpire account runs on the same program. It starts with a full [SEO au
 
 ### How this result is verified
 
-The image on this page is the client's own Google Search Console performance report, shown as Search Console displays it. Nothing has been edited, cropped to hide a period, or estimated. Clicks and impressions are counted by Google, not by us. We share Search Console access or screenshots only with the client's permission. You can see the other reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Every image on this page is the client's own Google Search Console performance report, shown as Search Console displays it. No number has been edited, no period has been hidden, and nothing is estimated. Clicks and impressions are counted by Google, not by us. We share Search Console access or screenshots only with the client's permission. You can see the other reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 
@@ -78,7 +78,7 @@ More results
 
 ## Other verified reports
 
-[149K Clicks and 1.03M Impressions in 16 Months](https://www.rankempire.us/case-studies/149k-clicks-16-months/)[From Near Zero to 468K Impressions in 6 Months](https://www.rankempire.us/case-studies/468k-impressions-6-months/)[1.97K Clicks and 34.9K Impressions in Under 7 Months](https://www.rankempire.us/case-studies/1-97k-clicks-7-months/)[All verified reports](https://www.rankempire.us/case-studies/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)[Free SEO audit](https://www.rankempire.us/seo-audit/)
+[149K Clicks and 1.03M Impressions in 16 Months](https://www.rankempire.us/case-studies/149k-clicks-16-months/)[From Near Zero to 468K Impressions in 6 Months](https://www.rankempire.us/case-studies/468k-impressions-6-months/)[1.97K Clicks and 34.9K Impressions in Under 7 Months](https://www.rankempire.us/case-studies/1-97k-clicks-7-months/)[From Zero to 189K Impressions in 28 Days](https://www.rankempire.us/case-studies/189k-impressions-28-days/)[Daily Impressions Nearly Tripled in 28 Days](https://www.rankempire.us/case-studies/159k-impressions-28-days/)[4.86K Clicks at a 15.1% CTR in 28 Days](https://www.rankempire.us/case-studies/4-86k-clicks-15-percent-ctr/)[From a Flat Line to 41.7K Impressions in 4 Months](https://www.rankempire.us/case-studies/41k-impressions-4-months/)[All verified reports](https://www.rankempire.us/case-studies/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)[Free SEO audit](https://www.rankempire.us/seo-audit/)
 
 Book a call
 

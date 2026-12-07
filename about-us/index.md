@@ -240,7 +240,7 @@ Local SEO plans are $599 a month for one location, $1,199 for up to three locati
 
 ### What results has RankEmpire published?
 
-3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 13 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We publish Search Console data, not estimates, and only with client permission.
+3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We publish Search Console data, not estimates, and only with client permission.
 
 ### Where does RankEmpire work?
 
