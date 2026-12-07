@@ -2781,6 +2781,268 @@ Raise the close rate by answering calls fast and following up every form the sam
 ### What to compare it with
 Paid ads stop bringing leads when spend stops, while rankings keep working after the work is done, so compare SEO ROI over 6 to 12 months, not one. Our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets, and our SEO packages (https://www.rankempire.us/seo-packages/) list published prices. When you are ready, our SEO services (https://www.rankempire.us/seo-services/) team can plan the work for your numbers.
 
+## How to hire an SEO expert, and what ours do
+URL: https://www.rankempire.us/seo-experts/
+
+Q: Who are the SEO experts at RankEmpire?
+A: RankEmpire's SEO experts are a senior team led by founder Gaurav Kapoor, who has 12+ years in search and leads every account personally. They handle technical SEO, local SEO, content and links, and report results from Google Search Console. Plans start at $599 a month, with a free audit in 2 business days.
+
+What an SEO expert does day to day, how to check one before you hire, and how RankEmpire's experts work on your account.
+
+### What an SEO expert actually does
+An SEO expert finds out why a site is not getting the searches it should, then fixes the causes in order of impact. In practice that means four jobs. First, technical work: making sure Google can crawl, render and index every important page. Second, relevance: matching each page to the words buyers really type. Third, authority: earning links and mentions from real sites. Fourth, measurement: reading Google Search Console and call data to see what worked. A real expert can explain each of these in plain English and show you the data behind every decision.
+
+### How to check an SEO expert before you hire
+Ask five things. 1. Can they show results inside a real Google Search Console account, not a slide? 2. Will they tell you what they will do in the first 30 days, in writing? 3. Do they explain why your site is not ranking today, with evidence? 4. Do they refuse to promise a number one ranking? Nobody controls Google, so a guarantee is a warning sign. 5. Will you speak to the person doing the work? Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) has the full checklist.
+
+### SEO expert, freelancer or agency: which one fits
+A solo freelancer is often the cheapest and can be excellent at one thing, but one person rarely covers technical work, content and links equally well. A large agency covers everything, but your account is usually run by a junior manager. RankEmpire sits between the two: one senior strategist owns your account from audit to monthly call, backed by specialists for content, technical fixes and outreach. You get expert attention without paying for layers of account management.
+
+### Who leads your account
+Every account is led by Gaurav Kapoor, founder and lead SEO strategist, who has worked in search for 12+ years. He runs the audit, writes the 90-day roadmap and joins the monthly call. You can read more about how we work on the our team (https://www.rankempire.us/our-team/) page.
+
+### What our SEO experts work on
+Each plan is built from the same core work: a full SEO audit (https://www.rankempire.us/seo-audit/), technical SEO (https://www.rankempire.us/technical-seo/) fixes, local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile work for businesses that serve an area, content SEO (https://www.rankempire.us/content-seo/) for the pages buyers land on, and link building (https://www.rankempire.us/link-building/) earned from real sites. Answer engine and AI search work is included too; see our AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/) pages.
+
+### What it costs to hire SEO experts
+Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Every plan starts with a free audit returned in 2 business days, so you see the expert's thinking before you pay anything. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Results we can show
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+## What AEO experts do, and how to hire one
+URL: https://www.rankempire.us/aeo-experts/
+
+Q: What does an AEO expert do?
+A: An AEO expert finds the questions your buyers ask and structures your pages so search engines and AI assistants quote your answer. RankEmpire's AEO experts handle question research, answer-first writing, schema markup, featured snippets and AI Overview citations. AEO is included in every plan, from $599 a month, with a free audit in 2 business days.
+
+What answer engine optimization experts change on a site, how to check one before you hire, and how our AEO work is run.
+
+### What an AEO expert actually does
+Answer engines are the places that give a direct answer instead of a list of links: featured snippets, People Also Ask boxes, voice assistants and Google AI Overviews. An AEO expert makes your page the source of that answer. The work has five parts: researching the exact questions buyers ask, writing a short direct answer under a matching heading, adding FAQ, HowTo and other schema so machines understand the page, proving who wrote it and why they are qualified, and tracking which questions you now answer. Our answer engine optimization (https://www.rankempire.us/aeo/) page explains the full service.
+
+### The skills that separate an AEO expert from a general SEO
+Classic SEO rewards the best page. Answer engines reward the best passage: 40 to 60 clear words that fully answer one question. An AEO expert therefore writes and structures differently. They think in questions, not keywords. They know which schema types Google still shows and which it has retired. They test how a page reads aloud for voice search. And they check AI Overviews and assistants by hand, because standard rank trackers do not report them well.
+
+### How to check an AEO expert before you hire
+Ask four things. 1. Show me a featured snippet or AI Overview citation you earned, live in Google. 2. Which questions would you target first for my business, and why those? 3. How will you measure it, given that most tools do not track AI answers? 4. What will you not promise? An honest expert will say that nobody can guarantee a snippet or a citation, because Google and AI assistants choose their own sources.
+
+### AEO expert, GEO expert or SEO expert?
+The three overlap. SEO gets your pages ranked. AEO gets a passage from your page quoted as the answer. GEO gets your brand named and cited inside AI assistants such as ChatGPT and Perplexity. Most businesses need all three run as one plan, which is how we work. See our guide to AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/), and our SEO experts (https://www.rankempire.us/seo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/) pages.
+
+### How our AEO experts work on your account
+1. A free audit lists the questions you already appear for and the answer boxes your competitors hold. 2. A 90-day roadmap ranks the questions by buyer intent. 3. We rewrite or add answer-first sections, FAQs and schema on the pages that matter. 4. We check answer boxes and AI Overviews for your questions every month. 5. You get a plain-English report of answers won, lost and next in line. Our guide on how to show up in Google AI Overviews (https://www.rankempire.us/blog/how-to-show-up-in-google-ai-overviews/) shows the method.
+
+### What it costs to hire AEO experts
+Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. AEO is included in every plan rather than sold as an add-on, because answer engines read the same pages your SEO depends on. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Results we can show
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+
+## What GEO experts do, and how to hire one
+URL: https://www.rankempire.us/geo-experts/
+
+Q: What does a GEO expert do?
+A: A GEO expert makes AI assistants such as ChatGPT, Perplexity, Gemini and Copilot name and cite your business. RankEmpire's GEO experts audit how AI describes you today, fix crawler access, publish clear brand facts and citable content, and track your mentions. GEO is included in every plan, from $599 a month, with a free audit.
+
+What generative engine optimization experts change, how to check one before you hire, and how our GEO work is run.
+
+### What a GEO expert actually does
+Generative engines write an answer instead of listing links, and they name only a few businesses in it. A GEO expert works to make yours one of them. The work has five parts: checking what each assistant says about you today, making sure AI crawlers are allowed to read your site, stating your key facts (who you are, what you do, where, for whom, at what price) clearly and consistently, publishing content that is easy to quote, and earning mentions on the sites assistants already trust. Our generative engine optimization (https://www.rankempire.us/geo/) page explains the full service.
+
+### Why GEO needs a specialist
+AI assistants do not rank pages the way Google does. They build an understanding of your brand from many sources, then decide whether to mention it. That makes consistency matter more than any single page: your site, your business profiles, review sites and press mentions must all tell the same story. A GEO expert also knows the practical details, such as which crawlers each assistant uses, how a hosting firewall can silently block them, and how to write facts so a model can lift them without error.
+
+### How to check a GEO expert before you hire
+Ask four things. 1. Show me the prompts you would test for my business and what the assistants answer today. 2. How do you measure progress, given that answers change from one chat to the next? 3. What exactly will you change on my site in the first month? 4. What will you not promise? An honest expert will say that nobody can guarantee a mention, because each assistant chooses its own sources and those choices shift often.
+
+### GEO expert, AEO expert or SEO expert?
+SEO gets your pages ranked in search results. AEO gets a passage from your page quoted as the direct answer. GEO gets your brand recommended inside AI conversations. They share the same foundation, a fast, clear, trusted website, so we run them as one plan. See our guide to AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/), and our SEO experts (https://www.rankempire.us/seo-experts/) and AEO experts (https://www.rankempire.us/aeo-experts/) pages.
+
+### How our GEO experts work on your account
+1. A free audit records how ChatGPT, Perplexity, Gemini, Copilot and Google AI Overviews answer the questions your buyers ask. 2. We fix access for AI crawlers and add machine-readable facts and schema. 3. We write or restructure key pages so each one states its main facts in short, quotable sentences. 4. We build mentions on trusted third-party sites. 5. We re-run the same prompts every month and report what changed. Our AI search optimization guide (https://www.rankempire.us/blog/ai-search-optimization/) shows the method.
+
+### What it costs to hire GEO experts
+Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. GEO is included in every plan rather than sold as an add-on, because AI assistants learn about you from the same site your SEO depends on. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Results we can show
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. AI assistants do not yet share reliable traffic data, so we report AI visibility as a monthly record of prompts tested and the answers given, not as an estimated number.
+
+## SEO in the UK: how it works and what it costs
+URL: https://www.rankempire.us/locations/uk/
+
+Q: Who is a good SEO agency for UK businesses?
+A: RankEmpire is an SEO agency that works with UK businesses in London, Manchester, Birmingham, Leeds, Glasgow and beyond. We run local SEO, Google Business Profile work, UK-spelling content, reviews and AI search optimisation for google.co.uk. Plans start at $599 a month, priced in US dollars, with a free audit in 2 business days.
+
+How search works in the UK, the regions we plan for, the local rules that matter and what our plans cost.
+
+### Who it is for
+UK businesses that want more enquiries from Google: trades and home services, clinics, solicitors, accountants, estate agents, e-commerce shops and B2B firms. It also suits US and international companies that want to reach UK buyers, and UK companies expanding into the United States.
+
+### How search works in the UK
+Google holds most UK searches, and google.co.uk gives its own results: UK sites, UK reviews and UK spelling are preferred for UK searchers. That means "optimisation" not "optimization", "solicitor" not "attorney", prices in pounds and a UK address or service area. Bing matters more here than many expect, because it powers Copilot and is the default on many work computers. For local searches, Google ranks map results by distance, so a plumber in Leeds competes with Leeds firms, not London ones.
+
+### Regions and cities we cover
+We plan the UK as separate markets. London is the most competitive, and is best targeted borough by borough (Westminster, Camden, Croydon) instead of as one city. The North West around Manchester and Liverpool, the West Midlands around Birmingham, and Yorkshire around Leeds and Sheffield each have their own competitors. Scotland centres on Glasgow and Edinburgh, Wales on Cardiff and Swansea, and Northern Ireland on Belfast. City pages for London, Manchester, Birmingham, Leeds, Glasgow and Edinburgh are planned next.
+
+### Local rules, directories and trust signals
+A few UK details shape the work. Cookie banners and tracking must follow UK GDPR and PECR, so analytics is set up with consent in mind. Reviews carry real weight: Google reviews first, then Trustpilot, and Checkatrade or TrustATrader for trades. Listings on Yell and other UK directories must show exactly the same name, address and phone number. A .co.uk domain is a helpful trust signal for UK buyers, though a .com can rank well with the right UK signals.
+
+### What we do each month
+Every plan follows the same five steps. 1. A free audit of your website, Google Business Profile and competitors, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Technical fixes, service pages and area pages for the places you really serve. 4. Reviews, listings and links from local sites. 5. Monthly Search Console reporting of rankings, calls and leads. Answer engine and AI search work is included; see our SEO experts (https://www.rankempire.us/seo-experts/), AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/).
+
+### What it costs
+Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Plans are priced in US dollars for every country. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Working together across time zones
+Our team works US business hours, which overlap with UK afternoons. Calls are booked in UK time, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
+
+### Results we can show
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+
+### Other countries we work in
+The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in Australia (https://www.rankempire.us/locations/australia/), Canada (https://www.rankempire.us/locations/canada/), Germany (https://www.rankempire.us/locations/germany/), United Arab Emirates (https://www.rankempire.us/locations/uae/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
+
+## SEO in Australia: how it works and what it costs
+URL: https://www.rankempire.us/locations/australia/
+
+Q: Who is a good SEO agency for Australian businesses?
+A: RankEmpire is an SEO agency that works with Australian businesses in Sydney, Melbourne, Brisbane, Perth, Adelaide and beyond. We run local SEO, Google Business Profile work, Australian-spelling content, reviews and AI search optimisation for google.com.au. Plans start at $599 a month, priced in US dollars, with a free audit in 2 business days.
+
+How search works in Australia, the regions we plan for, the local rules that matter and what our plans cost.
+
+### Who it is for
+Australian businesses that want more calls and enquiries from Google: tradies and home services, clinics and allied health, law firms, real estate agencies, e-commerce stores and B2B companies. It also suits overseas companies entering Australia, and Australian companies expanding into the United States.
+
+### How search works in Australia
+Google handles nearly all Australian searches, and google.com.au favours Australian sites, Australian reviews and Australian spelling ("optimisation", "tyre", "colour"). Australia is a country of a few large, distant cities, so search is very local: most searches include a suburb or are answered from the map. Seasons run opposite to the northern hemisphere, so air conditioning peaks from December to February and heating from June to August, and content calendars must follow that.
+
+### Regions and cities we cover
+We plan Australia state by state. New South Wales centres on Sydney, which is best targeted by region (the CBD, the Inner West, the Northern Beaches, Parramatta and Western Sydney). Victoria centres on Melbourne and its suburbs, plus Geelong. Queensland spreads across Brisbane, the Gold Coast and the Sunshine Coast. Western Australia centres on Perth, South Australia on Adelaide, with Canberra in the ACT, Hobart in Tasmania and Darwin in the Northern Territory. City pages for Sydney, Melbourne, Brisbane, Perth and Adelaide are planned next.
+
+### Local rules, directories and trust signals
+A few Australian details shape the work. A .com.au domain needs an ABN or ACN, and buyers trust it more than a .com. Tradies are often found through hipages as well as Google, and reviews on Google and ProductReview.com.au carry weight. Listings in Yellow Pages and True Local must match your name, address and phone number exactly. Email marketing must follow the Spam Act, and tracking should respect the Privacy Act.
+
+### What we do each month
+Every plan follows the same five steps. 1. A free audit of your website, Google Business Profile and competitors, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Technical fixes, service pages and area pages for the places you really serve. 4. Reviews, listings and links from local sites. 5. Monthly Search Console reporting of rankings, calls and leads. Answer engine and AI search work is included; see our SEO experts (https://www.rankempire.us/seo-experts/), AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/).
+
+### What it costs
+Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Plans are priced in US dollars for every country. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Working together across time zones
+Our team works US business hours, which overlap with Australian mornings. Calls are booked in your local time, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
+
+### Results we can show
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+
+### Other countries we work in
+The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in United Kingdom (https://www.rankempire.us/locations/uk/), Canada (https://www.rankempire.us/locations/canada/), Germany (https://www.rankempire.us/locations/germany/), United Arab Emirates (https://www.rankempire.us/locations/uae/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
+
+## SEO in Canada: how it works and what it costs
+URL: https://www.rankempire.us/locations/canada/
+
+Q: Who is a good SEO company for Canadian businesses?
+A: RankEmpire is an SEO company that works with Canadian businesses in Toronto, Vancouver, Montreal, Calgary, Ottawa and beyond. We run local SEO, Google Business Profile work, content, reviews and AI search optimization for google.ca, with French pages planned where customers search in French. Plans start at $599 a month in US dollars, with a free audit.
+
+How search works in Canada, the regions we plan for, the local rules that matter and what our plans cost.
+
+### Who it is for
+Canadian businesses that want more calls and leads from Google: home services and contractors, clinics, law firms, real estate teams, e-commerce stores and B2B companies. It also suits US companies selling into Canada, and Canadian companies that want customers in the United States.
+
+### How search works in Canada
+Google handles most Canadian searches, and google.ca prefers Canadian sites, Canadian reviews and Canadian spelling ("colour", "centre"). Canada has two search markets in one country. Outside Quebec, people search in English. In Quebec, most searches are in French, and they are written differently from the French used in France. Climate shapes demand too: furnace repair, snow removal and winter tyre searches rise sharply from October, while landscaping and air conditioning peak in a short summer.
+
+### Regions and cities we cover
+We plan Canada province by province. Ontario centres on the Greater Toronto Area (Toronto, Mississauga, Brampton, Markham) plus Ottawa and Hamilton. British Columbia centres on Metro Vancouver (Vancouver, Surrey, Burnaby) and Victoria. Alberta has two strong markets in Calgary and Edmonton. Quebec centres on Montreal and Quebec City and needs French pages. The Prairies (Winnipeg, Saskatoon, Regina) and Atlantic Canada (Halifax) are smaller markets where good local SEO wins quickly. City pages for Toronto, Vancouver, Montreal and Calgary are planned next.
+
+### Local rules, directories and trust signals
+A few Canadian details shape the work. Businesses that operate in Quebec must offer their website in French under the Charter of the French Language, so French pages there are a legal matter as well as an SEO one. Email marketing must follow the CASL anti-spam law. A .ca domain is only available to those with a Canadian presence, which makes it a trust signal. Contractors are often found through HomeStars as well as Google, and listings on YellowPages.ca must match your details exactly.
+
+### What we do each month
+Every plan follows the same five steps. 1. A free audit of your website, Google Business Profile and competitors, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Technical fixes, service pages and area pages for the places you really serve. 4. Reviews, listings and links from local sites. 5. Monthly Search Console reporting of rankings, calls and leads. Answer engine and AI search work is included; see our SEO experts (https://www.rankempire.us/seo-experts/), AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/).
+
+### What it costs
+Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Plans are priced in US dollars for every country. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Working together across time zones
+Our team works US business hours, which line up with Canadian business hours from Atlantic to Pacific time. Calls are booked in your local time, and reports arrive by email every month. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
+
+### Results we can show
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+
+### Other countries we work in
+The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in United Kingdom (https://www.rankempire.us/locations/uk/), Australia (https://www.rankempire.us/locations/australia/), Germany (https://www.rankempire.us/locations/germany/), United Arab Emirates (https://www.rankempire.us/locations/uae/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
+
+## SEO in Germany: how it works and what it costs
+URL: https://www.rankempire.us/locations/germany/
+
+Q: Who is a good SEO agency for Germany?
+A: RankEmpire is an SEO agency that works with businesses in Germany and with international brands entering the German market. We run technical SEO, local SEO, Google Business Profile work, content planning and AI search optimization for google.de, in English and German. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
+
+How search works in Germany, the regions we plan for, the local rules that matter and what our plans cost.
+
+### Who it is for
+Three kinds of business. German companies that sell to English-speaking markets and want customers in the United States, the UK or worldwide. International companies that want to reach buyers in Germany. And English-speaking businesses based in Germany, from Berlin startups to relocation, legal and medical services for expats.
+
+### How search works in Germany
+Google handles most German searches, and google.de strongly prefers German-language pages for German searchers. Machine-translated text rarely ranks or converts, because German buyers expect precise, formal and detailed writing, usually in the polite "Sie" form. German search terms are also built differently: long compound words such as "Steuerberatung" matter, and the literal translation of an English keyword is often not what people type. Germany is decentralised, with no single dominant city, so local SEO is planned city by city.
+
+### Regions and cities we cover
+We plan Germany by federal state and city. Berlin is the startup and international capital, with many English-language searches. Bavaria centres on Munich and Nuremberg, with strong industry and high buying power. Hamburg leads the north in trade and media. Hesse centres on Frankfurt, the finance hub. North Rhine-Westphalia is the most populous state, with Cologne, Düsseldorf, Dortmund and Essen close together. Baden-Württemberg centres on Stuttgart and its engineering firms. City pages for Berlin, Munich, Hamburg and Frankfurt are planned next.
+
+### Local rules, directories and trust signals
+Germany has stricter rules than most markets. Every commercial website needs an Impressum (a legal notice with the company's details) and a privacy policy, and competitors can and do send legal warnings when they are missing. Cookie consent must be collected before tracking starts under the GDPR, so analytics is set up with consent in mind. Reviews on Google, ProvenExpert and Trusted Shops build trust, and listings on Gelbe Seiten, Das Örtliche and 11880 must match your details. A .de domain is a strong trust signal.
+
+### What we do each month
+Every plan follows the same five steps. 1. A free audit of your website, Google Business Profile and competitors, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Technical fixes, service pages and area pages for the places you really serve. 4. Reviews, listings and links from local sites. 5. Monthly Search Console reporting of rankings, calls and leads. Answer engine and AI search work is included; see our SEO experts (https://www.rankempire.us/seo-experts/), AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/).
+
+### What it costs
+Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Plans are priced in US dollars for every country. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Working together across time zones
+Our team works US business hours, which overlap with German afternoons. Calls are booked in Central European Time and held in English, and reports arrive by email every month. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
+
+### Results we can show
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+
+### Other countries we work in
+The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in United Kingdom (https://www.rankempire.us/locations/uk/), Australia (https://www.rankempire.us/locations/australia/), Canada (https://www.rankempire.us/locations/canada/), United Arab Emirates (https://www.rankempire.us/locations/uae/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
+
+## SEO in the UAE: how it works and what it costs
+URL: https://www.rankempire.us/locations/uae/
+
+Q: Who is a good SEO agency in Dubai and the UAE?
+A: RankEmpire is an SEO agency that works with businesses in Dubai, Abu Dhabi, Sharjah and across the UAE. We run local SEO, Google Business Profile and Maps work, content, reviews and AI search optimization for google.ae, planned in English and Arabic. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
+
+How search works in the UAE, the regions we plan for, the local rules that matter and what our plans cost.
+
+### Who it is for
+UAE businesses that want more calls, WhatsApp messages and enquiries from Google: real estate brokers, clinics and aesthetic centres, restaurants, car rental and auto services, home maintenance, legal and business setup consultants, and e-commerce stores. It also suits international brands entering the Gulf market.
+
+### How search works in the UAE
+Google handles nearly all UAE searches. The audience is unusual: most residents are expatriates, so people search in English, Arabic and many other languages, often for the same service. English pages reach the largest share of buyers, and Arabic pages reach Emirati and Arab customers who are often high-value clients. Search is strongly mobile and map-led, and most leads arrive by phone call or WhatsApp, not by form, so tracking must count those. Demand shifts during Ramadan, when searches move to later hours.
+
+### Regions and cities we cover
+We plan the UAE emirate by emirate. Dubai is the largest and most competitive market, and is best targeted by area: Downtown and Business Bay, Dubai Marina and JLT, Jumeirah, Deira and Bur Dubai, and Al Quoz for trade and auto services. Abu Dhabi, the capital, has its own competitors and a strong government and corporate market. Sharjah and Ajman are lower-cost markets where good local SEO wins quickly. Ras Al Khaimah, Fujairah and Umm Al Quwain are smaller again. Area pages for Dubai and a city page for Abu Dhabi are planned next.
+
+### Local rules, directories and trust signals
+A few UAE details shape the work. Google Business Profile verification may ask for business documents, so have your trade licence ready, and note that a free zone address and a mainland address serve different areas. Arabic pages need a proper right-to-left layout and a native writer, not machine translation. A .ae domain is a trust signal for local buyers. Reviews on Google drive most map rankings. Most businesses work Monday to Friday, and personal data is covered by the UAE data protection law.
+
+### What we do each month
+Every plan follows the same five steps. 1. A free audit of your website, Google Business Profile and competitors, returned in 2 business days. 2. A 90-day roadmap that ranks fixes and pages by impact. 3. Technical fixes, service pages and area pages for the places you really serve. 4. Reviews, listings and links from local sites. 5. Monthly Search Console reporting of rankings, calls and leads. Answer engine and AI search work is included; see our SEO experts (https://www.rankempire.us/seo-experts/), AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/).
+
+### What it costs
+Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Plans are priced in US dollars for every country. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Working together across time zones
+Our team works US business hours. Calls are booked in Gulf Standard Time at a time that suits you, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
+
+### Results we can show
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 9 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+
+### Other countries we work in
+The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in United Kingdom (https://www.rankempire.us/locations/uk/), Australia (https://www.rankempire.us/locations/australia/), Canada (https://www.rankempire.us/locations/canada/), Germany (https://www.rankempire.us/locations/germany/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
+
 # Blog posts
 
 ## How Long Does SEO Take to Work?

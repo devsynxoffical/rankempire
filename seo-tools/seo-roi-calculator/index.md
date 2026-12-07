@@ -28,7 +28,7 @@ Quick answer
 
 SEO ROI is the revenue that SEO brings in, minus its cost, divided by its cost. Enter your monthly SEO cost, the extra leads organic search brings each month, your close rate and the value of a customer, and this free calculator shows monthly revenue, ROI and how many leads you need to break even.
 
-Updated November 30, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 4, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 How to use it
 

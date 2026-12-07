@@ -397,6 +397,12 @@ Competitive markets and national brands
 
 Month to month after a 3 month onboarding. [Compare all SEO packages](https://www.rankempire.us/seo-packages/) · [Book a free strategy call](https://www.rankempire.us/book-a-call/)
 
+Meet the experts
+
+## Talk to the people who do the work
+
+[SEO Experts](https://www.rankempire.us/seo-experts/)[AEO Experts](https://www.rankempire.us/aeo-experts/)[GEO Experts](https://www.rankempire.us/geo-experts/)
+
 FAQ
 
 ## SEO Services *FAQ*
