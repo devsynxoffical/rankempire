@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Baltimore SEO Company & SEO Agency, MD | RankEmpire" },
   description: "Baltimore SEO company for businesses in Fells Point, Canton, Federal Hill, Towson, Columbia and Annapolis. Local SEO, Maps and AI search. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/baltimore/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Baltimore SEO Company & SEO Agency, MD | RankEmpire", description: "Baltimore SEO company for businesses in Fells Point, Canton, Federal Hill, Towson, Columbia and Annapolis. Local SEO, Maps and AI search. Free audit.", url: "https://www.rankempire.us/locations/baltimore/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Baltimore SEO Company & SEO Agency, MD | RankEmpire", description: "Baltimore SEO company for businesses in Fells Point, Canton, Federal Hill, Towson, Columbia and Annapolis. Local SEO, Maps and AI search. Free audit." },
 };

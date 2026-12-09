@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Milwaukee SEO Company & SEO Agency, WI | RankEmpire" },
   description: "Milwaukee SEO company for Wisconsin businesses in the Third Ward, Bay View, Wauwatosa, Brookfield and Waukesha. Local SEO, Maps and AI search. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/milwaukee/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Milwaukee SEO Company & SEO Agency, WI | RankEmpire", description: "Milwaukee SEO company for Wisconsin businesses in the Third Ward, Bay View, Wauwatosa, Brookfield and Waukesha. Local SEO, Maps and AI search. Free audit.", url: "https://www.rankempire.us/locations/milwaukee/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Milwaukee SEO Company & SEO Agency, WI | RankEmpire", description: "Milwaukee SEO company for Wisconsin businesses in the Third Ward, Bay View, Wauwatosa, Brookfield and Waukesha. Local SEO, Maps and AI search. Free audit." },
 };

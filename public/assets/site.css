@@ -2980,3 +2980,6 @@ main>section.x,main>section.ytb,main>section.fxs,main>section.pmq,main>section.r
 .psrc-post{margin:36px 0 28px;padding:20px 22px;border:1px solid #e2e5ec;border-radius:14px;background:#f6f8fc}
 .psrc-post .psrc-t{margin:0 0 14px;font-size:16px;line-height:1.5;color:#222}
 .psrc .psrc-btn,.psrc .psrc-btn span{text-decoration:none!important;border-bottom:0!important}
+
+/* Home hero: letters come from data-l so the H1 text stays one clean line */
+.nh .word span[data-l]::before{content:attr(data-l)}

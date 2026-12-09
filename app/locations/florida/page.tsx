@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: { absolute: "Florida SEO Company: Miami, Tampa and Orlando | RankEmpire" },
   description: "Florida SEO company for businesses in Miami, Tampa and Orlando: local SEO, Google Maps and AI search from $599 a month, with a free audit in 2 days.",
   alternates: { canonical: "https://www.rankempire.us/locations/florida/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Florida SEO Company: Miami, Tampa and Orlando | RankEmpire", description: "Florida SEO company for businesses in Miami, Tampa and Orlando: local SEO, Google Maps and AI search from $599 a month, with a free audit in 2 days.", url: "https://www.rankempire.us/locations/florida/", images: ["https://www.rankempire.us/img/m-map.webp"] },
   twitter: { card: 'summary_large_image', title: "Florida SEO Company: Miami, Tampa and Orlando | RankEmpire", description: "Florida SEO company for businesses in Miami, Tampa and Orlando: local SEO, Google Maps and AI search from $599 a month, with a free audit in 2 days." },
 };

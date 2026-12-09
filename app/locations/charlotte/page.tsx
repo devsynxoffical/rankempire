@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Charlotte SEO Company & SEO Expert Services | RankEmpire" },
   description: "SEO company in Charlotte: local SEO, Google Business Profile optimization and content for businesses in Uptown, South End, Ballantyne and Matthews.",
   alternates: { canonical: "https://www.rankempire.us/locations/charlotte/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Charlotte SEO Company & SEO Expert Services | RankEmpire", description: "SEO company in Charlotte: local SEO, Google Business Profile optimization and content for businesses in Uptown, South End, Ballantyne and Matthews.", url: "https://www.rankempire.us/locations/charlotte/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Charlotte SEO Company & SEO Expert Services | RankEmpire", description: "SEO company in Charlotte: local SEO, Google Business Profile optimization and content for businesses in Uptown, South End, Ballantyne and Matthews." },
 };

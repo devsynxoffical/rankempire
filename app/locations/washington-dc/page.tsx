@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "DC SEO Company: Washington DC SEO Services | RankEmpire" },
   description: "DC SEO company for Washington DC businesses in Georgetown, Capitol Hill, Arlington, Bethesda and the DMV. Local SEO, Maps and AI search. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/washington-dc/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "DC SEO Company: Washington DC SEO Services | RankEmpire", description: "DC SEO company for Washington DC businesses in Georgetown, Capitol Hill, Arlington, Bethesda and the DMV. Local SEO, Maps and AI search. Free audit.", url: "https://www.rankempire.us/locations/washington-dc/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "DC SEO Company: Washington DC SEO Services | RankEmpire", description: "DC SEO company for Washington DC businesses in Georgetown, Capitol Hill, Arlington, Bethesda and the DMV. Local SEO, Maps and AI search. Free audit." },
 };

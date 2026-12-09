@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Kansas City SEO Agency & SEO Company | RankEmpire" },
   description: "Kansas City SEO agency for both sides of State Line: Westport, Overland Park, Olathe, Johnson County and Lee's Summit. Local SEO and Maps. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/kansas-city/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Kansas City SEO Agency & SEO Company | RankEmpire", description: "Kansas City SEO agency for both sides of State Line: Westport, Overland Park, Olathe, Johnson County and Lee's Summit. Local SEO and Maps. Free audit.", url: "https://www.rankempire.us/locations/kansas-city/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Kansas City SEO Agency & SEO Company | RankEmpire", description: "Kansas City SEO agency for both sides of State Line: Westport, Overland Park, Olathe, Johnson County and Lee's Summit. Local SEO and Maps. Free audit." },
 };

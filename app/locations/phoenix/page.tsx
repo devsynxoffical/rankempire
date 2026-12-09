@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Phoenix SEO Company for Local Businesses | RankEmpire" },
   description: "Phoenix SEO company for Valley businesses. Rank in Google Maps and AI search across Scottsdale, Mesa and Tempe. Plans from $599 a month.",
   alternates: { canonical: "https://www.rankempire.us/locations/phoenix/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Phoenix SEO Company for Local Businesses | RankEmpire", description: "Phoenix SEO company for Valley businesses. Rank in Google Maps and AI search across Scottsdale, Mesa and Tempe. Plans from $599 a month.", url: "https://www.rankempire.us/locations/phoenix/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Phoenix SEO Company for Local Businesses | RankEmpire", description: "Phoenix SEO company for Valley businesses. Rank in Google Maps and AI search across Scottsdale, Mesa and Tempe. Plans from $599 a month." },
 };

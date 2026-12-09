@@ -1,5 +1,7 @@
 import routes from '@/content/routes.json';
 import lastmod from '@/content/lastmod.json';
+// Pages kept live for visitors but held out of search (robots noindex) and out of the sitemap.
+import noindex from '@/content/noindex.json';
 
 export const SITE = 'https://www.rankempire.us';
 
@@ -18,7 +20,7 @@ export function urlOf(slug: string): string {
 
 export function entries(group: Group) {
   return (routes as string[])
-    .filter((s) => groupOf(s) === group)
+    .filter((s) => groupOf(s) === group && !(noindex as string[]).includes(s))
     .map((s) => ({ loc: urlOf(s), lastmod: (lastmod as Record<string, string>)[s] }));
 }
 

@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Philadelphia SEO Company & Philly SEO Services | RankEmpire" },
   description: "Philadelphia SEO company for Philly businesses in Center City, Fishtown, University City, the Main Line and South Jersey. Local SEO and Maps. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/philadelphia/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Philadelphia SEO Company & Philly SEO Services | RankEmpire", description: "Philadelphia SEO company for Philly businesses in Center City, Fishtown, University City, the Main Line and South Jersey. Local SEO and Maps. Free audit.", url: "https://www.rankempire.us/locations/philadelphia/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Philadelphia SEO Company & Philly SEO Services | RankEmpire", description: "Philadelphia SEO company for Philly businesses in Center City, Fishtown, University City, the Main Line and South Jersey. Local SEO and Maps. Free audit." },
 };

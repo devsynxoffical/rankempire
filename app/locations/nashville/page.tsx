@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title: { absolute: "Nashville SEO Company & SEO Agency | RankEmpire" },
   description: "Nashville SEO company for businesses in Downtown, The Gulch, East Nashville, Franklin and Brentwood. Local SEO, Google Maps and AI search. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/nashville/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Nashville SEO Company & SEO Agency | RankEmpire", description: "Nashville SEO company for businesses in Downtown, The Gulch, East Nashville, Franklin and Brentwood. Local SEO, Google Maps and AI search. Free audit.", url: "https://www.rankempire.us/locations/nashville/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Nashville SEO Company & SEO Agency | RankEmpire", description: "Nashville SEO company for businesses in Downtown, The Gulch, East Nashville, Franklin and Brentwood. Local SEO, Google Maps and AI search. Free audit." },
 };

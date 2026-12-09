@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: { absolute: "Texas SEO Company: Houston, Dallas and Austin | RankEmpire" },
   description: "Texas SEO company for businesses in Houston, Dallas, Fort Worth and Austin: local SEO, Google Maps and AI search from $599 a month. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/texas/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Texas SEO Company: Houston, Dallas and Austin | RankEmpire", description: "Texas SEO company for businesses in Houston, Dallas, Fort Worth and Austin: local SEO, Google Maps and AI search from $599 a month. Free audit.", url: "https://www.rankempire.us/locations/texas/", images: ["https://www.rankempire.us/img/m-map.webp"] },
   twitter: { card: 'summary_large_image', title: "Texas SEO Company: Houston, Dallas and Austin | RankEmpire", description: "Texas SEO company for businesses in Houston, Dallas, Fort Worth and Austin: local SEO, Google Maps and AI search from $599 a month. Free audit." },
 };

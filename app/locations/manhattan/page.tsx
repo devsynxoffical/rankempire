@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Manhattan SEO Company & Local SEO Agency | RankEmpire" },
   description: "Manhattan SEO company for businesses in Midtown, FiDi, SoHo, Chelsea and the Upper East and West Sides. Local SEO, Google Maps and AI search. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/manhattan/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Manhattan SEO Company & Local SEO Agency | RankEmpire", description: "Manhattan SEO company for businesses in Midtown, FiDi, SoHo, Chelsea and the Upper East and West Sides. Local SEO, Google Maps and AI search. Free audit.", url: "https://www.rankempire.us/locations/manhattan/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Manhattan SEO Company & Local SEO Agency | RankEmpire", description: "Manhattan SEO company for businesses in Midtown, FiDi, SoHo, Chelsea and the Upper East and West Sides. Local SEO, Google Maps and AI search. Free audit." },
 };

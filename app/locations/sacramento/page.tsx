@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Sacramento SEO Company & SEO Agency, CA | RankEmpire" },
   description: "Sacramento SEO company for businesses in Midtown, East Sacramento, Natomas, Roseville, Elk Grove and Folsom. Local SEO, Maps and AI search. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/sacramento/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Sacramento SEO Company & SEO Agency, CA | RankEmpire", description: "Sacramento SEO company for businesses in Midtown, East Sacramento, Natomas, Roseville, Elk Grove and Folsom. Local SEO, Maps and AI search. Free audit.", url: "https://www.rankempire.us/locations/sacramento/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Sacramento SEO Company & SEO Agency, CA | RankEmpire", description: "Sacramento SEO company for businesses in Midtown, East Sacramento, Natomas, Roseville, Elk Grove and Folsom. Local SEO, Maps and AI search. Free audit." },
 };

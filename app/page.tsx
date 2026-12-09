@@ -23,23 +23,23 @@ import Robo from '@/components/sections/Robo';
 import Script from '@/components/pages/home/Script';
 
 export const metadata: Metadata = {
-  title: { absolute: "SEO Services USA: SEO, AEO and GEO Agency | RankEmpire" },
-  description: "SEO services for US businesses that want to rank on Google and get cited by AI search. 3.5M+ clicks tracked in client Search Console. Plans from $599.",
+  title: { absolute: "RankEmpire: SEO Company in the USA for Google and AI Search" },
+  description: "SEO company for US businesses that want to rank on Google and get cited by AI search. 3.5M+ clicks tracked in client Search Console. Plans from $599.",
   alternates: { canonical: "https://www.rankempire.us/" },
   robots: "index,follow,max-image-preview:large,max-snippet:-1",
   openGraph: {
     type: 'website',
     siteName: 'RankEmpire',
     locale: 'en_US',
-    title: "SEO Services USA: SEO, AEO and GEO Agency | RankEmpire",
-    description: "SEO services for US businesses that want to rank on Google and get cited by AI search. 3.5M+ clicks tracked in client Search Console. Plans from $599.",
+    title: "RankEmpire: SEO Company in the USA for Google and AI Search",
+    description: "SEO company for US businesses that want to rank on Google and get cited by AI search. 3.5M+ clicks tracked in client Search Console. Plans from $599.",
     url: "https://www.rankempire.us/",
     images: [{ url: "https://www.rankempire.us/img/team.webp", width: 1200, height: 630, alt: "RankEmpire SEO Agency Team and Results" }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "SEO Services USA: SEO, AEO and GEO Agency | RankEmpire",
-    description: "SEO services for US businesses that want to rank on Google and get cited by AI search. 3.5M+ clicks tracked in client Search Console. Plans from $599.",
+    title: "RankEmpire: SEO Company in the USA for Google and AI Search",
+    description: "SEO company for US businesses that want to rank on Google and get cited by AI search. 3.5M+ clicks tracked in client Search Console. Plans from $599.",
     images: ["https://www.rankempire.us/img/team.webp"],
   },
 };

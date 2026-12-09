@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: { absolute: "California SEO Company for LA, SF and San Diego | RankEmpire" },
   description: "California SEO company for businesses in Los Angeles, San Francisco, San Diego and Sacramento: local SEO, Maps and AI search from $599 a month.",
   alternates: { canonical: "https://www.rankempire.us/locations/california/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "California SEO Company for LA, SF and San Diego | RankEmpire", description: "California SEO company for businesses in Los Angeles, San Francisco, San Diego and Sacramento: local SEO, Maps and AI search from $599 a month.", url: "https://www.rankempire.us/locations/california/", images: ["https://www.rankempire.us/img/m-map.webp"] },
   twitter: { card: 'summary_large_image', title: "California SEO Company for LA, SF and San Diego | RankEmpire", description: "California SEO company for businesses in Los Angeles, San Francisco, San Diego and Sacramento: local SEO, Maps and AI search from $599 a month." },
 };

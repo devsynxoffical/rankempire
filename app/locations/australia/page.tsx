@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: { absolute: "SEO Agency Australia: SEO, AEO and GEO | RankEmpire" },
   description: "SEO agency for Australian businesses in Sydney, Melbourne, Brisbane and Perth: local SEO, Google Maps and AI search from $599 a month. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/australia/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_AU', title: "SEO Agency Australia: SEO, AEO and GEO | RankEmpire", description: "SEO agency for Australian businesses in Sydney, Melbourne, Brisbane and Perth: local SEO, Google Maps and AI search from $599 a month. Free audit.", url: "https://www.rankempire.us/locations/australia/", images: ["https://www.rankempire.us/img/m-local.webp"] },
   twitter: { card: 'summary_large_image', title: "SEO Agency Australia: SEO, AEO and GEO | RankEmpire", description: "SEO agency for Australian businesses in Sydney, Melbourne, Brisbane and Perth: local SEO, Google Maps and AI search from $599 a month. Free audit." },
 };

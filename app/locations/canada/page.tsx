@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: { absolute: "SEO Company Canada: SEO, AEO and GEO | RankEmpire" },
   description: "SEO company for Canadian businesses in Toronto, Vancouver, Montreal and Calgary: local SEO, Google Maps and AI search from $599 a month. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/canada/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_CA', title: "SEO Company Canada: SEO, AEO and GEO | RankEmpire", description: "SEO company for Canadian businesses in Toronto, Vancouver, Montreal and Calgary: local SEO, Google Maps and AI search from $599 a month. Free audit.", url: "https://www.rankempire.us/locations/canada/", images: ["https://www.rankempire.us/img/m-local.webp"] },
   twitter: { card: 'summary_large_image', title: "SEO Company Canada: SEO, AEO and GEO | RankEmpire", description: "SEO company for Canadian businesses in Toronto, Vancouver, Montreal and Calgary: local SEO, Google Maps and AI search from $599 a month. Free audit." },
 };

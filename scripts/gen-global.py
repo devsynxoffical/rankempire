@@ -342,6 +342,8 @@ export default function Page() {{
 }}
 '''
     page = re.sub(r'\n\s*\n(\s*<script)', r'\n\1', page).replace("OrgSchema';\n\nimport", "OrgSchema';\nimport")
+    # pages listed in content/noindex.json stay live but are held out of search
+    if route in json.load(open('content/noindex.json')): page = page.replace('robots: "index,follow,max-image-preview:large,max-snippet:-1"', 'robots: "noindex,follow"')
     os.makedirs(f'app/{route}', exist_ok=True); open(f'app/{route}/page.tsx', 'w').write(page)
     A[route] = {'q': P['q'], 'a': nd(P['answer']), 'description': P['desc']}
     if route not in R: R.append(route)

@@ -47,40 +47,21 @@ export default function Hero() {
         </div>
         {"\n"}
         <h1>
+          {/* The big animated word is drawn with CSS from data-l, so the heading text is the one clean line below. */}
           <span className="word" aria-hidden="true">
-            <span style={{animationDelay: "0.15s"} as React.CSSProperties}>
-              {"r"}
-            </span>
-            <span style={{animationDelay: "0.20s"} as React.CSSProperties}>
-              {"a"}
-            </span>
-            <span style={{animationDelay: "0.25s"} as React.CSSProperties}>
-              {"n"}
-            </span>
-            <span style={{animationDelay: "0.30s"} as React.CSSProperties}>
-              {"k"}
-            </span>
-            <span style={{animationDelay: "0.35s"} as React.CSSProperties}>
-              {"e"}
-            </span>
-            <span style={{animationDelay: "0.40s"} as React.CSSProperties}>
-              {"m"}
-            </span>
-            <span style={{animationDelay: "0.45s"} as React.CSSProperties}>
-              {"p"}
-            </span>
-            <span style={{animationDelay: "0.50s"} as React.CSSProperties}>
-              {"i"}
-            </span>
-            <span style={{animationDelay: "0.55s"} as React.CSSProperties}>
-              {"r"}
-            </span>
-            <span style={{animationDelay: "0.60s"} as React.CSSProperties}>
-              {"e"}
-            </span>
+            <span data-l="r" style={{animationDelay: "0.15s"} as React.CSSProperties}></span>
+            <span data-l="a" style={{animationDelay: "0.20s"} as React.CSSProperties}></span>
+            <span data-l="n" style={{animationDelay: "0.25s"} as React.CSSProperties}></span>
+            <span data-l="k" style={{animationDelay: "0.30s"} as React.CSSProperties}></span>
+            <span data-l="e" style={{animationDelay: "0.35s"} as React.CSSProperties}></span>
+            <span data-l="m" style={{animationDelay: "0.40s"} as React.CSSProperties}></span>
+            <span data-l="p" style={{animationDelay: "0.45s"} as React.CSSProperties}></span>
+            <span data-l="i" style={{animationDelay: "0.50s"} as React.CSSProperties}></span>
+            <span data-l="r" style={{animationDelay: "0.55s"} as React.CSSProperties}></span>
+            <span data-l="e" style={{animationDelay: "0.60s"} as React.CSSProperties}></span>
           </span>
           <span className="sr-only">
-            {"SEO Services in the USA for Google and AI Search"}
+            {"RankEmpire: SEO Services in the USA for Google and AI Search"}
           </span>
         </h1>
         {"\n"}

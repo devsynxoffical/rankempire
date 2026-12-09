@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   title: { absolute: "New York SEO Agency & NYC SEO Company | RankEmpire" },
   description: "New York SEO agency and NYC local SEO experts: search engine optimization for every New York City borough, Google Maps and AI search. From $599/mo.",
   alternates: { canonical: "https://www.rankempire.us/locations/new-york/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "New York SEO Agency & NYC SEO Company | RankEmpire", description: "New York SEO agency and NYC local SEO experts: search engine optimization for every New York City borough, Google Maps and AI search. From $599/mo.", url: "https://www.rankempire.us/locations/new-york/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "New York SEO Agency & NYC SEO Company | RankEmpire", description: "New York SEO agency and NYC local SEO experts: search engine optimization for every New York City borough, Google Maps and AI search. From $599/mo." },
 };

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: { absolute: "SEO Agency Dubai, UAE: SEO, AEO and GEO | RankEmpire" },
   description: "SEO agency for businesses in Dubai, Abu Dhabi and Sharjah: local SEO, Google Maps and AI search in English and Arabic from $599 a month. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/uae/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "SEO Agency Dubai, UAE: SEO, AEO and GEO | RankEmpire", description: "SEO agency for businesses in Dubai, Abu Dhabi and Sharjah: local SEO, Google Maps and AI search in English and Arabic from $599 a month. Free audit.", url: "https://www.rankempire.us/locations/uae/", images: ["https://www.rankempire.us/img/m-local.webp"] },
   twitter: { card: 'summary_large_image', title: "SEO Agency Dubai, UAE: SEO, AEO and GEO | RankEmpire", description: "SEO agency for businesses in Dubai, Abu Dhabi and Sharjah: local SEO, Google Maps and AI search in English and Arabic from $599 a month. Free audit." },
 };

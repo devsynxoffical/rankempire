@@ -170,6 +170,8 @@ export default function Page() {{
   );
 }}
 '''
+    # pages listed in content/noindex.json stay live but are held out of search
+    if route in json.load(open('content/noindex.json')): page = page.replace('robots: "index,follow,max-image-preview:large,max-snippet:-1"', 'robots: "noindex,follow"')
     os.makedirs(f'app/{route}', exist_ok=True); open(f'app/{route}/page.tsx', 'w').write(page)
     A[route] = {'q': f'Who is a good SEO company in {S["name"]}?', 'a': nd(S['answer']), 'description': S['desc']}
     G[route] = {'title': f'SEO in {S["name"]}: how we plan each metro', 'intro': nd(f'How RankEmpire runs SEO for {S["name"]} businesses, metro by metro, and what it costs.'), 'sections': [

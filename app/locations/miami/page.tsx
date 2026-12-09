@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   title: { absolute: "Miami SEO Company & SEO Agency | RankEmpire" },
   description: "Miami SEO company and SEO experts: search engine optimization, bilingual local SEO and Google Maps for Brickell, Wynwood, Coral Gables and Doral.",
   alternates: { canonical: "https://www.rankempire.us/locations/miami/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Miami SEO Company & SEO Agency | RankEmpire", description: "Miami SEO company and SEO experts: search engine optimization, bilingual local SEO and Google Maps for Brickell, Wynwood, Coral Gables and Doral.", url: "https://www.rankempire.us/locations/miami/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Miami SEO Company & SEO Agency | RankEmpire", description: "Miami SEO company and SEO experts: search engine optimization, bilingual local SEO and Google Maps for Brickell, Wynwood, Coral Gables and Doral." },
 };

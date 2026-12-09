@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: { absolute: "SEO Agency Germany: English and German SEO | RankEmpire" },
   description: "SEO agency for businesses in Germany and for brands entering the German market: SEO, AEO and AI search for google.de from $599 a month. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/germany/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "SEO Agency Germany: English and German SEO | RankEmpire", description: "SEO agency for businesses in Germany and for brands entering the German market: SEO, AEO and AI search for google.de from $599 a month. Free audit.", url: "https://www.rankempire.us/locations/germany/", images: ["https://www.rankempire.us/img/m-local.webp"] },
   twitter: { card: 'summary_large_image', title: "SEO Agency Germany: English and German SEO | RankEmpire", description: "SEO agency for businesses in Germany and for brands entering the German market: SEO, AEO and AI search for google.de from $599 a month. Free audit." },
 };

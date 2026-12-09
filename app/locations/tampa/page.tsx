@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   title: { absolute: "Tampa SEO Company & SEO Agency | RankEmpire" },
   description: "Tampa SEO company for Tampa Bay businesses in South Tampa, Westshore, Brandon, St. Petersburg and Clearwater. Local SEO, Maps and AI search. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/tampa/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Tampa SEO Company & SEO Agency | RankEmpire", description: "Tampa SEO company for Tampa Bay businesses in South Tampa, Westshore, Brandon, St. Petersburg and Clearwater. Local SEO, Maps and AI search. Free audit.", url: "https://www.rankempire.us/locations/tampa/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Tampa SEO Company & SEO Agency | RankEmpire", description: "Tampa SEO company for Tampa Bay businesses in South Tampa, Westshore, Brandon, St. Petersburg and Clearwater. Local SEO, Maps and AI search. Free audit." },
 };

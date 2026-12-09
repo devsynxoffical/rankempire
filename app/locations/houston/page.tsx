@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   title: { absolute: "Houston SEO Company and Agency | RankEmpire" },
   description: "Houston SEO company and agency for local businesses. Rank in Google Maps and AI answers. Plans from $599 a month with live Search Console reports.",
   alternates: { canonical: "https://www.rankempire.us/locations/houston/" },
-  robots: "index,follow,max-image-preview:large,max-snippet:-1",
+  robots: "noindex,follow",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Houston SEO Company and Agency | RankEmpire", description: "Houston SEO company and agency for local businesses. Rank in Google Maps and AI answers. Plans from $599 a month with live Search Console reports.", url: "https://www.rankempire.us/locations/houston/", images: ["https://www.rankempire.us/img/city.webp"] },
   twitter: { card: 'summary_large_image', title: "Houston SEO Company and Agency | RankEmpire", description: "Houston SEO company and agency for local businesses. Rank in Google Maps and AI answers. Plans from $599 a month with live Search Console reports." },
 };
