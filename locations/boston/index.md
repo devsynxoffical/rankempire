@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving Boston and Greater Boston, including Back Bay, Cambridge, Somerville, Brookline and Quincy. We run local SEO, Google Business Profile optimization, technical SEO and content for Boston businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in Boston
 

@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving Nashville and Middle Tennessee, including Downtown, The Gulch, East Nashville, 12 South, Green Hills, Franklin, Brentwood and Murfreesboro. We run local SEO, Google Business Profile optimization, technical SEO and content for Nashville businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 18, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 

@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO agency that works with businesses in Dubai, Abu Dhabi, Sharjah and across the UAE. We run local SEO, Google Business Profile and Maps work, content, reviews and AI search optimization for google.ae, planned in English and Arabic. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 

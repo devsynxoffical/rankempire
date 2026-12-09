@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving San Francisco and the Bay Area, including SoMa, the Mission, the Marina, Oakland, Berkeley and the Peninsula. We run local SEO, Google Business Profile optimization, technical SEO and content for Bay Area businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in San Francisco
 

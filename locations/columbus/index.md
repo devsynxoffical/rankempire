@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving Columbus and central Ohio, including Downtown, the Short North, German Village, Clintonville, Easton, Dublin, Westerville, Worthington and Hilliard. We run local SEO, Google Business Profile optimization, technical SEO and content for Columbus businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 18, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in Columbus
 

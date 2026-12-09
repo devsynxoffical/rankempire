@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving Sacramento and the capital region, including Downtown, Midtown, East Sacramento, Land Park, Natomas, Roseville, Elk Grove, Folsom, Rocklin and Davis. We run local SEO, Google Business Profile optimization, technical SEO and content for Sacramento businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in Sacramento
 

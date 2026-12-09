@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving Tampa Bay, including Downtown Tampa, South Tampa, Westshore, Ybor City, Brandon, Wesley Chapel, St. Petersburg and Clearwater. We run local SEO, Google Business Profile optimization, technical SEO and content for Tampa businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 18, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 

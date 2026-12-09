@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving Miami and South Florida, including Brickell, Wynwood, Coral Gables, Miami Beach, Doral and Fort Lauderdale. We run local SEO, bilingual Google Business Profile optimization, technical SEO and content for Miami businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 30, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in Miami
 

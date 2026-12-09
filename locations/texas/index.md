@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is a Texas SEO company for businesses in Houston, Dallas, Fort Worth and Austin. We run local SEO, Google Business Profile work, service and city pages, reviews and AI search optimization, planned metro by metro. Local plans start at $599 a month, with a free audit in 2 business days.
 
-Updated November 30, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Cities in Texas
 

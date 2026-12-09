@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving Milwaukee and southeast Wisconsin, including Downtown, the Third Ward, Bay View, the East Side, Walker's Point, Wauwatosa, Brookfield, West Allis, Waukesha and Mequon. We run local SEO, Google Business Profile optimization, technical SEO and content for Milwaukee businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 18, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in Milwaukee
 

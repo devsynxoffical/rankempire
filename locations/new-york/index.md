@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving New York City and the tri-state area, across Manhattan, Brooklyn, Queens, the Bronx, Staten Island and Long Island. We run local SEO, Google Business Profile optimization, technical SEO and content for NYC businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 

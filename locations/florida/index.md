@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is a Florida SEO company for businesses in Miami, Tampa and Orlando. We run local SEO, Google Business Profile work, service and area pages, reviews and AI search optimization, planned metro by metro and in English and Spanish where customers need it. Local plans start at $599 a month, with a free audit in 2 business days.
 
-Updated November 30, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Cities in Florida
 

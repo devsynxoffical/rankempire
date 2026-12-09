@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO agency that works with businesses in Germany and with international brands entering the German market. We run technical SEO, local SEO, Google Business Profile work, content planning and AI search optimization for google.de, in English and German. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 

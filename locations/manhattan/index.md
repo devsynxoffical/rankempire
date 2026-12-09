@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving Manhattan businesses in Midtown, the Financial District, SoHo, Tribeca, Chelsea, Flatiron and the Upper East and West Sides. We run block-level local SEO, Google Business Profile optimization, technical SEO and content, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated November 18, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in Manhattan
 
