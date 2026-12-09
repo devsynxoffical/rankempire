@@ -1,6 +1,6 @@
 ---
-title: "SEO Consultant & SEO Consulting Services | RankEmpire"
-description: "Hire an SEO consultant: SEO consulting for audits, strategy, migrations and team training, led by a senior SEO expert. Free first call."
+title: "SEO Consultant for Hire: Audits and Strategy | RankEmpire"
+description: "Hire an SEO consultant for audits, strategy, site migrations and team training. Led by a senior SEO expert with 12+ years in search. Free first call."
 url: https://www.rankempire.us/seo-consulting/
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "SEO Services USA: SEO, AEO and GEO Agency | RankEmpire"
-description: "SEO services for US businesses that want to rank on Google and get cited by AI search. 3.5M+ clicks tracked in client Search Console. Plans from $599."
+title: "RankEmpire: SEO Company in the USA for Google and AI Search"
+description: "SEO company for US businesses that want to rank on Google and get cited by AI search. 3.5M+ clicks tracked in client Search Console. Plans from $599."
 url: https://www.rankempire.us/
 ---
 
@@ -8,7 +8,7 @@ US SEO company 2026© Free audits this weekOpen
 
 *01.* Technical SEO & site health *02.* Local SEO & Google Maps *03.* Content & authority
 
-# SEO Services in the USA for Google and AI Search
+# RankEmpire: SEO Services in the USA for Google and AI Search
 
 We help local businesses, online stores and SaaS brands turn Google searches into calls, leads and revenue.
 
