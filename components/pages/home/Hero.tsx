@@ -46,8 +46,8 @@ export default function Hero() {
           </span>
         </div>
         {"\n"}
-        <h1>
-          {/* The big animated word is drawn with CSS from data-l, so the heading text is the one clean line below. */}
+        {/* The big animated word is decoration, drawn with CSS from data-l. The real H1 is the visible line further down. */}
+        <div className="nh-wordbox">
           <span className="word" aria-hidden="true">
             <span data-l="r" style={{animationDelay: "0.15s"} as React.CSSProperties}></span>
             <span data-l="a" style={{animationDelay: "0.20s"} as React.CSSProperties}></span>
@@ -60,10 +60,7 @@ export default function Hero() {
             <span data-l="r" style={{animationDelay: "0.55s"} as React.CSSProperties}></span>
             <span data-l="e" style={{animationDelay: "0.60s"} as React.CSSProperties}></span>
           </span>
-          <span className="sr-only">
-            {"RankEmpire: SEO Services in the USA for Google and AI Search"}
-          </span>
-        </h1>
+        </div>
         {"\n"}
         <span className="script" aria-hidden="true">
           {"rank higher. grow faster."}
@@ -72,6 +69,9 @@ export default function Hero() {
         <div className="tr3">
           <div></div>
           <div>
+            <h1 className="nh-h1">
+              {"RankEmpire: SEO Services in the USA for Google and AI Search"}
+            </h1>
             <p>
               {"We help local businesses, online stores and SaaS brands turn Google searches into calls, leads and revenue."}
             </p>
