@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO agency that works with businesses in Dubai, Abu Dhabi, Sharjah and across the UAE. We run local SEO, Google Business Profile and Maps work, content, reviews and AI search optimization for google.ae, planned in English and Arabic. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
 
-Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -65,7 +65,7 @@ Google handles nearly all UAE searches. The audience is unusual: most residents 
 
 ### Regions and cities we cover
 
-We plan the UAE emirate by emirate. Dubai is the largest and most competitive market, and is best targeted by area: Downtown and Business Bay, Dubai Marina and JLT, Jumeirah, Deira and Bur Dubai, and Al Quoz for trade and auto services. Abu Dhabi, the capital, has its own competitors and a strong government and corporate market. Sharjah and Ajman are lower-cost markets where good local SEO wins quickly. Ras Al Khaimah, Fujairah and Umm Al Quwain are smaller again. Area pages for Dubai and a city page for Abu Dhabi are planned next.
+We plan the UAE emirate by emirate. Dubai is the largest and most competitive market, and is best targeted by area: Downtown and Business Bay, Dubai Marina and JLT, Jumeirah, Deira and Bur Dubai, and Al Quoz for trade and auto services. Abu Dhabi, the capital, has its own competitors and a strong government and corporate market. Sharjah and Ajman are lower-cost markets where good local SEO wins quickly. Ras Al Khaimah, Fujairah and Umm Al Quwain are smaller again. We have dedicated pages for [Dubai](https://www.rankempire.us/locations/uae/dubai/) and [Abu Dhabi](https://www.rankempire.us/locations/uae/abu-dhabi/).
 
 ### Local rules, directories and trust signals
 
@@ -97,7 +97,7 @@ Keep exploring
 
 ## Other markets and services
 
-[SEO in the UK](https://www.rankempire.us/locations/uk/)[SEO in Australia](https://www.rankempire.us/locations/australia/)[SEO in Canada](https://www.rankempire.us/locations/canada/)[SEO in Germany](https://www.rankempire.us/locations/germany/)[US cities we serve](https://www.rankempire.us/locations/)[International SEO](https://www.rankempire.us/international-seo/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)
+[SEO in Dubai](https://www.rankempire.us/locations/uae/dubai/)[SEO in Abu Dhabi](https://www.rankempire.us/locations/uae/abu-dhabi/)[SEO in the UK](https://www.rankempire.us/locations/uk/)[SEO in Australia](https://www.rankempire.us/locations/australia/)[SEO in Canada](https://www.rankempire.us/locations/canada/)[SEO in Germany](https://www.rankempire.us/locations/germany/)[US cities we serve](https://www.rankempire.us/locations/)[International SEO](https://www.rankempire.us/international-seo/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)
 
 Book a call
 

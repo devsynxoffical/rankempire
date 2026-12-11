@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO agency that works with UK businesses in London, Manchester, Birmingham, Leeds, Glasgow and beyond. We run local SEO, Google Business Profile work, UK-spelling content, reviews and AI search optimisation for google.co.uk. Plans start at $599 a month, priced in US dollars, with a free audit in 2 business days.
 
-Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -65,7 +65,7 @@ Google holds most UK searches, and google.co.uk gives its own results: UK sites,
 
 ### Regions and cities we cover
 
-We plan the UK as separate markets. London is the most competitive, and is best targeted borough by borough (Westminster, Camden, Croydon) instead of as one city. The North West around Manchester and Liverpool, the West Midlands around Birmingham, and Yorkshire around Leeds and Sheffield each have their own competitors. Scotland centres on Glasgow and Edinburgh, Wales on Cardiff and Swansea, and Northern Ireland on Belfast. City pages for London, Manchester, Birmingham, Leeds, Glasgow and Edinburgh are planned next.
+We plan the UK as separate markets. London is the most competitive, and is best targeted borough by borough (Westminster, Camden, Croydon) instead of as one city. The North West around Manchester and Liverpool, the West Midlands around Birmingham, and Yorkshire around Leeds and Sheffield each have their own competitors. Scotland centres on Glasgow and Edinburgh, Wales on Cardiff and Swansea, and Northern Ireland on Belfast. We have dedicated pages for [London](https://www.rankempire.us/locations/uk/london/) and [Manchester](https://www.rankempire.us/locations/uk/manchester/).
 
 ### Local rules, directories and trust signals
 
@@ -97,7 +97,7 @@ Keep exploring
 
 ## Other markets and services
 
-[SEO in Australia](https://www.rankempire.us/locations/australia/)[SEO in Canada](https://www.rankempire.us/locations/canada/)[SEO in Germany](https://www.rankempire.us/locations/germany/)[SEO in the UAE](https://www.rankempire.us/locations/uae/)[US cities we serve](https://www.rankempire.us/locations/)[International SEO](https://www.rankempire.us/international-seo/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)
+[SEO in London](https://www.rankempire.us/locations/uk/london/)[SEO in Manchester](https://www.rankempire.us/locations/uk/manchester/)[SEO in Australia](https://www.rankempire.us/locations/australia/)[SEO in Canada](https://www.rankempire.us/locations/canada/)[SEO in Germany](https://www.rankempire.us/locations/germany/)[SEO in the UAE](https://www.rankempire.us/locations/uae/)[US cities we serve](https://www.rankempire.us/locations/)[International SEO](https://www.rankempire.us/international-seo/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)
 
 Book a call
 

@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO agency that works with Australian businesses in Sydney, Melbourne, Brisbane, Perth, Adelaide and beyond. We run local SEO, Google Business Profile work, Australian-spelling content, reviews and AI search optimisation for google.com.au. Plans start at $599 a month, priced in US dollars, with a free audit in 2 business days.
 
-Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -65,7 +65,7 @@ Google handles nearly all Australian searches, and google.com.au favours Austral
 
 ### Regions and cities we cover
 
-We plan Australia state by state. New South Wales centres on Sydney, which is best targeted by region (the CBD, the Inner West, the Northern Beaches, Parramatta and Western Sydney). Victoria centres on Melbourne and its suburbs, plus Geelong. Queensland spreads across Brisbane, the Gold Coast and the Sunshine Coast. Western Australia centres on Perth, South Australia on Adelaide, with Canberra in the ACT, Hobart in Tasmania and Darwin in the Northern Territory. City pages for Sydney, Melbourne, Brisbane, Perth and Adelaide are planned next.
+We plan Australia state by state. New South Wales centres on Sydney, which is best targeted by region (the CBD, the Inner West, the Northern Beaches, Parramatta and Western Sydney). Victoria centres on Melbourne and its suburbs, plus Geelong. Queensland spreads across Brisbane, the Gold Coast and the Sunshine Coast. Western Australia centres on Perth, South Australia on Adelaide, with Canberra in the ACT, Hobart in Tasmania and Darwin in the Northern Territory. We have dedicated pages for [Sydney](https://www.rankempire.us/locations/australia/sydney/) and [Melbourne](https://www.rankempire.us/locations/australia/melbourne/).
 
 ### Local rules, directories and trust signals
 
@@ -97,7 +97,7 @@ Keep exploring
 
 ## Other markets and services
 
-[SEO in the UK](https://www.rankempire.us/locations/uk/)[SEO in Canada](https://www.rankempire.us/locations/canada/)[SEO in Germany](https://www.rankempire.us/locations/germany/)[SEO in the UAE](https://www.rankempire.us/locations/uae/)[US cities we serve](https://www.rankempire.us/locations/)[International SEO](https://www.rankempire.us/international-seo/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)
+[SEO in Sydney](https://www.rankempire.us/locations/australia/sydney/)[SEO in Melbourne](https://www.rankempire.us/locations/australia/melbourne/)[SEO in the UK](https://www.rankempire.us/locations/uk/)[SEO in Canada](https://www.rankempire.us/locations/canada/)[SEO in Germany](https://www.rankempire.us/locations/germany/)[SEO in the UAE](https://www.rankempire.us/locations/uae/)[US cities we serve](https://www.rankempire.us/locations/)[International SEO](https://www.rankempire.us/international-seo/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)
 
 Book a call
 

@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company that works with Canadian businesses in Toronto, Vancouver, Montreal, Calgary, Ottawa and beyond. We run local SEO, Google Business Profile work, content, reviews and AI search optimization for google.ca, with French pages planned where customers search in French. Plans start at $599 a month in US dollars, with a free audit.
 
-Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -65,7 +65,7 @@ Google handles most Canadian searches, and google.ca prefers Canadian sites, Can
 
 ### Regions and cities we cover
 
-We plan Canada province by province. Ontario centres on the Greater Toronto Area (Toronto, Mississauga, Brampton, Markham) plus Ottawa and Hamilton. British Columbia centres on Metro Vancouver (Vancouver, Surrey, Burnaby) and Victoria. Alberta has two strong markets in Calgary and Edmonton. Quebec centres on Montreal and Quebec City and needs French pages. The Prairies (Winnipeg, Saskatoon, Regina) and Atlantic Canada (Halifax) are smaller markets where good local SEO wins quickly. City pages for Toronto, Vancouver, Montreal and Calgary are planned next.
+We plan Canada province by province. Ontario centres on the Greater Toronto Area (Toronto, Mississauga, Brampton, Markham) plus Ottawa and Hamilton. British Columbia centres on Metro Vancouver (Vancouver, Surrey, Burnaby) and Victoria. Alberta has two strong markets in Calgary and Edmonton. Quebec centres on Montreal and Quebec City and needs French pages. The Prairies (Winnipeg, Saskatoon, Regina) and Atlantic Canada (Halifax) are smaller markets where good local SEO wins quickly. We have dedicated pages for [Toronto](https://www.rankempire.us/locations/canada/toronto/) and [Vancouver](https://www.rankempire.us/locations/canada/vancouver/).
 
 ### Local rules, directories and trust signals
 
@@ -97,7 +97,7 @@ Keep exploring
 
 ## Other markets and services
 
-[SEO in the UK](https://www.rankempire.us/locations/uk/)[SEO in Australia](https://www.rankempire.us/locations/australia/)[SEO in Germany](https://www.rankempire.us/locations/germany/)[SEO in the UAE](https://www.rankempire.us/locations/uae/)[US cities we serve](https://www.rankempire.us/locations/)[International SEO](https://www.rankempire.us/international-seo/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)
+[SEO in Toronto](https://www.rankempire.us/locations/canada/toronto/)[SEO in Vancouver](https://www.rankempire.us/locations/canada/vancouver/)[SEO in the UK](https://www.rankempire.us/locations/uk/)[SEO in Australia](https://www.rankempire.us/locations/australia/)[SEO in Germany](https://www.rankempire.us/locations/germany/)[SEO in the UAE](https://www.rankempire.us/locations/uae/)[US cities we serve](https://www.rankempire.us/locations/)[International SEO](https://www.rankempire.us/international-seo/)[Our SEO experts](https://www.rankempire.us/seo-experts/)[Plans and pricing](https://www.rankempire.us/seo-packages/)
 
 Book a call
 
