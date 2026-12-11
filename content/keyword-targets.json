@@ -470,5 +470,77 @@
    "seo agency uae",
    "seo company uae"
   ]
+ ],
+ "/locations/uk/london/": [
+  "seo agency london",
+  [
+   "seo company london",
+   "seo services london",
+   "local seo london",
+   "london seo experts"
+  ]
+ ],
+ "/locations/uk/manchester/": [
+  "seo agency manchester",
+  [
+   "seo company manchester",
+   "seo services manchester",
+   "local seo manchester",
+   "manchester seo experts"
+  ]
+ ],
+ "/locations/australia/sydney/": [
+  "seo agency sydney",
+  [
+   "seo company sydney",
+   "seo services sydney",
+   "local seo sydney",
+   "sydney seo experts"
+  ]
+ ],
+ "/locations/australia/melbourne/": [
+  "seo agency melbourne",
+  [
+   "seo company melbourne",
+   "seo services melbourne",
+   "local seo melbourne",
+   "melbourne seo experts"
+  ]
+ ],
+ "/locations/canada/toronto/": [
+  "seo company toronto",
+  [
+   "seo agency toronto",
+   "seo services toronto",
+   "local seo toronto",
+   "toronto seo experts"
+  ]
+ ],
+ "/locations/canada/vancouver/": [
+  "seo company vancouver",
+  [
+   "seo agency vancouver",
+   "seo services vancouver",
+   "local seo vancouver",
+   "vancouver seo experts"
+  ]
+ ],
+ "/locations/uae/dubai/": [
+  "seo agency dubai",
+  [
+   "seo company dubai",
+   "seo services dubai",
+   "local seo dubai",
+   "dubai seo experts"
+  ]
+ ],
+ "/locations/uae/abu-dhabi/": [
+  "seo agency abu dhabi",
+  [
+   "seo company abu dhabi",
+   "seo services abu dhabi",
+   "local seo abu dhabi",
+   "abu dhabi seo experts"
+  ]
  ]
 }

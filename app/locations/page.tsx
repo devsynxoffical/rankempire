@@ -37,6 +37,7 @@ export default function Page() {
         <SearchSurfaces slug="locations" kind="hub" audience="your business" kw="local seo company near me" question="Do I need a local SEO company in my city?" />
         <Cities />
         <RelatedLinks eyebrow="Outside the United States" title="Countries we work in" items={[{"href": "/locations/uk/", "label": "SEO agency for the UK"}, {"href": "/locations/australia/", "label": "SEO agency for Australia"}, {"href": "/locations/canada/", "label": "SEO agency for Canada"}, {"href": "/locations/germany/", "label": "SEO agency for Germany"}, {"href": "/locations/uae/", "label": "SEO agency for Dubai and the UAE"}]} />
+        <RelatedLinks eyebrow="International cities" title="Cities we plan for outside the US" items={[{"href": "/locations/uk/london/", "label": "SEO agency London"}, {"href": "/locations/uk/manchester/", "label": "SEO agency Manchester"}, {"href": "/locations/australia/sydney/", "label": "SEO agency Sydney"}, {"href": "/locations/australia/melbourne/", "label": "SEO agency Melbourne"}, {"href": "/locations/canada/toronto/", "label": "SEO company Toronto"}, {"href": "/locations/canada/vancouver/", "label": "SEO company Vancouver"}, {"href": "/locations/uae/dubai/", "label": "SEO agency Dubai"}, {"href": "/locations/uae/abu-dhabi/", "label": "SEO agency Abu Dhabi"}]} />
         <WhyItMatters />
         <DeepGuide slug="locations" />
         <Pmq />

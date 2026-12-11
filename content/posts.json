@@ -306,5 +306,33 @@
     "readTime": 9,
     "imageWidth": 1100,
     "imageHeight": 738
+  },
+  {
+    "slug": "seo-audit-checklist",
+    "title": "SEO Audit Checklist: 25 Checks You Can Run Yourself",
+    "metaTitle": "SEO Audit Checklist: 25 Checks to Run",
+    "description": "A 25-point SEO audit checklist covering crawling, on-page basics, content, links, local signals and AI search, with free tools and a priority table.",
+    "category": "Technical SEO",
+    "image": "/img/b3.webp",
+    "imageAlt": "Gears and code representing a technical SEO audit",
+    "published": "2026-12-11",
+    "modified": "2026-12-11",
+    "readTime": 7,
+    "imageWidth": 1100,
+    "imageHeight": 738
+  },
+  {
+    "slug": "seo-consultant-vs-seo-agency",
+    "title": "SEO Consultant vs SEO Agency: Which One Do You Need?",
+    "metaTitle": "SEO Consultant vs SEO Agency: How to Choose",
+    "description": "SEO consultant or SEO agency? How the two differ on who does the work, cost, speed and risk, plus five questions that settle the choice.",
+    "category": "SEO Strategy",
+    "image": "/img/x-hands.webp",
+    "imageAlt": "Two people reviewing an SEO plan together",
+    "published": "2026-12-11",
+    "modified": "2026-12-11",
+    "readTime": 7,
+    "imageWidth": 886,
+    "imageHeight": 1100
   }
 ]

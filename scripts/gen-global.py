@@ -111,6 +111,8 @@ EXPERTS = {
 }
 
 USD = 'Plans are priced in US dollars for every country.'
+import sys; sys.path.insert(0, 'scripts')
+from intl_cities import CITIES
 COUNTRIES = {
  'uk': dict(
   name='the UK', short='UK', country='United Kingdom', locale='en_GB', colors=('#2b55e8', '#ec4e3b'),
@@ -125,7 +127,7 @@ COUNTRIES = {
   kw=('seo agency uk', ['seo company uk', 'seo services uk', 'uk seo agency', 'seo experts uk']),
   who='UK businesses that want more enquiries from Google: trades and home services, clinics, solicitors, accountants, estate agents, e-commerce shops and B2B firms. It also suits US and international companies that want to reach UK buyers, and UK companies expanding into the United States.',
   how='Google holds most UK searches, and google.co.uk gives its own results: UK sites, UK reviews and UK spelling are preferred for UK searchers. That means "optimisation" not "optimization", "solicitor" not "attorney", prices in pounds and a UK address or service area. Bing matters more here than many expect, because it powers Copilot and is the default on many work computers. For local searches, Google ranks map results by distance, so a plumber in Leeds competes with Leeds firms, not London ones.',
-  regions='We plan the UK as separate markets. London is the most competitive, and is best targeted borough by borough (Westminster, Camden, Croydon) instead of as one city. The North West around Manchester and Liverpool, the West Midlands around Birmingham, and Yorkshire around Leeds and Sheffield each have their own competitors. Scotland centres on Glasgow and Edinburgh, Wales on Cardiff and Swansea, and Northern Ireland on Belfast. City pages for London, Manchester, Birmingham, Leeds, Glasgow and Edinburgh are planned next.',
+  regions='We plan the UK as separate markets. London is the most competitive, and is best targeted borough by borough (Westminster, Camden, Croydon) instead of as one city. The North West around Manchester and Liverpool, the West Midlands around Birmingham, and Yorkshire around Leeds and Sheffield each have their own competitors. Scotland centres on Glasgow and Edinburgh, Wales on Cardiff and Swansea, and Northern Ireland on Belfast. We have dedicated pages for [London](/locations/uk/london/) and [Manchester](/locations/uk/manchester/).',
   rules='A few UK details shape the work. Cookie banners and tracking must follow UK GDPR and PECR, so analytics is set up with consent in mind. Reviews carry real weight: Google reviews first, then Trustpilot, and Checkatrade or TrustATrader for trades. Listings on Yell and other UK directories must show exactly the same name, address and phone number. A .co.uk domain is a helpful trust signal for UK buyers, though a .com can rank well with the right UK signals.',
   tz='Our team works US business hours, which overlap with UK afternoons. Calls are booked in UK time, and reports arrive by email so nothing waits for a meeting.',
   faq=[
@@ -148,7 +150,7 @@ COUNTRIES = {
   kw=('seo agency australia', ['seo company australia', 'seo services australia', 'australian seo agency', 'seo experts australia']),
   who='Australian businesses that want more calls and enquiries from Google: tradies and home services, clinics and allied health, law firms, real estate agencies, e-commerce stores and B2B companies. It also suits overseas companies entering Australia, and Australian companies expanding into the United States.',
   how='Google handles nearly all Australian searches, and google.com.au favours Australian sites, Australian reviews and Australian spelling ("optimisation", "tyre", "colour"). Australia is a country of a few large, distant cities, so search is very local: most searches include a suburb or are answered from the map. Seasons run opposite to the northern hemisphere, so air conditioning peaks from December to February and heating from June to August, and content calendars must follow that.',
-  regions='We plan Australia state by state. New South Wales centres on Sydney, which is best targeted by region (the CBD, the Inner West, the Northern Beaches, Parramatta and Western Sydney). Victoria centres on Melbourne and its suburbs, plus Geelong. Queensland spreads across Brisbane, the Gold Coast and the Sunshine Coast. Western Australia centres on Perth, South Australia on Adelaide, with Canberra in the ACT, Hobart in Tasmania and Darwin in the Northern Territory. City pages for Sydney, Melbourne, Brisbane, Perth and Adelaide are planned next.',
+  regions='We plan Australia state by state. New South Wales centres on Sydney, which is best targeted by region (the CBD, the Inner West, the Northern Beaches, Parramatta and Western Sydney). Victoria centres on Melbourne and its suburbs, plus Geelong. Queensland spreads across Brisbane, the Gold Coast and the Sunshine Coast. Western Australia centres on Perth, South Australia on Adelaide, with Canberra in the ACT, Hobart in Tasmania and Darwin in the Northern Territory. We have dedicated pages for [Sydney](/locations/australia/sydney/) and [Melbourne](/locations/australia/melbourne/).',
   rules='A few Australian details shape the work. A .com.au domain needs an ABN or ACN, and buyers trust it more than a .com. Tradies are often found through hipages as well as Google, and reviews on Google and ProductReview.com.au carry weight. Listings in Yellow Pages and True Local must match your name, address and phone number exactly. Email marketing must follow the Spam Act, and tracking should respect the Privacy Act.',
   tz='Our team works US business hours, which overlap with Australian mornings. Calls are booked in your local time, and reports arrive by email so nothing waits for a meeting.',
   faq=[
@@ -171,7 +173,7 @@ COUNTRIES = {
   kw=('seo company canada', ['seo agency canada', 'seo services canada', 'canadian seo company', 'seo experts canada']),
   who='Canadian businesses that want more calls and leads from Google: home services and contractors, clinics, law firms, real estate teams, e-commerce stores and B2B companies. It also suits US companies selling into Canada, and Canadian companies that want customers in the United States.',
   how='Google handles most Canadian searches, and google.ca prefers Canadian sites, Canadian reviews and Canadian spelling ("colour", "centre"). Canada has two search markets in one country. Outside Quebec, people search in English. In Quebec, most searches are in French, and they are written differently from the French used in France. Climate shapes demand too: furnace repair, snow removal and winter tyre searches rise sharply from October, while landscaping and air conditioning peak in a short summer.',
-  regions='We plan Canada province by province. Ontario centres on the Greater Toronto Area (Toronto, Mississauga, Brampton, Markham) plus Ottawa and Hamilton. British Columbia centres on Metro Vancouver (Vancouver, Surrey, Burnaby) and Victoria. Alberta has two strong markets in Calgary and Edmonton. Quebec centres on Montreal and Quebec City and needs French pages. The Prairies (Winnipeg, Saskatoon, Regina) and Atlantic Canada (Halifax) are smaller markets where good local SEO wins quickly. City pages for Toronto, Vancouver, Montreal and Calgary are planned next.',
+  regions='We plan Canada province by province. Ontario centres on the Greater Toronto Area (Toronto, Mississauga, Brampton, Markham) plus Ottawa and Hamilton. British Columbia centres on Metro Vancouver (Vancouver, Surrey, Burnaby) and Victoria. Alberta has two strong markets in Calgary and Edmonton. Quebec centres on Montreal and Quebec City and needs French pages. The Prairies (Winnipeg, Saskatoon, Regina) and Atlantic Canada (Halifax) are smaller markets where good local SEO wins quickly. We have dedicated pages for [Toronto](/locations/canada/toronto/) and [Vancouver](/locations/canada/vancouver/).',
   rules='A few Canadian details shape the work. Businesses that operate in Quebec must offer their website in French under the Charter of the French Language, so French pages there are a legal matter as well as an SEO one. Email marketing must follow the CASL anti-spam law. A .ca domain is only available to those with a Canadian presence, which makes it a trust signal. Contractors are often found through HomeStars as well as Google, and listings on YellowPages.ca must match your details exactly.',
   tz='Our team works US business hours, which line up with Canadian business hours from Atlantic to Pacific time. Calls are booked in your local time, and reports arrive by email every month.',
   faq=[
@@ -217,7 +219,7 @@ COUNTRIES = {
   kw=('seo agency dubai', ['seo company dubai', 'seo services dubai', 'seo agency uae', 'seo company uae']),
   who='UAE businesses that want more calls, WhatsApp messages and enquiries from Google: real estate brokers, clinics and aesthetic centres, restaurants, car rental and auto services, home maintenance, legal and business setup consultants, and e-commerce stores. It also suits international brands entering the Gulf market.',
   how='Google handles nearly all UAE searches. The audience is unusual: most residents are expatriates, so people search in English, Arabic and many other languages, often for the same service. English pages reach the largest share of buyers, and Arabic pages reach Emirati and Arab customers who are often high-value clients. Search is strongly mobile and map-led, and most leads arrive by phone call or WhatsApp, not by form, so tracking must count those. Demand shifts during Ramadan, when searches move to later hours.',
-  regions='We plan the UAE emirate by emirate. Dubai is the largest and most competitive market, and is best targeted by area: Downtown and Business Bay, Dubai Marina and JLT, Jumeirah, Deira and Bur Dubai, and Al Quoz for trade and auto services. Abu Dhabi, the capital, has its own competitors and a strong government and corporate market. Sharjah and Ajman are lower-cost markets where good local SEO wins quickly. Ras Al Khaimah, Fujairah and Umm Al Quwain are smaller again. Area pages for Dubai and a city page for Abu Dhabi are planned next.',
+  regions='We plan the UAE emirate by emirate. Dubai is the largest and most competitive market, and is best targeted by area: Downtown and Business Bay, Dubai Marina and JLT, Jumeirah, Deira and Bur Dubai, and Al Quoz for trade and auto services. Abu Dhabi, the capital, has its own competitors and a strong government and corporate market. Sharjah and Ajman are lower-cost markets where good local SEO wins quickly. Ras Al Khaimah, Fujairah and Umm Al Quwain are smaller again. We have dedicated pages for [Dubai](/locations/uae/dubai/) and [Abu Dhabi](/locations/uae/abu-dhabi/).',
   rules='A few UAE details shape the work. Google Business Profile verification may ask for business documents, so have your trade licence ready, and note that a free zone address and a mainland address serve different areas. Arabic pages need a proper right-to-left layout and a native writer, not machine translation. A .ae domain is a trust signal for local buyers. Reviews on Google drive most map rankings. Most businesses work Monday to Friday, and personal data is covered by the UAE data protection law.',
   tz='Our team works US business hours. Calls are booked in Gulf Standard Time at a time that suits you, and reports arrive by email so nothing waits for a meeting.',
   faq=[
@@ -238,7 +240,7 @@ R = json.load(open('content/routes.json')); KT = json.load(open('content/keyword
 def check_links(text):
     for href in re.findall(r'\]\((/[^)]*)\)', text):
         slug = href.strip('/')
-        assert slug in R or slug in EXPERTS or slug.replace('locations/', '') in COUNTRIES, ('dead link', href)
+        assert slug in R or slug in EXPERTS or slug.replace('locations/', '') in COUNTRIES or slug.replace('locations/', '') in CITIES, ('dead link', href)
 
 
 def build_hero(P, crumbs, media_label):
@@ -395,9 +397,42 @@ for slug, P in COUNTRIES.items():
     svc = {'@context': 'https://schema.org', '@type': 'Service', 'name': f'SEO services in {P["name"]}', 'serviceType': 'Search engine optimization', 'provider': {'@id': SITE + '/#org'},
            'areaServed': {'@type': 'Country', 'name': P['country']}, 'url': f'{SITE}/{route}/', 'description': P['desc'],
            'offers': {'@type': 'Offer', 'price': '599', 'priceCurrency': 'USD', 'description': 'Plans from $599 per month, billed in US dollars'}}
-    related = [{'href': f'/locations/{s}/', 'label': f'SEO in {c["name"]}'} for s, c in COUNTRIES.items() if s != slug] + \
+    related = [{'href': f'/locations/{k}/', 'label': f'SEO in {c["name"]}'} for k, c in CITIES.items() if k.startswith(slug + '/')] + \
+              [{'href': f'/locations/{s}/', 'label': f'SEO in {c["name"]}'} for s, c in COUNTRIES.items() if s != slug] + \
               [{'href': '/locations/', 'label': 'US cities we serve'}, {'href': '/international-seo/', 'label': 'International SEO'}, {'href': '/seo-experts/', 'label': 'Our SEO experts'}, {'href': '/seo-packages/', 'label': 'Plans and pricing'}]
     build_page(route, key, P, crumbs, svc, 'Other markets and services', related, 'locations', f'{P["short"]} SEO', f'Book a free {P["short"]} SEO call', False)
+
+
+# ---------- international city pages ----------
+for ck, P in CITIES.items():
+    cslug, city = ck.split('/'); CO = COUNTRIES[cslug]
+    route = f'locations/{ck}'; key = f'locations__{cslug}__{city}'; d = f'components/pages/{key}'; os.makedirs(d, exist_ok=True)
+    P['media'] = 'm-local'; P['pill'] = f'{P["name"]}, {CO["country"]}'; P['locale'] = CO['locale']
+    crumbs = [('Locations', '/locations/'), (CO['country'], f'/locations/{cslug}/'), (P['name'], None)]
+    open(f'{d}/V0.tsx', 'w').write(build_hero(P, crumbs, f'Local SEO in {P["name"]}'))
+    open(f'{d}/Faq.tsx', 'w').write(build_faq(P, f'SEO in {P["name"]}: ', f'Questions {P["name"]} business owners ask before hiring an SEO agency.'))
+    sib = [(k, c) for k, c in CITIES.items() if k.startswith(cslug + '/') and k != ck]
+    sibtxt = ' We also have a page for ' + ' and '.join(f'[{c["name"]}](/locations/{k}/)' for k, c in sib) + '.' if sib else ''
+    secs = [
+     ('Who it is for', P['who']),
+     (f'How search works in {P["name"]}', P['market']),
+     (f'{P["name"]} areas we plan for', P['areas']),
+     ('Local directories, reviews and trust signals', P['trust']),
+     (f'A first 90 days in {P["name"]}', P['plan']),
+     ('What it costs', COST.format(extra=USD)),
+     ('Working together across time zones', CO['tz'] + ' You can [book a free call](/book-a-call/) at a time that suits you.'),
+     ('Results we can show', RESULTS + f' These results come from our client work to date and are not from {P["name"]} clients.'),
+     (f'More on SEO in {CO["name"]}', f'This page is part of our guide to [SEO in {CO["name"]}](/locations/{cslug}/), which covers the national picture: how {CO["name"]} search results differ, the rules that apply and the other regions we plan for.{sibtxt} For brands selling in several countries, see [international SEO](/international-seo/).'),
+    ]
+    for _, p in secs: check_links(p)
+    G[route] = {'title': f'SEO in {P["name"]}: the local market and the plan', 'intro': nd(f'How search works in {P["name"]}, the areas we plan for, the local trust signals that matter and what the first 90 days look like.'), 'sections': [{'h': h, 'p': nd(p)} for h, p in secs]}
+    svc = {'@context': 'https://schema.org', '@type': 'Service', 'name': f'SEO services in {P["name"]}', 'serviceType': 'Search engine optimization', 'provider': {'@id': SITE + '/#org'},
+           'areaServed': {'@type': 'City', 'name': P['name'], 'containedInPlace': {'@type': 'Country', 'name': CO['country']}}, 'url': f'{SITE}/{route}/', 'description': P['desc'],
+           'offers': {'@type': 'Offer', 'price': '599', 'priceCurrency': 'USD', 'description': 'Plans from $599 per month, billed in US dollars'}}
+    related = [{'href': f'/locations/{cslug}/', 'label': f'SEO in {CO["name"]}'}] + [{'href': f'/locations/{k}/', 'label': f'SEO in {c["name"]}'} for k, c in CITIES.items() if k != ck] + \
+              [{'href': '/local-seo/', 'label': 'Local SEO services'}, {'href': '/google-business-profile-seo/', 'label': 'Google Business Profile SEO'}, {'href': '/seo-packages/', 'label': 'Plans and pricing'}]
+    for it in related: check_links(f']({it["href"]})')
+    build_page(route, key, P, crumbs, svc, f'More markets and services', related, 'locations', f'{P["name"]} SEO', f'Book a free {P["name"]} SEO call', False)
 
 json.dump(G, open('content/guides.json', 'w'), indent=2, ensure_ascii=False); open('content/guides.json', 'a').write('\n')
 json.dump(A, open('content/answers.json', 'w'), indent=2, ensure_ascii=False); open('content/answers.json', 'a').write('\n')

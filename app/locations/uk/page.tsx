@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: { absolute: "UK SEO Agency: SEO, AEO and AI Search | RankEmpire" },
   description: "SEO agency for UK businesses in London, Manchester, Birmingham and beyond: local SEO, Google Maps and AI search from $599 a month. Free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/uk/" },
-  robots: "noindex,follow",
+  robots: "index,follow,max-image-preview:large,max-snippet:-1",
   openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_GB', title: "UK SEO Agency: SEO, AEO and AI Search | RankEmpire", description: "SEO agency for UK businesses in London, Manchester, Birmingham and beyond: local SEO, Google Maps and AI search from $599 a month. Free audit.", url: "https://www.rankempire.us/locations/uk/", images: ["https://www.rankempire.us/img/m-local.webp"] },
   twitter: { card: 'summary_large_image', title: "UK SEO Agency: SEO, AEO and AI Search | RankEmpire", description: "SEO agency for UK businesses in London, Manchester, Birmingham and beyond: local SEO, Google Maps and AI search from $599 a month. Free audit." },
 };
@@ -41,7 +41,7 @@ export default function Page() {
         <QuickAnswer slug="locations/uk" />
         <ProofStrip context="UK SEO" />
         <DeepGuide slug="locations/uk" />
-        <RelatedLinks title="Other markets and services" items={[{"href": "/locations/australia/", "label": "SEO in Australia"}, {"href": "/locations/canada/", "label": "SEO in Canada"}, {"href": "/locations/germany/", "label": "SEO in Germany"}, {"href": "/locations/uae/", "label": "SEO in the UAE"}, {"href": "/locations/", "label": "US cities we serve"}, {"href": "/international-seo/", "label": "International SEO"}, {"href": "/seo-experts/", "label": "Our SEO experts"}, {"href": "/seo-packages/", "label": "Plans and pricing"}]} />
+        <RelatedLinks title="Other markets and services" items={[{"href": "/locations/uk/london/", "label": "SEO in London"}, {"href": "/locations/uk/manchester/", "label": "SEO in Manchester"}, {"href": "/locations/australia/", "label": "SEO in Australia"}, {"href": "/locations/canada/", "label": "SEO in Canada"}, {"href": "/locations/germany/", "label": "SEO in Germany"}, {"href": "/locations/uae/", "label": "SEO in the UAE"}, {"href": "/locations/", "label": "US cities we serve"}, {"href": "/international-seo/", "label": "International SEO"}, {"href": "/seo-experts/", "label": "Our SEO experts"}, {"href": "/seo-packages/", "label": "Plans and pricing"}]} />
         <BookCall title="Book a free UK SEO call" />
         <Faq />
         <Pmq />

@@ -1,18 +1,15 @@
 [
  "locations/atlanta",
  "locations/austin",
- "locations/australia",
  "locations/baltimore",
  "locations/boston",
  "locations/brooklyn",
  "locations/california",
- "locations/canada",
  "locations/charlotte",
  "locations/columbus",
  "locations/denver",
  "locations/florida",
  "locations/fort-worth",
- "locations/germany",
  "locations/houston",
  "locations/kansas-city",
  "locations/las-vegas",
@@ -30,7 +27,5 @@
  "locations/seattle",
  "locations/tampa",
  "locations/texas",
- "locations/uae",
- "locations/uk",
  "locations/washington-dc"
 ]

@@ -124,12 +124,12 @@
   "date": "2026-11-14"
  },
  "locations/chicago": {
-  "hash": "660f5b8f7956",
-  "date": "2026-11-30"
+  "hash": "c9733d18906c",
+  "date": "2026-12-11"
  },
  "locations/dallas": {
-  "hash": "d2bef9f47a28",
-  "date": "2026-11-30"
+  "hash": "5ca0dc379061",
+  "date": "2026-12-11"
  },
  "locations/denver": {
   "hash": "cae7f664cfd2",
@@ -168,8 +168,8 @@
   "date": "2026-11-30"
  },
  "locations/san-diego": {
-  "hash": "a75aa4a947fb",
-  "date": "2026-11-25"
+  "hash": "e958f28441eb",
+  "date": "2026-12-11"
  },
  "locations/san-francisco": {
   "hash": "1f31f57d880f",
@@ -216,16 +216,16 @@
   "date": "2026-11-29"
  },
  "seo-for-accountants": {
-  "hash": "a8dde19d1483",
-  "date": "2026-11-14"
+  "hash": "b986379a2215",
+  "date": "2026-12-11"
  },
  "seo-for-auto-detailing": {
   "hash": "fbd452c5b2a7",
   "date": "2026-11-14"
  },
  "seo-for-auto-repair": {
-  "hash": "3a974c725cd2",
-  "date": "2026-11-14"
+  "hash": "801732c0d587",
+  "date": "2026-12-11"
  },
  "seo-for-bakeries": {
   "hash": "be0d67ebdbc0",
@@ -652,24 +652,24 @@
   "date": "2026-12-07"
  },
  "locations/uk": {
-  "hash": "ae7cbf2869ee",
-  "date": "2026-12-07"
+  "hash": "d63de57de194",
+  "date": "2026-12-11"
  },
  "locations/australia": {
-  "hash": "bab883f0aa20",
-  "date": "2026-12-07"
+  "hash": "b93694be07da",
+  "date": "2026-12-11"
  },
  "locations/canada": {
-  "hash": "6b67a2b2df42",
-  "date": "2026-12-07"
+  "hash": "26a836bc6901",
+  "date": "2026-12-11"
  },
  "locations/germany": {
   "hash": "a821dc2bb034",
   "date": "2026-12-07"
  },
  "locations/uae": {
-  "hash": "ee15591bef41",
-  "date": "2026-12-07"
+  "hash": "9bc9c0ae7035",
+  "date": "2026-12-11"
  },
  "case-studies/149k-clicks-16-months": {
   "hash": "390194c64ec9",
@@ -702,5 +702,45 @@
  "case-studies/41k-impressions-4-months": {
   "hash": "d99f5a4a7dd2",
   "date": "2026-12-07"
+ },
+ "locations/uk/london": {
+  "hash": "11176dd392f6",
+  "date": "2026-12-11"
+ },
+ "locations/uk/manchester": {
+  "hash": "65ac01a08c75",
+  "date": "2026-12-11"
+ },
+ "locations/australia/sydney": {
+  "hash": "32798617f41e",
+  "date": "2026-12-11"
+ },
+ "locations/australia/melbourne": {
+  "hash": "f18e361fd099",
+  "date": "2026-12-11"
+ },
+ "locations/canada/toronto": {
+  "hash": "22650ee7141f",
+  "date": "2026-12-11"
+ },
+ "locations/canada/vancouver": {
+  "hash": "7323a040a518",
+  "date": "2026-12-11"
+ },
+ "locations/uae/dubai": {
+  "hash": "28f8a8cb9715",
+  "date": "2026-12-11"
+ },
+ "locations/uae/abu-dhabi": {
+  "hash": "a44e2467e08a",
+  "date": "2026-12-11"
+ },
+ "blog/seo-audit-checklist": {
+  "hash": "68567fedebf6",
+  "date": "2026-12-11"
+ },
+ "blog/seo-consultant-vs-seo-agency": {
+  "hash": "68567fedebf6",
+  "date": "2026-12-11"
  }
 }

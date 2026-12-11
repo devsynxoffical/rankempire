@@ -36,6 +36,14 @@ ${line('locations/australia', 'SEO agency for Australia')}
 ${line('locations/canada', 'SEO agency for Canada')}
 ${line('locations/germany', 'SEO agency for Germany')}
 ${line('locations/uae', 'SEO agency for Dubai and the UAE')}
+${line('locations/uk/london', 'SEO agency for London')}
+${line('locations/uk/manchester', 'SEO agency for Manchester')}
+${line('locations/australia/sydney', 'SEO agency for Sydney')}
+${line('locations/australia/melbourne', 'SEO agency for Melbourne')}
+${line('locations/canada/toronto', 'SEO company for Toronto and the GTA')}
+${line('locations/canada/vancouver', 'SEO company for Vancouver')}
+${line('locations/uae/dubai', 'SEO agency for Dubai')}
+${line('locations/uae/abu-dhabi', 'SEO agency for Abu Dhabi')}
 
 ## Our experts
 ${line('seo-experts', 'SEO Experts')}

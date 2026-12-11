@@ -628,5 +628,45 @@
     "q": "How long before SEO work shows up in Search Console?",
     "a": "Across four months, from 9 August to 4 December 2026, this client account earned 171 clicks and 41.7K impressions at an average position of 42.6. For the first three months impressions stayed under 100 a day. In November they climbed past 1,300 a day. The figures come from the client's Google Search Console report.",
     "description": "Verified Google Search Console report from a client account: 171 clicks, 41.7K impressions and 42.6 average position in 4 months, most of it in November."
+  },
+  "locations/uk/london": {
+    "q": "Who is a good SEO agency for London businesses?",
+    "a": "RankEmpire is an SEO agency that works with London businesses remotely. We plan London borough by borough, because Google shows different firms in Clapham than in Islington. The work covers Google Business Profile, service and area pages, UK reviews and AI search. Plans start at $599 a month, priced in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for London businesses: borough by borough local SEO, Google Maps, reviews and AI search from $599 a month. Free audit in 2 business days."
+  },
+  "locations/uk/manchester": {
+    "q": "Who is a good SEO agency for Manchester businesses?",
+    "a": "RankEmpire is an SEO agency that works with Manchester businesses remotely. We plan for the whole of Greater Manchester, because customers in Stockport, Salford and Bolton search by their own town. The work covers Google Business Profile, service and area pages, reviews and AI search. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for Manchester businesses: local SEO across Greater Manchester, Google Maps, reviews and AI search from $599 a month. Free audit."
+  },
+  "locations/australia/sydney": {
+    "q": "Who is a good SEO agency for Sydney businesses?",
+    "a": "RankEmpire is an SEO agency that works with Sydney businesses remotely. We plan Sydney region by region, because a customer in Parramatta sees different results from one in Bondi. The work covers Google Business Profile, service and suburb pages, Australian reviews and AI search. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for Sydney businesses: local SEO by region, Google Maps, reviews and AI search for google.com.au from $599 a month. Free audit."
+  },
+  "locations/australia/melbourne": {
+    "q": "Who is a good SEO agency for Melbourne businesses?",
+    "a": "RankEmpire is an SEO agency that works with Melbourne businesses remotely. We plan Melbourne suburb by suburb, because customers in Brunswick, St Kilda and Dandenong see different local results. The work covers Google Business Profile, service and suburb pages, Australian reviews and AI search. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for Melbourne businesses: suburb by suburb local SEO, Google Maps, reviews and AI search for google.com.au from $599 a month. Free audit."
+  },
+  "locations/canada/toronto": {
+    "q": "Who is a good SEO company for Toronto businesses?",
+    "a": "RankEmpire is an SEO company that works with Toronto and GTA businesses remotely. We plan the GTA city by city, because Mississauga, Brampton and Markham each have their own local results. The work covers Google Business Profile, area pages, Canadian reviews and AI search. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO company for Toronto and GTA businesses: local SEO, Google Maps, reviews and AI search for google.ca from $599 a month. Free audit."
+  },
+  "locations/canada/vancouver": {
+    "q": "Who is a good SEO company for Vancouver businesses?",
+    "a": "RankEmpire is an SEO company that works with Vancouver businesses remotely. We plan Metro Vancouver city by city, because Surrey, Burnaby and Richmond each return their own local results. The work covers Google Business Profile, service and area pages, reviews and AI search. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO company for Vancouver businesses: local SEO across Metro Vancouver, Google Maps, reviews and AI search from $599 a month. Free audit."
+  },
+  "locations/uae/dubai": {
+    "q": "Who is a good SEO agency for Dubai businesses?",
+    "a": "RankEmpire is an SEO agency that works with Dubai businesses remotely. We plan Dubai area by area, because each district returns different firms. The work covers Google Business Profile, service and area pages, reviews and AI search in English and Arabic. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for Dubai businesses: area by area local SEO, Google Maps, reviews and AI search in English and Arabic from $599 a month. Free audit."
+  },
+  "locations/uae/abu-dhabi": {
+    "q": "Who is a good SEO agency for Abu Dhabi businesses?",
+    "a": "RankEmpire is an SEO agency that works with Abu Dhabi businesses remotely. We treat Abu Dhabi as its own market, separate from Dubai. The work covers Google Business Profile, service and area pages, reviews and AI search in English and Arabic. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
+    "description": "SEO agency for Abu Dhabi businesses: local SEO by island and district, Google Maps, reviews and AI search from $599 a month. Free audit."
   }
 }
