@@ -30,7 +30,7 @@ Quick answer
 
 RankEmpire offers local SEO, e-commerce SEO, SaaS and B2B SEO, technical SEO, SEO audits, Google Business Profile optimization, content SEO, link building, keyword research, competitor analysis, national, enterprise and international SEO, plus answer engine (AEO) and generative engine (GEO) optimization for AI search. Every plan includes an audit, a 90-day roadmap and monthly reporting.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 

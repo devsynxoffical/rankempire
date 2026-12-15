@@ -48,13 +48,17 @@ Guide
 
 ## SERP checker: preview your Google result and check where you rank
 
-What a SERP preview checksUsing a SERP tool to analyze the results pageHow to use a SERP rank checker toolTurn the preview into more clicksWhy Google sometimes rewrites your snippet
+What a SERP preview checksFree Google SERP tool: look up any results pageUsing a SERP tool to analyze the results pageHow to use a SERP rank checker toolTurn the preview into more clicksWhy Google sometimes rewrites your snippet
 
 A SERP checker shows what searchers see before they click. Use it to make sure titles and descriptions are not cut off, include the keyword and give people a reason to click. To see where you rank, use the free [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/); for a full review of your site, request a free [SEO audit](https://www.rankempire.us/seo-audit/) from [RankEmpire](https://www.rankempire.us/).
 
 ### What a SERP preview checks
 
 Google cuts titles and descriptions by pixel width, not character count, and the limits differ on desktop and mobile. The preview shows where your title and description will be truncated, so you can put the keyword and the reason to click inside the visible part. A title of roughly 50 to 60 characters and a description of 120 to 160 usually fit.
+
+### Free Google SERP tool: look up any results page
+
+SERP stands for search engine results page. A SERP lookup answers three questions about one search: which sites rank, what kind of pages they are, and what extra features Google shows, such as a map, questions or an AI answer. Use this free Google SERP tool in two steps. First preview your own title and description to see how the result will look. Then paste the live results for your keyword to see where you rank. For a longer list of keywords, the free [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/) handles one search at a time with competitor positions.
 
 ### Using a SERP tool to analyze the results page
 

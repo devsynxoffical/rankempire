@@ -1,6 +1,6 @@
 ---
-title: "Free Online SEO Rank Tracker & Rank Checker | RankEmpire"
-description: "Free online SEO rank checker: see where your website ranks in Google for any keyword and which competitors rank above you. No sign-up."
+title: "Free Keyword Position & Rank Checker Online | RankEmpire"
+description: "Free keyword position checker online: check where your website ranks in Google for any keyword and who ranks above you. SEO rank tracker, no sign-up."
 url: https://www.rankempire.us/seo-tools/keyword-rank-checker/
 ---
 
@@ -26,7 +26,7 @@ Quick answer
 
 To check your keyword ranking for free, search the keyword in a private browser window from the city you serve, copy the results and paste them into this rank checker. It shows your position and the sites above you. For trends over time, use the average position in Google Search Console.
 
-Updated November 30, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 How to use it
 
@@ -56,7 +56,7 @@ Guide
 
 ## Check SEO ranking online: how to get accurate keyword positions
 
-Online SEO rank tracker: check and track your rankings for freeHow to check your SEO ranking onlineGet results that match your customersSearch Console is the most reliable rank sourceWhat your position meansNext steps when you rank lowFree rank checker or a paid rank tracker?
+Online SEO rank tracker: check and track your rankings for freeHow to check your SEO ranking onlineKeyword position checker online: find one keyword's positionCheck your website ranking for a keyword on mobile and desktopA simple way to track keyword rankings every weekGet results that match your customersSearch Console is the most reliable rank sourceWhat your position meansNext steps when you rank lowFree rank checker or a paid rank tracker?
 
 Checking where a page ranks sounds simple, but personalization, location and device all change the results. This free keyword rank checker finds your domain's position in a results list you paste, so you see the same results your customers see. This guide covers how to get accurate positions and what to do with them.
 
@@ -67,6 +67,18 @@ This online rank checker shows your position at the moment you search. To track 
 ### How to check your SEO ranking online
 
 Search the keyword in a private window, ideally from the city you serve, and copy the result URLs from top to bottom. Paste them into the tool with your domain and it shows the position where your site appears, the URL that ranks and the competitors above you. Repeat it for each important keyword, then confirm the trend in Google Search Console, which shows your average SEO rank for every search over time. Checking once a week is enough; rankings move up and down by a few places for normal reasons.
+
+### Keyword position checker online: find one keyword's position
+
+A keyword position is the place your page holds in Google for one search: position 1 is the first organic result, position 11 is the top of page two. To check a keyword position online, search the keyword in a private window, copy the result links and paste them into the tool above with your domain. The checker reads the list in order and reports the position, the exact URL that ranks and every site above it. Check each keyword on its own, because one page can hold position 4 for one search and position 40 for another.
+
+### Check your website ranking for a keyword on mobile and desktop
+
+Google keeps separate results for phones and computers, so a website ranking check should cover both. Run the search once on a phone and once on a computer, paste each list into the rank checker and note both positions. If the mobile position is much lower, the page is usually slow or hard to use on a small screen. Our free [SEO score checker](https://www.rankempire.us/seo-tools/seo-score-checker/) lists the fixes. Local businesses should also check from the city they serve, because a ranking in Dallas says nothing about a ranking in Houston.
+
+### A simple way to track keyword rankings every week
+
+You do not need paid software to track a small list of keywords. 1. Pick 10 to 20 keywords that would bring customers, not just visits. 2. Check each one with this ranking checker tool on the same day each week. 3. Write the position and the ranking URL in a spreadsheet. 4. Once a month, compare with the average position in Google Search Console. A page that climbs from position 30 to 12 is working even before it brings clicks. A page that stays flat for two months needs better content or more links.
 
 ### Get results that match your customers
 

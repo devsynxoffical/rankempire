@@ -1,6 +1,6 @@
 ---
 title: "Free SEO Site Checker: Website SEO Checker Tool | RankEmpire"
-description: "Free SEO site checker and SEO tool to check any website page: title tags, meta descriptions, headings, canonicals and robots directives in seconds."
+description: "Free on-page SEO checker for any website page: check title tags, meta descriptions, headings, canonicals and robots directives in seconds."
 url: https://www.rankempire.us/seo-tools/website-seo-checker/
 ---
 
@@ -46,13 +46,17 @@ Guide
 
 ## Website SEO checker: how to check any page's SEO basics
 
-SEO page checker: check one page in secondsHow to get the page sourceWhat the checker reportsCommon problems it findsGo deeper
+SEO page checker: check one page in secondsOn-page SEO checker: the seven things to check on any pageHow to get the page sourceWhat the checker reportsCommon problems it findsGo deeper
 
 This free website SEO checker reads a page's source code and reports the on-page basics: title, description, headings, images, links, canonical and structured data. Because you paste the source, it works on any page, including pages behind staging or login. This guide shows how to use it and read the results.
 
 ### SEO page checker: check one page in seconds
 
 To check the SEO of a single page, open the page in your browser, view its source code, copy it and paste it into the checker above. In seconds it reports the title tag and meta description length, headings, canonical tag, robots directives, images without alt text and other on-page basics, with what to fix first. Run it on your most important pages one at a time, then check the score with the free [SEO score checker](https://www.rankempire.us/seo-tools/seo-score-checker/) and positions with the [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/).
+
+### On-page SEO checker: the seven things to check on any page
+
+An on-page SEO check looks at what a single page tells Google about itself. Seven items matter most. 1. A title tag under 60 characters that names the main search. 2. A meta description under 155 characters that gives a reason to click. 3. One H1 that matches the title. 4. Subheadings in a clear order. 5. A canonical tag that points to the right address. 6. No robots tag that blocks indexing by mistake. 7. Descriptive alt text on images. This onsite SEO checker reports each one and marks what is missing, so you can fix a page in minutes.
 
 ### How to get the page source
 

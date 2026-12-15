@@ -32,7 +32,7 @@ Quick answer
 
 Wedding planner SEO reaches couples researching months ahead by city, style and budget. Pages per service tier and venue type, real wedding galleries, reviews, vendor partnerships that earn links, and a local presence in the markets you serve drive inquiries. RankEmpire builds the content and the partnerships.
 
-Updated November 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why wedding planners need SEO
 
@@ -286,7 +286,7 @@ Guide
 
 ## Wedding planner SEO: how planners book more couples
 
-What wedding planner SEO includesReal weddings and venue contentPricing and availability
+What wedding planner SEO includesReal weddings and venue contentThe searches couples make, in orderGoogle Business Profile and reviewsHow long wedding planner SEO takesPricing and availability
 
 Wedding planner SEO helps couples find you during the months they research, compare and shortlist, often a year or more before the date.
 
@@ -297,6 +297,18 @@ A Google Business Profile, pages for each service level (full planning, partial 
 ### Real weddings and venue content
 
 Write-ups of real weddings with venue names, vendors and photos rank for venue searches and earn links from the vendors involved.
+
+### The searches couples make, in order
+
+Couples search in stages. First come ideas, such as "garden wedding ideas". Then the venue, such as "wedding venues in Austin". Then the planner, such as "wedding planner Austin" or "day of coordinator near me". Planner searches are decided on Google Maps and by reviews, so the Google Business Profile comes first. Venue searches are a second door: a page about each venue you have worked at, with your own photos and practical tips, can rank for the venue name and reach couples before they have chosen a planner.
+
+### Google Business Profile and reviews
+
+Use "Wedding planner" as the main category and add services for full planning, partial planning and day-of coordination. Upload photos from real weddings every month, not once a year. Ask each couple for a review within two weeks of the wedding, and ask them to mention the venue and the service they booked, because those words help you show for matching searches. Reply to every review. Planners with steady, recent reviews tend to appear more often in the map results than planners with a larger but older set.
+
+### How long wedding planner SEO takes
+
+Most planners see movement in map results within 60 to 90 days of fixing the profile and collecting new reviews. Service and venue pages usually take three to six months to reach the first page in a mid-sized city. Because couples book 9 to 18 months ahead, enquiries from SEO arrive long before the wedding dates they are for. We report the searches, positions and clicks from Google Search Console each month, and we do not promise a fixed position.
 
 ### Pricing and availability
 
