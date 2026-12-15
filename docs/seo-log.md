@@ -391,3 +391,13 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - robots.txt: Content-Signal search=yes, ai-input=yes, ai-train=yes (matches the open AI crawler policy).
 - Page weight: the static build no longer ships the unused React runtime and inline payload; homepage HTML 428 KB to 145 KB. Tracking scripts unchanged in code, now plain script tags.
 - Markdown twin (index.md) for every page, served for Accept: text/markdown; Link headers point to llms.txt, the Markdown twin and the MCP card.
+
+## 15 Dec 2026: white label pages, pages near page one, daily run
+- Ten white label pages published for 15 agency search terms: /white-label-marketing-agency/ (hub), /white-label-marketing-services/, /white-label-seo/, /white-label-local-seo/, /white-label-aeo-services/, /white-label-geo-services/, /white-label-meta-ads/, /white-label-gohighlevel/, /marketing-agency-fulfillment-partner/, /digital-marketing-outsourcing/. Linked from the footer, /seo-services/ and llms.txt. Submitted through IndexNow.
+- Search Console 15 Nov to 12 Dec: about 215,000 impressions at an average position near 70, 19 clicks. Clicks are missing because of position, not titles.
+- /seo-tools/keyword-rank-checker/: title "Free Online SEO Rank Tracker & Rank Checker" to "Free Keyword Position & Rank Checker Online"; description rewritten around "keyword position checker online"; three guide sections added. Reason: about 30 searches at positions 4 to 15 with no clicks.
+- /seo-tools/website-seo-checker/: description now leads with "on-page SEO checker"; one checklist section added (onsite seo checker at 10.8, page seo checker at 16.7).
+- /seo-tools/serp-checker/: one section added (free google serp tool at 13).
+- /seo-for-yacht-charter/: five guide sections added (yacht charter seo at 20.1; guide was about 90 words).
+- /seo-for-wedding-planners/: three guide sections added (wedding planners seo services at 20.4).
+- Daily run set up: see docs/daily-seo-runbook.md.
