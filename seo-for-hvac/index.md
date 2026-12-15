@@ -32,7 +32,7 @@ Quick answer
 
 HVAC SEO wins two kinds of searches: emergency repair when a system fails, decided in the map pack within minutes, and replacement or installation, researched over weeks. RankEmpire builds the profile, reviews and emergency pages for the first, and detailed system, efficiency, rebate and financing pages for the second, all before the summer and winter peaks.
 
-Updated November 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why HVAC companies need SEO
 
@@ -286,7 +286,7 @@ Guide
 
 ## HVAC SEO: how heating and cooling companies win more service calls
 
-What HVAC SEO services includeRepair searches vs replacement searchesPlan content before each season
+What HVAC SEO services includeRepair searches vs replacement searchesWhat HVAC SEO experts do in the first 90 daysEmergency repair calls come from the mapReplacement and installation pages for high-value jobsHow to measure HVAC SEOPlan content before each season
 
 HVAC SEO puts your company in front of homeowners when the AC fails in July and when they plan a new system in spring. HVAC SEO experts build for both: the map pack for urgent repairs, and detailed system and financing pages for replacements.
 
@@ -297,6 +297,22 @@ A fully built Google Business Profile with accurate emergency hours, one page pe
 ### Repair searches vs replacement searches
 
 Repair searches are urgent and decided on the map by distance, hours and reviews. Replacement searches are researched over days, so they need pages that explain system types, efficiency ratings, brands you install, rebates, financing and price ranges. Most HVAC sites only cover the first; covering both doubles the jobs search can bring.
+
+### What HVAC SEO experts do in the first 90 days
+
+The first month is the audit and the Google Business Profile: correct categories for heating, cooling and any plumbing work, service areas, hours that show emergency availability, and photos of trucks, technicians and finished installs. The second month is the website: one page per service, such as AC repair, furnace repair, heat pump installation and maintenance plans, each with the city names you serve. The third month is reviews and local links from suppliers, manufacturers and community groups. By day 90 you should see more searches and map views in your reports, before the phone volume changes.
+
+### Emergency repair calls come from the map
+
+When an air conditioner fails in July, the homeowner searches on a phone and calls one of the first three companies on the map. Three things decide that list: how close you are, how well the profile matches the search, and how strong the reviews are. You cannot move your address, but you can control the other two. Add every repair service to the profile, answer the questions customers ask, and request a review after every completed visit. A steady flow of recent reviews tends to do more for emergency calls than any single website change.
+
+### Replacement and installation pages for high-value jobs
+
+A system replacement is researched for days or weeks. Homeowners search for cost, brands, rebates and financing before they ask for a quote. Build a page for each system type you install, with typical price ranges, the brands you carry, the rebates and tax credits available in your state, your financing terms and what the installation day looks like. Add photos of your own installs. These pages attract fewer searches than repair pages, but each lead is worth many times more, so they deserve the same care.
+
+### How to measure HVAC SEO
+
+Count calls, not rankings. Track four numbers each month: calls and direction requests from the Google Business Profile, form and booking requests from the website, the searches you appear for in Google Search Console, and the jobs your office can tie to an online source. Compare each month with the same month last year, because HVAC demand follows the weather. A mild spring can cut calls for every company in town, and only a year-over-year view shows whether your share is growing.
 
 ### Plan content before each season
 

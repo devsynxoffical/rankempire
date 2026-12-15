@@ -32,7 +32,7 @@ Quick answer
 
 Google Business Profile optimization is the work of making your profile the most relevant and trusted result for local searches: the right primary and secondary categories, complete services and attributes, regular photos and posts, a steady flow of reviews with replies, answered Q&A and accurate hours. It is the single biggest lever in the Google map pack, and RankEmpire manages it monthly as part of every local plan.
 
-Updated November 29, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -326,7 +326,7 @@ Guide
 
 ## Google Business Profile optimization: how to rank higher in Google Maps
 
-Key factsChoose the right primary categoryComplete every fieldPhotos, posts and updatesReviews drive rankings and clicksKeep details consistent everywhere
+Key factsChoose the right primary categoryComplete every fieldPhotos, posts and updatesReviews drive rankings and clicksSearch engine optimization for a Google Business Profile, step by stepWhat you can and cannot control in map rankingsHow to tell if the profile is workingKeep details consistent everywhere
 
 Your Google Business Profile is often the first thing a local customer sees, and for many searches it decides who gets the call. This guide explains how Google Business Profile optimization works, what to fix first and how to keep the profile ranking.
 
@@ -349,6 +349,18 @@ Upload real photos of your team, work and location regularly, post offers and up
 ### Reviews drive rankings and clicks
 
 Ask every customer for a review soon after the job and ask them to mention the service and their area. Reply to every review. Reviews influence both map rankings and whether searchers choose you.
+
+### Search engine optimization for a Google Business Profile, step by step
+
+A profile is optimized in six steps. 1. Claim and verify it. 2. Set the primary category to your main service and add secondary categories only for services you really offer. 3. Fill every field: services with descriptions, hours, service areas, attributes and a business description that names what you do and where. 4. Add real photos of your premises, team and work, then keep adding them. 5. Ask every customer for a review and reply to each one. 6. Post an update or offer regularly. Each step makes the profile a clearer match for more searches.
+
+### What you can and cannot control in map rankings
+
+Google says local results depend on relevance, distance and prominence. Distance is fixed: you rank best near your address. Relevance is yours to control through categories, services and the words customers use in reviews. Prominence grows with review count and rating, links and mentions of the business on other sites, and how well your website ranks. An optimized profile widens the area where you appear and the range of searches you match, but it cannot make a business in one city rank across another.
+
+### How to tell if the profile is working
+
+Open the Performance report in the profile once a month. Watch four numbers: views on Search and Maps, calls, direction requests and website clicks. Also read the list of search terms, which shows what people typed before they found you. Rising views with flat calls usually means the profile is being seen but not chosen, and the fix is better photos and more recent reviews. Compare with the same month last year for seasonal businesses.
 
 ### Keep details consistent everywhere
 
