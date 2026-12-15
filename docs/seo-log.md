@@ -401,3 +401,13 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - /seo-for-yacht-charter/: five guide sections added (yacht charter seo at 20.1; guide was about 90 words).
 - /seo-for-wedding-planners/: three guide sections added (wedding planners seo services at 20.4).
 - Daily run set up: see docs/daily-seo-runbook.md.
+
+## 15 Dec 2026: first daily run
+- Search Console 6 to 12 Dec against 29 Nov to 5 Dec: impressions 53,858 against 62,981; clicks 10 against 4; average position about 68 against 72.
+- /seo-for-hvac/: four guide sections added (first 90 days, emergency calls and the map, replacement pages, measuring). Reason: "hvac seo experts" at 21.7 with 34 impressions; guide was three short sections.
+- /seo-for-painters/: four guide sections added. Reason: "painting company seo near me" at 19.
+- /seo-for-cafes/: four guide sections added. Reason: "cafe seo" at 20.8.
+- /google-business-profile-seo/: three guide sections added. Reason: "google business search engine optimization" at 22.5.
+- Titles and descriptions unchanged on all four; they already carry the search terms.
+- Design check at 390 and 1366 px on the four pages plus home, /locations/chicago/, /contact-us/ and /white-label-seo/: one H1 each, no overflow, no broken images, no script errors. Nothing to fix.
+- Not eligible today: /seo-services/ ("search engine ranking service", 236 impressions at 29.9) was changed on 15 Dec; next eligible 22 Dec.
