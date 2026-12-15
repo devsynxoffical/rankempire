@@ -668,5 +668,55 @@
     "q": "Who is a good SEO agency for Abu Dhabi businesses?",
     "a": "RankEmpire is an SEO agency that works with Abu Dhabi businesses remotely. We treat Abu Dhabi as its own market, separate from Dubai. The work covers Google Business Profile, service and area pages, reviews and AI search in English and Arabic. Plans start at $599 a month in US dollars, with a free audit in 2 business days.",
     "description": "SEO agency for Abu Dhabi businesses: local SEO by island and district, Google Maps, reviews and AI search from $599 a month. Free audit."
+  },
+  "white-label-marketing-agency": {
+    "q": "What is a white label marketing agency?",
+    "a": "A white label marketing agency does the marketing work for another agency's clients, and the selling agency puts its own name on it. RankEmpire is a white label digital agency for SEO, local SEO, AEO, GEO, Meta ads and GoHighLevel. You own the client and the price, we deliver the work and the branded reports.",
+    "description": "White label digital marketing agency for agencies and consultants. SEO, local SEO, AEO, GEO, Meta ads and GoHighLevel, delivered under your brand."
+  },
+  "white-label-marketing-services": {
+    "q": "What white label marketing services can an agency resell?",
+    "a": "An agency can resell any service a partner delivers under its brand. RankEmpire offers six white label marketing services: SEO, local SEO, answer engine optimization, generative engine optimization, Meta and Facebook ads, and GoHighLevel builds. Each comes with a set monthly deliverable list and a report with your logo.",
+    "description": "White label marketing services your agency can resell: SEO, local SEO, AEO, GEO, Meta ads and GoHighLevel. See what is delivered each month."
+  },
+  "white-label-seo": {
+    "q": "What is a white label SEO agency?",
+    "a": "A white label SEO agency does search engine optimization for another agency's clients under that agency's brand. RankEmpire's white label SEO services include the audit, a 90 day roadmap, technical fixes, on-page work, content, link earning and a monthly report with your logo. You keep the client relationship and set the retail price.",
+    "description": "White label SEO agency for marketing and web agencies. Audits, technical SEO, content and links delivered under your brand, with reports under your logo."
+  },
+  "white-label-local-seo": {
+    "q": "What is white label local SEO?",
+    "a": "White label local SEO is local search work, such as Google Business Profile management, citations, reviews and location pages, that a specialist delivers for an agency's clients under the agency's brand. RankEmpire handles the full local workload for plumbers, clinics, law firms and other local businesses, and sends a monthly report with your logo.",
+    "description": "White label local SEO for agencies. Google Business Profile, citations, reviews and location pages for your local clients, delivered under your brand."
+  },
+  "white-label-aeo-services": {
+    "q": "What are white label AEO services?",
+    "a": "White label AEO services are answer engine optimization delivered for an agency's clients under the agency's brand. The work makes a client's pages the source that Google featured snippets, People Also Ask, voice assistants and AI Overviews quote. RankEmpire handles question research, answer-first writing, schema markup and reporting, with your logo on every document.",
+    "description": "White label AEO services: answer engine optimization for featured snippets, People Also Ask and Google AI Overviews, delivered under your agency brand."
+  },
+  "white-label-geo-services": {
+    "q": "What are white label GEO services?",
+    "a": "White label GEO services are generative engine optimization delivered for an agency's clients under the agency's brand. The work helps AI assistants such as ChatGPT, Perplexity, Gemini and Copilot find, trust and mention a client's business. RankEmpire handles the AI visibility audit, entity signals, citable content, crawler access and prompt tracking, with reports that carry your logo.",
+    "description": "White label GEO services: generative engine optimization so ChatGPT, Perplexity, Gemini and Copilot mention your clients. Delivered under your brand."
+  },
+  "white-label-meta-ads": {
+    "q": "What does a white label Meta ads agency do?",
+    "a": "A white label Meta ads agency manages Facebook and Instagram advertising for another agency's clients under that agency's brand. RankEmpire handles pixel and conversion tracking, audience research, campaign builds, ad copy, weekly optimisation and a monthly report with your logo. Your client pays ad spend directly to Meta, and you keep the relationship.",
+    "description": "White label Meta ads agency for Facebook and Instagram campaigns. Setup, creative briefs, optimisation and reports with your logo, for your agency clients."
+  },
+  "white-label-gohighlevel": {
+    "q": "What does a GoHighLevel white label agency do?",
+    "a": "A GoHighLevel white label agency builds and manages GoHighLevel accounts for another agency's clients under that agency's brand. RankEmpire sets up sub-accounts, funnels, pipelines, calendars, forms and follow-up automations, and packages them as snapshots you can reuse. You keep the software subscription, the client and the price. We do the build work.",
+    "description": "GoHighLevel white label agency services: sub-account builds, funnels, pipelines, automations and snapshots, delivered under your brand for your clients."
+  },
+  "marketing-agency-fulfillment-partner": {
+    "q": "What is a marketing agency fulfillment partner?",
+    "a": "A marketing agency fulfillment partner is a team that delivers the services an agency has sold, so the agency can focus on sales and client relationships. RankEmpire acts as a white label marketing partner for SEO, local SEO, AEO, GEO, Meta ads and GoHighLevel. The work goes out under your brand, with a non-disclosure agreement in place.",
+    "description": "A marketing agency fulfillment partner for SEO, AI search, Meta ads and GoHighLevel. You close the deal, we deliver the work as your white label partner."
+  },
+  "digital-marketing-outsourcing": {
+    "q": "What does a digital marketing outsourcing company do?",
+    "a": "A digital marketing outsourcing company does marketing work for a business or agency that does not have the staff or skills in house. RankEmpire takes on SEO, local SEO, AEO, GEO, Meta ads and GoHighLevel builds. Agencies can outsource under their own brand, and businesses can outsource directly, with one senior-led team and a monthly report.",
+    "description": "A digital marketing outsourcing company for agencies and in-house teams. Outsource SEO, AI search, Meta ads and GoHighLevel to a senior-led team."
   }
 }

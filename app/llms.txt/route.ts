@@ -50,6 +50,18 @@ ${line('seo-experts', 'SEO Experts')}
 ${line('aeo-experts', 'AEO Experts')}
 ${line('geo-experts', 'GEO Experts')}
 
+## White label services for agencies
+${line('white-label-marketing-agency', 'White Label Marketing Agency')}
+${line('white-label-marketing-services', 'White Label Marketing Services')}
+${line('white-label-seo', 'White Label SEO')}
+${line('white-label-local-seo', 'White Label Local SEO')}
+${line('white-label-aeo-services', 'White Label AEO Services')}
+${line('white-label-geo-services', 'White Label GEO Services')}
+${line('white-label-meta-ads', 'White Label Meta Ads')}
+${line('white-label-gohighlevel', 'GoHighLevel White Label')}
+${line('marketing-agency-fulfillment-partner', 'Agency Fulfillment Partner')}
+${line('digital-marketing-outsourcing', 'Digital Marketing Outsourcing')}
+
 ## Guides
 ${posts.map((p) => `- [${p.title}](${site.url}/blog/${p.slug}/): ${p.description}`).join('\n')}
 

@@ -100,6 +100,12 @@ export default function Footer() {
               {"↗"}
             </i>
           </a>
+          <a href="/white-label-marketing-agency/">
+            {"White label "}
+            <i>
+              {"↗"}
+            </i>
+          </a>
           <a href="/seo-tools/">
             {"Free tools "}
             <i>
