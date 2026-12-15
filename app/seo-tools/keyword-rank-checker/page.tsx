@@ -16,12 +16,12 @@ import Pmq from '@/components/sections/Pmq';
 import Robo from '@/components/sections/Robo';
 
 export const metadata: Metadata = {
-  title: { absolute: "Free Online SEO Rank Tracker & Rank Checker | RankEmpire" },
-  description: "Free online SEO rank checker: see where your website ranks in Google for any keyword and which competitors rank above you. No sign-up.",
+  title: { absolute: "Free Keyword Position & Rank Checker Online | RankEmpire" },
+  description: "Free keyword position checker online: check where your website ranks in Google for any keyword and who ranks above you. SEO rank tracker, no sign-up.",
   alternates: { canonical: "https://www.rankempire.us/seo-tools/keyword-rank-checker/" },
   robots: "index,follow,max-image-preview:large,max-snippet:-1",
-  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Free Online SEO Rank Tracker & Rank Checker | RankEmpire", description: "Free online SEO rank checker: see where your website ranks in Google for any keyword and which competitors rank above you. No sign-up.", url: "https://www.rankempire.us/seo-tools/keyword-rank-checker/", images: ["https://www.rankempire.us/img/s-tech.webp"] },
-  twitter: { card: 'summary_large_image', title: "Free Online SEO Rank Tracker & Rank Checker | RankEmpire", description: "Free online SEO rank checker: see where your website ranks in Google for any keyword and which competitors rank above you. No sign-up." },
+  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Free Keyword Position & Rank Checker Online | RankEmpire", description: "Free keyword position checker online: check where your website ranks in Google for any keyword and who ranks above you. SEO rank tracker, no sign-up.", url: "https://www.rankempire.us/seo-tools/keyword-rank-checker/", images: ["https://www.rankempire.us/img/s-tech.webp"] },
+  twitter: { card: 'summary_large_image', title: "Free Keyword Position & Rank Checker Online | RankEmpire", description: "Free keyword position checker online: check where your website ranks in Google for any keyword and who ranks above you. SEO rank tracker, no sign-up." },
 };
 
 export default function Page() {

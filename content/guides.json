@@ -1402,6 +1402,10 @@
         "p": "Google cuts titles and descriptions by pixel width, not character count, and the limits differ on desktop and mobile. The preview shows where your title and description will be truncated, so you can put the keyword and the reason to click inside the visible part. A title of roughly 50 to 60 characters and a description of 120 to 160 usually fit."
       },
       {
+        "h": "Free Google SERP tool: look up any results page",
+        "p": "SERP stands for search engine results page. A SERP lookup answers three questions about one search: which sites rank, what kind of pages they are, and what extra features Google shows, such as a map, questions or an AI answer. Use this free Google SERP tool in two steps. First preview your own title and description to see how the result will look. Then paste the live results for your keyword to see where you rank. For a longer list of keywords, the free [keyword rank checker](/seo-tools/keyword-rank-checker/) handles one search at a time with competitor positions."
+      },
+      {
         "h": "Using a SERP tool to analyze the results page",
         "p": "A SERP tool helps you study the search engine results page for a keyword: which pages rank, what their titles and descriptions promise, and which features such as AI Overviews, maps, videos or People Also Ask appear. To analyze a results page, search the keyword in a private window from the location you serve, note the top ten results and their page types, then preview your own listing here to make sure it stands out without being cut off. To find your own position, paste the results into the free [keyword rank checker](/seo-tools/keyword-rank-checker/)."
       },
@@ -1430,6 +1434,18 @@
       {
         "h": "How to check your SEO ranking online",
         "p": "Search the keyword in a private window, ideally from the city you serve, and copy the result URLs from top to bottom. Paste them into the tool with your domain and it shows the position where your site appears, the URL that ranks and the competitors above you. Repeat it for each important keyword, then confirm the trend in Google Search Console, which shows your average SEO rank for every search over time. Checking once a week is enough; rankings move up and down by a few places for normal reasons."
+      },
+      {
+        "h": "Keyword position checker online: find one keyword's position",
+        "p": "A keyword position is the place your page holds in Google for one search: position 1 is the first organic result, position 11 is the top of page two. To check a keyword position online, search the keyword in a private window, copy the result links and paste them into the tool above with your domain. The checker reads the list in order and reports the position, the exact URL that ranks and every site above it. Check each keyword on its own, because one page can hold position 4 for one search and position 40 for another."
+      },
+      {
+        "h": "Check your website ranking for a keyword on mobile and desktop",
+        "p": "Google keeps separate results for phones and computers, so a website ranking check should cover both. Run the search once on a phone and once on a computer, paste each list into the rank checker and note both positions. If the mobile position is much lower, the page is usually slow or hard to use on a small screen. Our free [SEO score checker](/seo-tools/seo-score-checker/) lists the fixes. Local businesses should also check from the city they serve, because a ranking in Dallas says nothing about a ranking in Houston."
+      },
+      {
+        "h": "A simple way to track keyword rankings every week",
+        "p": "You do not need paid software to track a small list of keywords. 1. Pick 10 to 20 keywords that would bring customers, not just visits. 2. Check each one with this ranking checker tool on the same day each week. 3. Write the position and the ranking URL in a spreadsheet. 4. Once a month, compare with the average position in Google Search Console. A page that climbs from position 30 to 12 is working even before it brings clicks. A page that stays flat for two months needs better content or more links."
       },
       {
         "h": "Get results that match your customers",
@@ -1486,6 +1502,10 @@
       {
         "h": "SEO page checker: check one page in seconds",
         "p": "To check the SEO of a single page, open the page in your browser, view its source code, copy it and paste it into the checker above. In seconds it reports the title tag and meta description length, headings, canonical tag, robots directives, images without alt text and other on-page basics, with what to fix first. Run it on your most important pages one at a time, then check the score with the free [SEO score checker](/seo-tools/seo-score-checker/) and positions with the [keyword rank checker](/seo-tools/keyword-rank-checker/)."
+      },
+      {
+        "h": "On-page SEO checker: the seven things to check on any page",
+        "p": "An on-page SEO check looks at what a single page tells Google about itself. Seven items matter most. 1. A title tag under 60 characters that names the main search. 2. A meta description under 155 characters that gives a reason to click. 3. One H1 that matches the title. 4. Subheadings in a clear order. 5. A canonical tag that points to the right address. 6. No robots tag that blocks indexing by mistake. 7. Descriptive alt text on images. This onsite SEO checker reports each one and marks what is missing, so you can fix a page in minutes."
       },
       {
         "h": "How to get the page source",
@@ -2700,6 +2720,18 @@
         "p": "Write-ups of real weddings with venue names, vendors and photos rank for venue searches and earn links from the vendors involved."
       },
       {
+        "h": "The searches couples make, in order",
+        "p": "Couples search in stages. First come ideas, such as \"garden wedding ideas\". Then the venue, such as \"wedding venues in Austin\". Then the planner, such as \"wedding planner Austin\" or \"day of coordinator near me\". Planner searches are decided on Google Maps and by reviews, so the Google Business Profile comes first. Venue searches are a second door: a page about each venue you have worked at, with your own photos and practical tips, can rank for the venue name and reach couples before they have chosen a planner."
+      },
+      {
+        "h": "Google Business Profile and reviews",
+        "p": "Use \"Wedding planner\" as the main category and add services for full planning, partial planning and day-of coordination. Upload photos from real weddings every month, not once a year. Ask each couple for a review within two weeks of the wedding, and ask them to mention the venue and the service they booked, because those words help you show for matching searches. Reply to every review. Planners with steady, recent reviews tend to appear more often in the map results than planners with a larger but older set."
+      },
+      {
+        "h": "How long wedding planner SEO takes",
+        "p": "Most planners see movement in map results within 60 to 90 days of fixing the profile and collecting new reviews. Service and venue pages usually take three to six months to reach the first page in a mid-sized city. Because couples book 9 to 18 months ahead, enquiries from SEO arrive long before the wedding dates they are for. We report the searches, positions and clicks from Google Search Console each month, and we do not promise a fixed position."
+      },
+      {
         "h": "Pricing and availability",
         "p": "Couples compare planners on price and availability. Starting prices or typical ranges and a clear inquiry process help you get shortlisted. Local SEO plans for wedding planners start at $599 a month; see our [local SEO packages](/seo-packages/local-seo/)."
       }
@@ -2752,6 +2784,26 @@
       {
         "h": "Destination and occasion pages",
         "p": "Searches combine place and purpose, such as Miami yacht charter for a birthday. Pages for each combination you actually offer rank better than one general charter page."
+      },
+      {
+        "h": "The searches that bring charter bookings",
+        "p": "Charter searches fall into three groups. Day and event charters, such as \"yacht rental Miami for a birthday\", are booked within days and are won on Google Maps with photos and reviews. Week-long charters, such as \"crewed catamaran charter BVI\", are researched for months and are won by detailed destination and yacht pages. Research searches, such as \"how much does a yacht charter cost\", come first and decide which companies the traveler remembers. A good yacht charter SEO plan gives each group its own pages instead of sending all three to the home page."
+      },
+      {
+        "h": "Google Business Profile for each marina",
+        "p": "For day charters, the Google Business Profile often matters more than the website. Each marina you operate from can have its own profile if staff are present there during stated hours. Choose \"Boat rental service\" or \"Yacht charter\" style categories that match what you do, add photos of each vessel inside and out, list prices or starting rates as products, and answer every review. Ask guests for a review on the dock, while the day is fresh. Profiles with recent photos and steady reviews tend to show more often for \"near me\" boat searches."
+      },
+      {
+        "h": "Yacht and fleet pages that answer the quote questions",
+        "p": "Every vessel deserves its own page. Include length, year, guest capacity for day use and for sleeping, cabins, crew, toys such as jet skis and paddleboards, the home port and a starting rate. Add at least 15 real photos and a short video walk-through. State clearly what the rate includes and what is extra: fuel, dockage, food, crew gratuity. Pages with this detail rank for searches by yacht size and type, such as \"80 foot yacht charter\", and they also cut the back-and-forth before a quote."
+      },
+      {
+        "h": "A clear cost guide earns trust and links",
+        "p": "Cost is the most searched charter question and the one most companies avoid. Publish a guide that explains base rate, the advance provisioning allowance used on crewed charters, taxes, delivery fees and typical gratuity, with worked examples for a day charter and a week charter. Travel writers and bloggers link to clear cost pages, and AI assistants such as ChatGPT quote them when travelers ask what a charter costs. That one page often brings more first-time visitors than the rest of the site."
+      },
+      {
+        "h": "How long yacht charter SEO takes",
+        "p": "Map results for day charters can move within 60 to 90 days once the profile, photos and reviews are in order. Destination and yacht pages usually take four to eight months to reach the first page, and longer in crowded markets such as Miami or the Mediterranean. Start at least six months before your peak season. We track progress in Google Search Console, so you see the searches, positions and clicks for every page. We do not guarantee a position, because no honest SEO company can."
       },
       {
         "h": "Seasonal planning",
