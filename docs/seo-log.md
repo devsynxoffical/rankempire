@@ -411,3 +411,13 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - Titles and descriptions unchanged on all four; they already carry the search terms.
 - Design check at 390 and 1366 px on the four pages plus home, /locations/chicago/, /contact-us/ and /white-label-seo/: one H1 each, no overflow, no broken images, no script errors. Nothing to fix.
 - Not eligible today: /seo-services/ ("search engine ranking service", 236 impressions at 29.9) was changed on 15 Dec; next eligible 22 Dec.
+
+## 16 Dec 2026: daily run
+- Search Console 7 to 13 Dec against 30 Nov to 6 Dec: impressions 53,311 against 62,041; clicks 10 against 4; average position about 68 against 72. No data yet for the pages changed on 15 Dec.
+- /seo-for-bakeries/: four guide sections added (searches a bakery can win, profile, seasonal pages, timelines). Reason: "seo for bakeries" at 28.3; guide was three short sections.
+- /seo-for-med-spas/: three guide sections added (consultation searches, cost and concern pages, timelines). Reason: 776 impressions at 87.
+- /seo-for-cleaning/: two guide sections added (deep and move-out cleaning, timelines). Reason: 578 impressions at 62; "deep cleaning services seo experts" at 22.7.
+- /seo-for-plumbers/: two guide sections added (first 90 days, measuring). Reason: 402 impressions at 78.
+- Titles and descriptions unchanged.
+- Design check at 390 and 1366 px on the four pages plus /seo-services/, /seo-tools/keyword-rank-checker/, /blog/how-to-rank-in-chatgpt/ and /white-label-marketing-agency/: nothing to fix.
+- Queue: /seo-experts/ ("seo expert services" at 33), /aeo-experts/ ("aeo expert" at 30), /off-page-seo/, /national-seo/, /seo-for-electricians/; /seo-services/ from 22 Dec.
