@@ -32,7 +32,7 @@ Quick answer
 
 Plumber SEO wins emergency searches in the map pack and planned work like water heaters, repiping and remodels through detailed service pages. The emergency side needs a complete profile, 24-hour hours, fast reviews and an emergency page; the planned side needs pricing ranges, brands and financing content. RankEmpire builds both and tracks calls from each.
 
-Updated November 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -299,7 +299,7 @@ Guide
 
 ## SEO for plumbers: how plumbing companies win emergency and planned jobs
 
-What plumber SEO services includeSewer, drain and water heater SEOEmergency plumbing and the map packAffordable plumber SEO packagesChoosing an SEO agency for plumbers
+What plumber SEO services includeSewer, drain and water heater SEOEmergency plumbing and the map packWhat happens in the first 90 daysHow to measure plumbing SEOAffordable plumber SEO packagesChoosing an SEO agency for plumbers
 
 SEO for plumbers is the work of making your plumbing company the one homeowners call when a pipe bursts tonight and the one they choose when they plan a water heater or repipe next month. A plumber SEO company should build for both, because emergency searches are won on the map and planned jobs are won on detailed service pages.
 
@@ -314,6 +314,14 @@ Sewer and drain searches and water heater replacements carry the highest job val
 ### Emergency plumbing and the map pack
 
 Emergency searches are decided in minutes on availability, distance and reviews. Keep hours accurate, answer calls, ask for reviews that mention fast response, and publish an emergency page with what to do while waiting. Our [90-day local SEO roadmap](https://www.rankempire.us/blog/local-seo-90-day-roadmap/) and [Google Business Profile checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/) cover the profile work in detail.
+
+### What happens in the first 90 days
+
+Month one is the Google Business Profile and the audit: categories, service areas, hours that show emergency availability, services listed one by one and real photos of vans and technicians. Month two is the website: a page for each main service and each town you most want, with phone numbers that are easy to tap on a phone. Month three is reviews and local links from suppliers, builders and trade groups. By day 90 the reports should show more searches and map views. Calls usually follow as positions improve.
+
+### How to measure plumbing SEO
+
+Measure calls and booked jobs, not rankings alone. Each month look at calls and direction requests from the Google Business Profile, form and booking requests from the website, the searches you appear for in Google Search Console, and the jobs your office can tie to an online source. Compare with the same month last year, because cold snaps and storms move demand for every plumber in town. A year-over-year view shows whether your share of local calls is growing.
 
 ### Affordable plumber SEO packages
 

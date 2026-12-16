@@ -32,7 +32,7 @@ Quick answer
 
 Med spa SEO targets treatment searches (Botox, fillers, laser hair removal, body contouring) researched by price and provider. Treatment pages with pricing, before-and-after galleries, provider credentials, reviews and a Google Business Profile win consultations in a competitive market. RankEmpire builds the treatment pages and earns the local authority.
 
-Updated November 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why med spas need SEO
 
@@ -286,7 +286,7 @@ Guide
 
 ## Med spa SEO: how medspas rank for treatments and win consultations
 
-Treatment pages that answer real questionsProviders as trust signalsGoogle Business Profile and reviewsLocal competition
+Treatment pages that answer real questionsProviders as trust signalsGoogle Business Profile and reviewsThe searches that bring med spa consultationsCost and concern pagesHow long med spa SEO takesLocal competition
 
 Med spa clients search by treatment and by trust: Botox near me, lip filler cost, laser hair removal, body contouring, plus the name of a provider they heard about. This guide covers how medspa SEO works and what a medical spa SEO plan should include.
 
@@ -301,6 +301,18 @@ Profiles for injectors and medical directors with credentials, training and phot
 ### Google Business Profile and reviews
 
 Choose the most accurate primary category, list every treatment as a service, post monthly and ask patients to mention the treatment in reviews. Reply to every review without sharing medical details.
+
+### The searches that bring med spa consultations
+
+Patients search in three ways. By treatment and place, such as "Botox" or "laser hair removal" with a city or "near me". By concern, such as "how to get rid of under eye hollows" or "acne scar treatment". And by cost, such as "how much is lip filler". Treatment searches are decided on the map and by reviews. Concern and cost searches are won by clear, careful pages that explain the options. A med spa that covers all three reaches patients at the start of their research, not only at the moment they are ready to book.
+
+### Cost and concern pages
+
+Price is the most common question and the one many med spas avoid. A page that explains how each treatment is priced, per unit, per syringe or per session, with typical ranges and what affects the total, earns trust and matches a large group of searches. Concern pages work the same way: describe the concern, list the treatments that may suit it, and explain that a consultation decides the plan. Keep the language factual and avoid promised outcomes. These pages are also the ones AI assistants tend to quote.
+
+### How long med spa SEO takes
+
+Map results for treatment searches can move within 60 to 90 days once the profile is complete and reviews arrive steadily. Treatment and cost pages usually take four to eight months to reach the first page in a large city, and less in a smaller market. We report searches, positions, calls and booking requests each month, and we do not guarantee rankings or patient numbers.
 
 ### Local competition
 
