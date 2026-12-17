@@ -32,7 +32,7 @@ Quick answer
 
 National SEO targets competitive, non-local searches across an entire country, where rankings are decided by authority, content depth and technical strength rather than proximity. The work combines competitive keyword strategy, authority building through links and mentions, scalable content and technical SEO. RankEmpire builds national programs for brands that sell everywhere in the US.
 
-Updated November 29, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -339,7 +339,7 @@ Guide
 
 ## National SEO services: how brands rank across the whole US
 
-Key factsWhat our national SEO services includeNational SEO vs local SEOChoosing a national SEO company
+Key factsWhat our national SEO services includeNational SEO vs local SEOWhat national SEO experts do differentlyHow a national SEO campaign runs in the first 90 daysNational SEO for service businessesChoosing a national SEO company
 
 National SEO services help brands that sell everywhere rank for competitive, non-local searches across the United States. Unlike local SEO, proximity does not decide these results; authority, content depth and technical strength do. A national SEO agency has to build all three at once.
 
@@ -354,6 +354,18 @@ Competitive keyword strategy mapped to pages, a technical foundation that scales
 ### National SEO vs local SEO
 
 Local SEO wins searches near a location through the map pack and local signals. National SEO wins searches anywhere through authority and content. Many brands need both: national pages for category terms and [local SEO](https://www.rankempire.us/local-seo/) for each location or service area.
+
+### What national SEO experts do differently
+
+National SEO experts plan for competition from the largest sites in a category. That changes the work in three ways. Keyword targets are grouped into topics, with one strong page per topic and supporting articles around it. Authority is built with digital PR and original data, because national results are decided by links from respected sites. And the technical setup is checked at scale, since crawl waste on a large site holds every page back.
+
+### How a national SEO campaign runs in the first 90 days
+
+A national SEO campaign starts with the free audit and a 90-day roadmap. Month one fixes technical problems and maps every target search to one page. Month two rebuilds the main category or service pages and publishes the first supporting content. Month three starts outreach and digital PR to those pages. Category terms are slow to move, so we report progress on impressions, average position and the longer searches that reach page one first.
+
+### National SEO for service businesses
+
+A service business that works in many states needs a mix. National pages target the service itself, such as the software, the method or the specialty. State or city pages target buyers who add a place to their search. The national pages earn authority and pass it to the local ones through internal links. This is the usual plan for franchises, multi-state contractors, law and finance firms and online service providers.
 
 ### Choosing a national SEO company
 

@@ -852,6 +852,15 @@ Competitive keyword strategy mapped to pages, a technical foundation that scales
 ### National SEO vs local SEO
 Local SEO wins searches near a location through the map pack and local signals. National SEO wins searches anywhere through authority and content. Many brands need both: national pages for category terms and local SEO (https://www.rankempire.us/local-seo/) for each location or service area.
 
+### What national SEO experts do differently
+National SEO experts plan for competition from the largest sites in a category. That changes the work in three ways. Keyword targets are grouped into topics, with one strong page per topic and supporting articles around it. Authority is built with digital PR and original data, because national results are decided by links from respected sites. And the technical setup is checked at scale, since crawl waste on a large site holds every page back.
+
+### How a national SEO campaign runs in the first 90 days
+A national SEO campaign starts with the free audit and a 90-day roadmap. Month one fixes technical problems and maps every target search to one page. Month two rebuilds the main category or service pages and publishes the first supporting content. Month three starts outreach and digital PR to those pages. Category terms are slow to move, so we report progress on impressions, average position and the longer searches that reach page one first.
+
+### National SEO for service businesses
+A service business that works in many states needs a mix. National pages target the service itself, such as the software, the method or the specialty. State or city pages target buyers who add a place to their search. The national pages earn authority and pass it to the local ones through internal links. This is the usual plan for franchises, multi-state contractors, law and finance firms and online service providers.
+
 ### Choosing a national SEO company
 Ask national SEO experts for verified results at scale, their approach to content and links, and how they report revenue rather than rankings. Our enterprise SEO (https://www.rankempire.us/enterprise-seo/) service covers very large sites, and our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists the questions to ask. If you serve customers in specific cities, see our SEO services in the USA by city (https://www.rankempire.us/locations/).
 
@@ -874,6 +883,18 @@ Reviews on Google, Bing, Yelp and industry sites influence local rankings, AI re
 
 ### Directories and lists that matter
 For agencies and service businesses, profiles on respected directories and inclusion in "best of" lists are often what AI answers quote for "best [service] in [city]" questions. See generative engine optimization (https://www.rankempire.us/geo/).
+
+### What our off-page SEO services include
+Our off-page SEO services cover five kinds of work. Editorial links earned through outreach and useful content. Digital PR that gets the business quoted in industry and local press. Brand mentions in roundups, podcasts and partner pages. Business listings kept consistent through local citation building (https://www.rankempire.us/local-citation-building/). And a review process that asks every happy customer at the right moment. Each month you see the sites contacted, the links and mentions earned and the pages they point to.
+
+### Off-page SEO vs on-page SEO
+On-page SEO is what you change on your own site: titles, headings, content, internal links and speed. Off-page SEO is what other sites say about you. Google needs both. A page with strong content and no links often sits on page three, and a site with many links and weak pages wastes them. We fix the page first with on-page SEO (https://www.rankempire.us/on-page-seo/), then build authority to the pages that are ready to rank.
+
+### Links an off-page SEO company should never build
+Paid link packages, private blog networks, mass directory blasts, comment and forum spam, and exact-match anchors repeated across dozens of sites all break Google's spam policies. They can work for a few weeks and then drag a whole site down. Ask any off-page SEO company for a sample of links it built recently and open them: real sites have real readers, an editor and a reason to mention you.
+
+### How long off-page SEO takes
+Earned links arrive slowly and count for a long time. Outreach started this month usually produces its first links in four to eight weeks, and rankings tend to respond over three to six months as Google recrawls the linking pages. That is why the work runs every month instead of as a one-off project, and why we point new links at the pages closest to page one first.
 
 ### Measuring off-page SEO
 Track referring domains, brand mentions, review count and rating, and ranking changes for the pages you are building authority for. Check a link profile with our backlink checker (https://www.rankempire.us/seo-tools/backlink-checker/).
@@ -1283,6 +1304,15 @@ Emergency searches such as electrician near me open now are decided in the map p
 
 ### EV chargers, solar and generators
 EV charger installation, generator hookups and solar-ready panels are fast-growing searches with high job values. Dedicated pages that explain requirements, permits, rebates and typical costs rank well because few local competitors have them, and they give AI assistants specific answers to quote.
+
+### Electrical contractor SEO services for commercial work
+Commercial and industrial jobs are searched differently from home repairs. Facility managers and builders look for terms like commercial electrician, tenant improvement electrical or industrial electrical contractor, and they compare licenses, safety record and past projects. Electrical contractor SEO services should include a commercial section with a page per type of work, project write-ups with photos, and clear bonding, insurance and license details.
+
+### Reviews and reputation for electricians
+Reviews decide most map results for electricians. Ask after every finished job, by text, while the customer is still happy, and reply to every review. Reviews that mention the service and the neighborhood help Google match you to those searches. Answer unhappy reviews calmly with the facts and an offer to fix the problem; future customers read how you respond more closely than the complaint.
+
+### How long electrician SEO takes
+Google Business Profile fixes and review growth usually show in the map within four to eight weeks. New service pages take longer: most electrical contractors see organic searches for panel upgrades, EV chargers and rewiring move in three to six months. We track calls, form leads and map positions across your service area, so you can see which pages and searches produce booked jobs.
 
 ### Choosing an electrician SEO company or agency
 Ask an electrician SEO agency for its plan to win your service area on a rank grid, the specific pages it will build, and how it reports calls and booked jobs. The twelve questions in how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) apply, and our SEO cost guide (https://www.rankempire.us/blog/how-much-does-seo-cost/) shows typical prices for trades. Our electrician SEO experts have built these programs for residential, commercial and industrial electrical contractors, and every engagement starts with a free audit of your current map and organic visibility.
@@ -2960,6 +2990,15 @@ Each plan is built from the same core work: a full SEO audit (https://www.rankem
 ### What it costs to hire SEO experts
 Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Every plan starts with a free audit returned in 2 business days, so you see the expert's thinking before you pay anything. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
 
+### SEO expert services: what you get each month
+SEO expert services with us follow a fixed monthly rhythm. Technical checks and fixes on the site. New or improved pages matched to the searches on your roadmap. Outreach for links and mentions. Google Business Profile work if you serve a local area. A report built from Google Search Console and your calls or form leads. And a monthly call where the strategist explains what changed, what moved and what comes next.
+
+### The first 90 days with our SEO experts
+Days 1 to 2: the free audit comes back with the causes ranked by impact. Weeks 1 to 4: technical fixes, tracking checks and the pages closest to page one. Weeks 5 to 8: new service or location pages and the first outreach. Weeks 9 to 12: review of what moved in Search Console and the plan for the next quarter. Most sites see impressions rise before clicks, then calls follow as positions reach the first page.
+
+### When hiring an SEO experts company makes sense
+An in-house marketer can keep a site healthy, but ranking against established competitors needs technical, content and outreach skills at the same time. An SEO experts company makes sense when the site has stalled for three months or more, when a redesign or migration is planned, when you are opening new locations, or when leads from search have dropped and nobody can say why.
+
 ### Results we can show
 Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
@@ -2988,6 +3027,12 @@ The three overlap. SEO gets your pages ranked. AEO gets a passage from your page
 
 ### What it costs to hire AEO experts
 Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. AEO is included in every plan rather than sold as an add-on, because answer engines read the same pages your SEO depends on. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Signs you need an answer engine optimization expert
+Four signs point to it. A competitor is quoted in the featured snippet or AI Overview for questions your customers ask. Your pages rank on page one but clicks are falling as answers appear above them. Your content is written as long articles with no short, direct answers. Or assistants such as ChatGPT describe your business wrongly or not at all. An answer engine optimization expert checks each of these by hand before proposing any work.
+
+### What an AEO expert changes on one page
+Take a service page that ranks eighth. The expert adds a question as a heading, exactly as buyers phrase it. Under it goes a 40 to 60 word answer that stands on its own. Next come supporting details, a short table or steps, and FAQ schema that matches the visible text. The author and business details are made clear. The page keeps its ranking content, and now also has a passage an answer engine can lift.
 
 ### Results we can show
 Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.

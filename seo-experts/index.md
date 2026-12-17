@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire's SEO experts are a senior team led by founder Gaurav Kapoor, who has 12+ years in search and leads every account personally. They handle technical SEO, local SEO, content and links, and report results from Google Search Console. Plans start at $599 a month, with a free audit in 2 business days.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -51,7 +51,7 @@ Guide
 
 ## How to hire an SEO expert, and what ours do
 
-What an SEO expert actually doesHow to check an SEO expert before you hireSEO expert, freelancer or agency: which one fitsWho leads your accountWhat our SEO experts work onWhat it costs to hire SEO expertsResults we can show
+What an SEO expert actually doesHow to check an SEO expert before you hireSEO expert, freelancer or agency: which one fitsWho leads your accountWhat our SEO experts work onWhat it costs to hire SEO expertsSEO expert services: what you get each monthThe first 90 days with our SEO expertsWhen hiring an SEO experts company makes senseResults we can show
 
 What an SEO expert does day to day, how to check one before you hire, and how RankEmpire's experts work on your account.
 
@@ -78,6 +78,18 @@ Each plan is built from the same core work: a full [SEO audit](https://www.ranke
 ### What it costs to hire SEO experts
 
 Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Every plan starts with a free audit returned in 2 business days, so you see the expert's thinking before you pay anything. Full details are on our [SEO packages](https://www.rankempire.us/seo-packages/) page.
+
+### SEO expert services: what you get each month
+
+SEO expert services with us follow a fixed monthly rhythm. Technical checks and fixes on the site. New or improved pages matched to the searches on your roadmap. Outreach for links and mentions. Google Business Profile work if you serve a local area. A report built from Google Search Console and your calls or form leads. And a monthly call where the strategist explains what changed, what moved and what comes next.
+
+### The first 90 days with our SEO experts
+
+Days 1 to 2: the free audit comes back with the causes ranked by impact. Weeks 1 to 4: technical fixes, tracking checks and the pages closest to page one. Weeks 5 to 8: new service or location pages and the first outreach. Weeks 9 to 12: review of what moved in Search Console and the plan for the next quarter. Most sites see impressions rise before clicks, then calls follow as positions reach the first page.
+
+### When hiring an SEO experts company makes sense
+
+An in-house marketer can keep a site healthy, but ranking against established competitors needs technical, content and outreach skills at the same time. An SEO experts company makes sense when the site has stalled for three months or more, when a redesign or migration is planned, when you are opening new locations, or when leads from search have dropped and nobody can say why.
 
 ### Results we can show
 

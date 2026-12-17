@@ -32,7 +32,7 @@ Quick answer
 
 Off-page SEO is everything outside your own website that builds authority and trust: editorial backlinks, brand mentions, digital PR, business citations, reviews and reputation signals. Search engines and AI assistants both weigh how often and where a brand appears across the web. RankEmpire earns these signals through outreach and PR rather than purchased links.
 
-Updated November 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -320,7 +320,7 @@ Guide
 
 ## Off-page SEO: building the authority that moves rankings
 
-Backlinks from relevant sitesBrand mentions and citationsReviews and reputationDirectories and lists that matterMeasuring off-page SEO
+Backlinks from relevant sitesBrand mentions and citationsReviews and reputationDirectories and lists that matterWhat our off-page SEO services includeOff-page SEO vs on-page SEOLinks an off-page SEO company should never buildHow long off-page SEO takesMeasuring off-page SEO
 
 Off-page SEO is everything done outside your website that tells search engines and AI systems your business is trusted: links, brand mentions, reviews, directory listings and press. For new sites it is usually the biggest gap between being indexed and ranking on page one.
 
@@ -339,6 +339,22 @@ Reviews on Google, Bing, Yelp and industry sites influence local rankings, AI re
 ### Directories and lists that matter
 
 For agencies and service businesses, profiles on respected directories and inclusion in "best of" lists are often what AI answers quote for "best [service] in [city]" questions. See [generative engine optimization](https://www.rankempire.us/geo/).
+
+### What our off-page SEO services include
+
+Our off-page SEO services cover five kinds of work. Editorial links earned through outreach and useful content. Digital PR that gets the business quoted in industry and local press. Brand mentions in roundups, podcasts and partner pages. Business listings kept consistent through [local citation building](https://www.rankempire.us/local-citation-building/). And a review process that asks every happy customer at the right moment. Each month you see the sites contacted, the links and mentions earned and the pages they point to.
+
+### Off-page SEO vs on-page SEO
+
+On-page SEO is what you change on your own site: titles, headings, content, internal links and speed. Off-page SEO is what other sites say about you. Google needs both. A page with strong content and no links often sits on page three, and a site with many links and weak pages wastes them. We fix the page first with [on-page SEO](https://www.rankempire.us/on-page-seo/), then build authority to the pages that are ready to rank.
+
+### Links an off-page SEO company should never build
+
+Paid link packages, private blog networks, mass directory blasts, comment and forum spam, and exact-match anchors repeated across dozens of sites all break Google's spam policies. They can work for a few weeks and then drag a whole site down. Ask any off-page SEO company for a sample of links it built recently and open them: real sites have real readers, an editor and a reason to mention you.
+
+### How long off-page SEO takes
+
+Earned links arrive slowly and count for a long time. Outreach started this month usually produces its first links in four to eight weeks, and rankings tend to respond over three to six months as Google recrawls the linking pages. That is why the work runs every month instead of as a one-off project, and why we point new links at the pages closest to page one first.
 
 ### Measuring off-page SEO
 
