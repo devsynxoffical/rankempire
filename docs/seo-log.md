@@ -421,3 +421,16 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - Titles and descriptions unchanged.
 - Design check at 390 and 1366 px on the four pages plus /seo-services/, /seo-tools/keyword-rank-checker/, /blog/how-to-rank-in-chatgpt/ and /white-label-marketing-agency/: nothing to fix.
 - Queue: /seo-experts/ ("seo expert services" at 33), /aeo-experts/ ("aeo expert" at 30), /off-page-seo/, /national-seo/, /seo-for-electricians/; /seo-services/ from 22 Dec.
+
+## 17 Dec 2026: daily run
+- Search Console 8 to 14 Dec against 1 to 7 Dec: impressions 52,215 against 59,922; clicks 9 against 4; average position about 69 against 71. No data yet for the pages changed on 15 and 16 Dec.
+- /seo-experts/: three guide sections added (monthly work, first 90 days, when to hire). Reason: "seo expert services" at 33.3, "seo experts services" at 24.6, "seo experts company" at 26.2.
+- /aeo-experts/: two guide sections added (signs you need one, what changes on one page). Reason: "aeo expert" at 30.2, "answer engine optimization expert" at 37.8.
+- /off-page-seo/: four guide sections added (what is included, off-page against on-page, links to avoid, timelines). Reason: "off page seo services" at 31 to 32, "off page seo company usa" at 16.5; guide was 143 words.
+- /national-seo/: three guide sections added (what national experts do differently, first 90 days of a campaign, service businesses). Reason: about 1,500 impressions in 28 days at positions 54 to 98; "national seo experts" at 53.6, "national seo campaign" at 84.8.
+- /seo-for-electricians/: three guide sections added (commercial work, reviews and reputation, timelines). Reason: "electrician seo experts" at 49.4 (120 impressions), "electrical contractor seo services" at 57.9, reputation searches at 81 to 87.
+- Titles and descriptions unchanged; they already carry the search terms.
+- Design check at 390 and 1366 px on the five pages plus /locations/houston/, /seo-tools/backlink-checker/ and /book-a-call/: nothing to fix.
+- Noted, not changed: the /national-seo/ guide lists plans from $799, $1,499 and $2,999 while other pages say $599, $1,199 and $2,199. Prices are the owner's decision.
+- Not eligible: /seo-for-accountants/ ("accountant seo near me", 63 impressions at 33) was changed on 11 Dec; next eligible 18 Dec. /seo-services/ from 22 Dec.
+- Queue: /seo-for-accountants/ (18 Dec), /seo-for-dentists/, /seo-for-lawyers/, /on-page-seo/, /technical-seo/, /locations/houston/ near me searches.
