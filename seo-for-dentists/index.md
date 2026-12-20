@@ -32,7 +32,7 @@ Quick answer
 
 Dental SEO wins new patients with service pages for implants, Invisalign, veneers, emergencies and family dentistry, a Google Business Profile that ranks in the map pack for the practice's area, a steady review flow and insurance and financing content that answers the questions patients ask before booking. RankEmpire reports new-patient calls and bookings from search.
 
-Updated November 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 20, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -299,7 +299,7 @@ Guide
 
 ## Dental SEO services: implants, Invisalign and emergency dentist SEO
 
-Emergency dentist SEODental implant and Invisalign SEOChoosing a dental SEO companyHow to choose the best dental SEO company
+Emergency dentist SEODental implant and Invisalign SEOChoosing a dental SEO companyWhat our dental SEO services includeLocal SEO for dentists: winning the mapHow long dental SEO takesHow to choose the best dental SEO company
 
 Dental SEO services help practices attract new patients for the treatments that matter most, from implants and Invisalign to family dentistry and same-day emergencies. Each treatment is a different search with different intent, and each deserves its own page.
 
@@ -314,6 +314,18 @@ Implant and clear aligner searches are researched for weeks and carry the highes
 ### Choosing a dental SEO company
 
 Ask a dental SEO company how it tracks new patient calls and bookings, how it handles HIPAA-safe reviews and which treatment pages it will build first. The questions in [how to choose an SEO company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/) apply.
+
+### What our dental SEO services include
+
+Dental SEO services cover the whole route from search to booked appointment. A Google Business Profile for each location with the right categories, services and photos. A page for every treatment, written with the dentist's input. Provider pages with credentials. A review process that fits patient privacy rules. Local listings that match the practice details exactly. And call and form tracking, so the monthly report shows new patient enquiries by treatment.
+
+### Local SEO for dentists: winning the map
+
+Most new patients pick from the three practices in the map results. Position there depends on how well the profile matches the search, how close the practice is and how strong its reviews are. We check your visibility street by street with a rank grid, because a practice can be first at its own door and invisible a mile away. See our [local SEO](https://www.rankempire.us/local-seo/) service and the [Google Business Profile checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/).
+
+### How long dental SEO takes
+
+Profile fixes and new reviews usually move map results within four to eight weeks. Treatment pages for implants, Invisalign or veneers take three to six months to rank, longer in large cities with many practices. General and family dentistry terms respond fastest. We set expectations by treatment in the 90-day roadmap, and our guide on [how long SEO takes](https://www.rankempire.us/blog/how-long-does-seo-take/) explains what affects the timeline.
 
 ### How to choose the best dental SEO company
 

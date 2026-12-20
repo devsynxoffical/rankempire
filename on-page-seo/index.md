@@ -32,7 +32,7 @@ Quick answer
 
 On-page SEO aligns each page with the search it should win: a title and heading that match intent, content that answers the question first, internal links from related pages, optimized images and structured data. It is the part of SEO fully under your control. RankEmpire applies it page by page from a keyword-to-page map, so every page has one clear job.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 20, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -320,7 +320,7 @@ Guide
 
 ## On-page SEO: the checklist for every page you want to rank
 
-Title and meta descriptionHeadings and structureContent that matches intentImages, links and schemaTechnical basics on the page
+Title and meta descriptionHeadings and structureContent that matches intentImages, links and schemaWhat our on-page SEO services includeOne search intent per pageInternal links: the on-page signal most sites missHow long on-page SEO takes to workTechnical basics on the page
 
 On-page SEO covers everything on the page itself that helps it rank: the title, headings, content, images, internal links and structured data. This guide is the checklist we apply to every page we optimize.
 
@@ -339,6 +339,22 @@ Answer the search fully: what, how, how much, how long and what to do next. Add 
 ### Images, links and schema
 
 Descriptive alt text, compressed images with set dimensions, links to related pages and from them, and structured data for the page type. Check pages with our [SEO score checker](https://www.rankempire.us/seo-tools/seo-score-checker/) and [schema checker](https://www.rankempire.us/seo-tools/schema-checker/).
+
+### What our on-page SEO services include
+
+On-page SEO services begin with a page-by-page review of the pages that matter for revenue. For each one we set a single target search, rewrite the title and description, fix the heading order, fill gaps in the content against the pages that rank above it, add internal links from related pages, compress and describe images and add the right structured data. You get a before and after record for every page changed.
+
+### One search intent per page
+
+The most common on-page problem is two pages competing for the same search, or one page trying to rank for everything. Google then shows neither well. Give each page one main search and the close variations of it. If two pages overlap, merge them or point each at a different intent, for example one that explains a service and one that covers its cost.
+
+### Internal links: the on-page signal most sites miss
+
+Internal links tell Google which pages matter and what they are about. Link to each important page from the navigation or a hub page, and from related pages inside the text, using words that describe the destination. A page with no internal links pointing to it rarely ranks, however good the content. Review them during every [SEO audit](https://www.rankempire.us/seo-audit/).
+
+### How long on-page SEO takes to work
+
+On-page changes are the fastest part of SEO to show results. Google usually recrawls an updated page within days to a few weeks, and positions for a page already in the top 30 often move within a month. Pages further back need authority as well, which is where [off-page SEO](https://www.rankempire.us/off-page-seo/) comes in.
 
 ### Technical basics on the page
 

@@ -32,7 +32,7 @@ Quick answer
 
 Law firm SEO is practice-area driven: each practice area and each office needs its own page, backed by attorney profiles, case results, reviews and content that answers the questions clients ask before calling. Local map pack rankings matter for every consumer practice. RankEmpire builds the practice-area structure and tracks consultation requests from search.
 
-Updated November 18, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 20, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why lawyers need SEO
 
@@ -280,7 +280,7 @@ Guide
 
 ## Law firm SEO: how attorneys win clients from Google and AI search
 
-Practice area pagesAttorney profiles and credentialsLocal SEO for law firmsContent that answers legal questions
+Practice area pagesAttorney profiles and credentialsLocal SEO for law firmsWhat our law firm SEO services includeCase type and location pagesHow long SEO takes for a law firmChoosing a law firm SEO companyContent that answers legal questions
 
 Legal searches are high value and highly competitive. People search by practice area and location (divorce lawyer near me, estate planning attorney Dallas) and then check reviews and credentials. This guide covers how law firm SEO works and what to build first.
 
@@ -295,6 +295,22 @@ Bar admissions, education, case experience, publications and speaking engagement
 ### Local SEO for law firms
 
 Optimize the [Google Business Profile](https://www.rankempire.us/google-business-profile-seo/) for each office, keep name, address and phone consistent across legal directories, and ask clients for reviews in line with your bar's advertising rules.
+
+### What our law firm SEO services include
+
+Law firm SEO services start with an audit of the site, the Google Business Profile for each office and the firm's listings in legal directories. From there we build or rewrite practice area pages, attorney profiles and location pages, fix technical problems, earn links from legal and local sources, and set up tracking for calls and consultation forms. Each month you see which practice areas gained searches and enquiries.
+
+### Case type and location pages
+
+Clients search for a specific problem in a specific place: child custody lawyer in Austin, DUI attorney near me, probate lawyer for a contested will. A firm with one general family law page competes poorly against a firm with a page for each case type. Build pages for the matters you want more of, and a page for each office or county you serve, with local court details where they help.
+
+### How long SEO takes for a law firm
+
+Legal search is one of the most competitive fields, so timelines are longer than for most local businesses. Map results for a well-reviewed firm can improve in two to three months. Practice area terms in a mid-size city usually take four to eight months, and personal injury terms in large cities can take a year or more. Narrow case types and suburbs move first, which is why the roadmap starts there.
+
+### Choosing a law firm SEO company
+
+Ask a law firm SEO company how it follows your state bar's advertising rules, who writes the legal content and whether an attorney reviews it. Ask for results shown in Google Search Console, not rank screenshots, and for reporting on signed cases or consultations where you can share them. Our guide on [how to choose an SEO company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists the questions to ask.
 
 ### Content that answers legal questions
 
