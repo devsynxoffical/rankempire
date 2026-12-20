@@ -434,3 +434,16 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - Noted, not changed: the /national-seo/ guide lists plans from $799, $1,499 and $2,999 while other pages say $599, $1,199 and $2,199. Prices are the owner's decision.
 - Not eligible: /seo-for-accountants/ ("accountant seo near me", 63 impressions at 33) was changed on 11 Dec; next eligible 18 Dec. /seo-services/ from 22 Dec.
 - Queue: /seo-for-accountants/ (18 Dec), /seo-for-dentists/, /seo-for-lawyers/, /on-page-seo/, /technical-seo/, /locations/houston/ near me searches.
+
+## 20 Dec 2026: daily run
+- The runs for 18 and 19 Dec did not start (the session was not woken until 20 Dec); this entry covers one batch for 20 Dec.
+- Search Console 11 to 17 Dec against 4 to 10 Dec: impressions 44,077 against 57,115; clicks 6 against 6; average position about 72 against 69. Daily impressions fell from about 8,000 to about 5,500; the last days may still be incomplete. Watch this.
+- /seo-consulting/: three guide sections added (what happens in a consultation, what you can ask for, how to prepare). Reason: "seo consultation services" at 45 (267 impressions), "seo consultation" at 65.7, about 2,250 impressions a week at 79.
+- /seo-for-dentists/: three guide sections added (what is included, the map, timelines). Reason: guide was 206 words, last changed 17 Nov.
+- /seo-for-lawyers/: four guide sections added (what is included, case type and location pages, timelines, choosing a company). Reason: guide was 152 words, last changed 18 Nov.
+- /on-page-seo/: four guide sections added (what is included, one intent per page, internal links, timelines). Reason: guide was 164 words, last changed 26 Nov.
+- /seo-for-pool-service-companies/: three guide sections added (pages needed, reviews and the map, seasonality). Reason: "pool service seo company" at 38.2.
+- Titles and descriptions unchanged.
+- Design check at 390 and 1366 px on the five pages plus the home page, /locations/washington-dc/ and /seo-tools/serp-checker/: nothing to fix.
+- Noted, not changed: the /seo-consulting/ guide also lists plans from $799, $1,499 and $2,999 (same mismatch as /national-seo/).
+- Queue: /seo-services/ (22 Dec), /technical-seo/, /local-seo/, /seo-company/, /seo-audit/, /saas-seo/, /locations/columbus/ and /locations/washington-dc/ (thin guides, eligible).
