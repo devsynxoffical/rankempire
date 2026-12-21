@@ -1,3 +1,4 @@
+import WhatsAppBand from '@/components/layout/WhatsAppBand';
 import PreferredSource from '@/components/sections/PreferredSource';
 import site from '@/content/site.json';
 import posts from '@/content/posts.json';
@@ -25,6 +26,8 @@ const Icon = ({ name, size = 26 }: { name: string; size?: number }) =>
 export default function Footer() {
   const socials = Object.entries(site.socials).filter(([, href]) => href).map(([k, href]) => [LABELS[k] || k, href] as [string, string]);
   return (
+    <>
+    <WhatsAppBand />
     <footer className="foot" id="foot">
       {"\n"}
       <a className="fstart" href="/contact-us/" id="fstart">
@@ -227,5 +230,6 @@ export default function Footer() {
       </div>
       {"\n"}
     </footer>
+    </>
   );
 }

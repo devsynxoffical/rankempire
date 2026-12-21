@@ -459,3 +459,8 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - Titles and descriptions unchanged.
 - Design check at 390 and 1366 px on the three pages plus /seo-services/, /locations/canada/toronto/, /blog/how-long-does-seo-take/ and /contact-us/: nothing to fix.
 - Queue: /seo-services/ (22 Dec), /seo-tools/keyword-rank-checker/ (22 Dec, review once Google has crawled the new title), /local-seo/, /seo-company/, /seo-packages/ (no price changes), /seo-tools/backlink-checker/, /seo-tools/keyword-research-tool/.
+
+## 21 Dec 2026: WhatsApp band and click counter (owner request)
+- A "Chat on WhatsApp" band now sits above the footer on every page (industries, countries, cities, services, tools, blog), with the same page-specific first message as the floating button, which stays.
+- First-party click counter: every WhatsApp click (floating button, band, in-page link) is recorded by /wa/count.php with time, page and button. No IP or personal data. Totals are on a private stats page opened with a key that is stored on the server only, never in the repository. The GA4 whatsapp_click event is unchanged.
+- Data file lives outside the web root (rankempire-data), so deploys do not reset it.
