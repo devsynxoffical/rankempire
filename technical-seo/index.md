@@ -32,7 +32,7 @@ Quick answer
 
 Technical SEO makes sure search engines can crawl, render, index and quickly load a website. It covers crawl budget, indexation control, canonicals and duplicates, Core Web Vitals, structured data, JavaScript rendering, site architecture and migrations. RankEmpire starts every program with a technical audit because the foundation decides what content and links can achieve.
 
-Updated November 29, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -320,7 +320,7 @@ Guide
 
 ## Technical SEO services: what a technical SEO audit fixes
 
-Key factsCrawling and indexingCore Web Vitals and speedStructured dataDuplicate and thin contentTechnical SEO audit
+Key factsCrawling and indexingCore Web Vitals and speedStructured dataDuplicate and thin contentWhat our technical SEO services includeJavaScript renderingSite migrations and redesignsHow long technical SEO takes to show resultsTechnical SEO audit
 
 Technical SEO makes sure search engines can crawl, render, understand and index your site, and that pages load fast on mobile. If the technical foundation is broken, content and links cannot do their job. This guide explains what technical SEO services cover and what to fix first.
 
@@ -343,6 +343,22 @@ Schema markup describes your business, services, articles, products and FAQs in 
 ### Duplicate and thin content
 
 Parameter URLs, near-duplicate pages and thin pages waste crawl budget and can hold rankings back. A technical audit finds them and decides whether to merge, improve, canonicalize or remove each one.
+
+### What our technical SEO services include
+
+Technical SEO services begin with a full crawl of the site and a review of Google Search Console coverage, Core Web Vitals and server logs where available. Every issue is ranked by how many pages it affects and how much it costs in rankings. We then write the fixes as tickets your developers can act on, or make them ourselves, and recheck each one after release. You get a record of what was fixed and what changed.
+
+### JavaScript rendering
+
+Sites built with React, Vue or Angular can show Google an empty page if content loads only in the browser. Google does render JavaScript, but later and less reliably than plain HTML, and most AI crawlers do not render it at all. Server-side rendering or static generation for important pages solves this. Check by viewing the page source: if the main text is missing there, crawlers may miss it too.
+
+### Site migrations and redesigns
+
+A redesign, platform change or new domain is where most large traffic losses happen. Before launch we map every old URL to its new one, keep titles, content and internal links that already rank, test redirects on a staging copy and prepare updated sitemaps. After launch we watch crawl errors and rankings daily for the first weeks. Planning this before the build starts costs far less than recovering afterward.
+
+### How long technical SEO takes to show results
+
+Fixes that unblock crawling or indexing can show within days to a few weeks, once Google recrawls the affected pages. Speed and Core Web Vitals improvements are measured over a 28-day window, so they take about a month to appear in reports. Large sites take longer because Google recrawls them in stages. Our guide on [how long SEO takes](https://www.rankempire.us/blog/how-long-does-seo-take/) covers the full picture.
 
 ### Technical SEO audit
 

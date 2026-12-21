@@ -46,7 +46,7 @@ Guide
 
 ## SEO score checker: what your page score means and how to raise it
 
-What the 14 checks coverSEO checker free: no trial, no sign-upWhat no score can measureFix these firstCheck the whole site, not one page
+What the 14 checks coverSEO checker free: no trial, no sign-upWhat no score can measureFix these firstHow to read your SEO scoreSEO score vs SEO rankingCheck the whole site, not one page
 
 A free SEO checker gives a quick read on a page's on-page basics. This tool scores a page from 0 to 100 using 14 on-page checks and gives a fix for each issue. This guide explains what the score covers, what it cannot measure, and which fixes matter most.
 
@@ -65,6 +65,14 @@ Rankings also depend on links from other sites, competition, search intent and h
 ### Fix these first
 
 A missing or duplicate title, a missing H1, a noindex tag, a wrong canonical and very thin content cause the biggest problems. Missing alt text, long titles and missing Open Graph tags matter less. Validate structured data with the [schema checker](https://www.rankempire.us/seo-tools/schema-checker/).
+
+### How to read your SEO score
+
+The score runs from 0 to 100 and comes from 14 on-page checks. The list under the score shows which checks passed, which failed and what to change. Treat a low score as a to-do list, not a verdict. Start with the items that affect how Google reads the page: the title, the H1, the meta description, the canonical and any noindex tag. Then fix images, links and social tags. Run the check again after each change to confirm the fix.
+
+### SEO score vs SEO ranking
+
+People often search for a way to check SEO ranking when they mean one of two things. An SEO score measures how well a single page is set up. A ranking is the position that page holds in Google for a keyword. This tool gives the score. To see positions, use the [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/), and to see the full results page for a search, use the [SERP checker](https://www.rankempire.us/seo-tools/serp-checker/).
 
 ### Check the whole site, not one page
 

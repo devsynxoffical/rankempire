@@ -954,6 +954,18 @@ Useful free tools attract links, rankings and product-qualified signups. RankEmp
 ### Product-led content
 Tutorials that show the product solving a real problem rank for how-to searches and move readers toward a trial. Content should be written with input from product and customer success, not only from keyword lists.
 
+### What our SaaS SEO services include
+SaaS SEO services start with an audit of the marketing site, the docs and the app pages Google can reach. From that we build a keyword map by funnel stage, then write or rework the pages that sell: features, use cases, integrations, comparisons and pricing. Technical work covers JavaScript rendering, site speed and how the docs and blog link to product pages. Outreach and digital PR build authority, and reporting ties organic visits to trials and demos.
+
+### What to ask a SaaS SEO company
+Ask a SaaS SEO company three things. How does it choose keywords: by search volume alone, or by which searches lead to signups? Who writes the content, and do they talk to your product team? And what does the report show: rankings, or trials, demos and pipeline from organic search? An agency that measures only traffic will fill the blog with articles that never convert.
+
+### Integration and use-case pages
+Integration pages target searches like CRM that works with Slack or invoicing tool for Shopify. Use-case pages target a job to be done, such as onboarding software for remote teams. Both attract buyers who already know what they need. Give each one its own page with real screenshots, setup steps and the problem it solves, and link them from the product navigation so Google finds every one.
+
+### How long SaaS SEO takes
+Comparison, alternative and integration pages usually rank first, often within two to four months, because the searches are specific and fewer sites target them. Category terms such as project management software are held by large brands and review sites and can take a year or more. We start with the searches closest to a purchase, so the first results show up in trials and demos, not just visits.
+
 ### Measure pipeline, not traffic
 Track signups, activated accounts and pipeline from organic search alongside rankings. See our SaaS SEO packages (https://www.rankempire.us/seo-packages/saas-seo/) and B2B SEO (https://www.rankempire.us/b2b-seo/) approach.
 
@@ -2285,6 +2297,12 @@ Rankings also depend on links from other sites, competition, search intent and h
 ### Fix these first
 A missing or duplicate title, a missing H1, a noindex tag, a wrong canonical and very thin content cause the biggest problems. Missing alt text, long titles and missing Open Graph tags matter less. Validate structured data with the schema checker (https://www.rankempire.us/seo-tools/schema-checker/).
 
+### How to read your SEO score
+The score runs from 0 to 100 and comes from 14 on-page checks. The list under the score shows which checks passed, which failed and what to change. Treat a low score as a to-do list, not a verdict. Start with the items that affect how Google reads the page: the title, the H1, the meta description, the canonical and any noindex tag. Then fix images, links and social tags. Run the check again after each change to confirm the fix.
+
+### SEO score vs SEO ranking
+People often search for a way to check SEO ranking when they mean one of two things. An SEO score measures how well a single page is set up. A ranking is the position that page holds in Google for a keyword. This tool gives the score. To see positions, use the keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/), and to see the full results page for a search, use the SERP checker (https://www.rankempire.us/seo-tools/serp-checker/).
+
 ### Check the whole site, not one page
 Site-wide problems such as blocked crawling, broken sitemaps or duplicate pages need a fuller review. Test crawl rules with the robots.txt checker (https://www.rankempire.us/seo-tools/robots-txt-checker/), check the sitemap with the sitemap checker (https://www.rankempire.us/seo-tools/sitemap-checker/), or request a free SEO audit (https://www.rankempire.us/seo-audit/).
 
@@ -2373,6 +2391,18 @@ Schema markup describes your business, services, articles, products and FAQs in 
 
 ### Duplicate and thin content
 Parameter URLs, near-duplicate pages and thin pages waste crawl budget and can hold rankings back. A technical audit finds them and decides whether to merge, improve, canonicalize or remove each one.
+
+### What our technical SEO services include
+Technical SEO services begin with a full crawl of the site and a review of Google Search Console coverage, Core Web Vitals and server logs where available. Every issue is ranked by how many pages it affects and how much it costs in rankings. We then write the fixes as tickets your developers can act on, or make them ourselves, and recheck each one after release. You get a record of what was fixed and what changed.
+
+### JavaScript rendering
+Sites built with React, Vue or Angular can show Google an empty page if content loads only in the browser. Google does render JavaScript, but later and less reliably than plain HTML, and most AI crawlers do not render it at all. Server-side rendering or static generation for important pages solves this. Check by viewing the page source: if the main text is missing there, crawlers may miss it too.
+
+### Site migrations and redesigns
+A redesign, platform change or new domain is where most large traffic losses happen. Before launch we map every old URL to its new one, keep titles, content and internal links that already rank, test redirects on a staging copy and prepare updated sitemaps. After launch we watch crawl errors and rankings daily for the first weeks. Planning this before the build starts costs far less than recovering afterward.
+
+### How long technical SEO takes to show results
+Fixes that unblock crawling or indexing can show within days to a few weeks, once Google recrawls the affected pages. Speed and Core Web Vitals improvements are measured over a 28-day window, so they take about a month to appear in reports. Large sites take longer because Google recrawls them in stages. Our guide on how long SEO takes (https://www.rankempire.us/blog/how-long-does-seo-take/) covers the full picture.
 
 ### Technical SEO audit
 Every program starts with a technical SEO audit (https://www.rankempire.us/seo-audit/) that ranks issues by impact. Our indexing case study (https://www.rankempire.us/blog/how-we-got-our-pages-indexed/) shows what fixing these issues did for our own site, and technical SEO basics (https://www.rankempire.us/blog/technical-seo-basics/) covers the essentials.
