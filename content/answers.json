@@ -718,5 +718,20 @@
     "q": "What does a digital marketing outsourcing company do?",
     "a": "A digital marketing outsourcing company does marketing work for a business or agency that does not have the staff or skills in house. RankEmpire takes on SEO, local SEO, AEO, GEO, Meta ads and GoHighLevel builds. Agencies can outsource under their own brand, and businesses can outsource directly, with one senior-led team and a monthly report.",
     "description": "A digital marketing outsourcing company for agencies and in-house teams. Outsource SEO, AI search, Meta ads and GoHighLevel to a senior-led team."
+  },
+  "case-studies/1-21k-clicks-28-days": {
+    "q": "How much can Google clicks grow in one month of SEO?",
+    "a": "In this client account, clicks from Google Search rose from 636 to 1.21K between one 28 day period and the next, an increase of about 90%. Impressions rose from 51.9K to 133K over the same comparison. The figures come from the comparison view in the client's own Search Console.",
+    "description": "Verified Google Search Console comparison from a client account: 1.21K clicks and 133K impressions in 28 days, up from 636 clicks and 51.9K."
+  },
+  "case-studies/18-9k-clicks-28-days": {
+    "q": "Can an established site still grow its Google traffic?",
+    "a": "Yes. This client account already earned 12.5K clicks every 28 days, and in the next 28 days it earned 18.9K, about 51% more. Impressions rose from 1.55M to 2.17M, about 40% more. The figures come from the comparison view in the client's own Google Search Console.",
+    "description": "Verified Google Search Console comparison from a client account: 18.9K clicks and 2.17M impressions in 28 days, up from 12.5K clicks and 1.55M."
+  },
+  "case-studies/487-clicks-28-days": {
+    "q": "How fast can a site go from almost no Google traffic to real visits?",
+    "a": "In this client account, clicks from Google Search went from 39 to 487 between one 28 day period and the next, and impressions went from 2.89K to 146K. That is about 12 times the clicks and about 50 times the impressions. The figures come from the client's own Search Console comparison.",
+    "description": "Verified Google Search Console comparison from a client account: 487 clicks and 146K impressions in 28 days, up from 39 clicks and 2.89K impressions."
   }
 }

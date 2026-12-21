@@ -1,4 +1,4 @@
-# Adds client Search Console reports 10 to 17 to the case studies hub and builds one page per report
+# Adds client Search Console reports 10 to 20 to the case studies hub and builds one page per report
 # (/case-studies/<slug>/). Every number comes from the client's own Search Console screenshot.
 # Client names and business types are not published.
 # Run from the repo root: python3 scripts/gen-cases.py
@@ -17,6 +17,11 @@ PROGRAM = ('Every RankEmpire account runs on the same program. It starts with a 
            'Results are reviewed every month in Search Console. We do not publish this client\'s name or the page-level details of the account.')
 VERIFY = ('Every image on this page is the client\'s own Google Search Console performance report, shown as Search Console displays it. No number has been edited, no period has been hidden, and nothing is estimated. '
           'Clicks and impressions are counted by Google, not by us. We share Search Console access or screenshots only with the client\'s permission. You can see the other reports on our [case studies](/case-studies/) page.')
+
+SUMMARY_ONLY = ('The image is the comparison summary from Search Console: total clicks and total impressions for the last 28 days and for the 28 days before. It does not show the daily graph, the click-through rate, the average position or the searches behind the totals, so we do not quote any of those here. '
+                'Reports with the full graph are on our [case studies](/case-studies/) page.')
+VERIFY_SUMMARY = ('The image on this page is taken from the client\'s own Google Search Console, shown as Search Console displays it. No number has been edited and nothing is estimated. '
+                  'Clicks and impressions are counted by Google, not by us. The growth figures in the text are worked out from the two totals in the image. We share Search Console access or screenshots only with the client\'s permission. You can see the other reports on our [case studies](/case-studies/) page.')
 
 CASES = [
  dict(num='10', slug='149k-clicks-16-months', src='2.webp', img='r-gsc11.webp', name='149K clicks, 16 months',
@@ -169,6 +174,60 @@ CASES += [
    ('Why the flat months matter', 'Almost every SEO programme has a quiet start. Google has to crawl and index the fixed and new pages, then test them on small numbers of searches before it trusts them with more. The flat months are when the foundations are laid. Our guide on [how long SEO takes to work](/blog/how-long-does-seo-take/) explains the timeline, and the [SEO ROI calculator](/seo-tools/seo-roi-calculator/) shows what added visits are worth.'),
    ('The program behind it', PROGRAM),
    ('How this result is verified', VERIFY),
+  ]),
+ dict(num='18', slug='1-21k-clicks-28-days', src='c18.webp', img='r-gsc19.webp', name='Clicks nearly doubled, 28 days',
+  title='Case Study: Clicks Up 90% in 28 Days', card='1.21K Clicks in 28 Days, Up From 636',
+  desc='Verified Google Search Console comparison from a client account: 1.21K clicks and 133K impressions in 28 days, up from 636 clicks and 51.9K.',
+  h1='1.21K clicks in 28 days, up from 636 in the previous 28',
+  lead='A client account where clicks from Google nearly doubled from one 28 day period to the next, while impressions grew to more than two and a half times their earlier level.',
+  metrics=[('1.21', 'K', 'Clicks in 28 days'), ('133', 'K', 'Impressions in 28 days'), ('636', '', 'Clicks in the previous 28 days'), ('51.9', 'K', 'Impressions in the previous 28 days')],
+  tags=['Client account', 'Search Console comparison', 'Last 28 days against the previous 28'],
+  badgeA=('1.21K clicks', 'up from 636'), badgeB=('133K impressions', 'up from 51.9K'),
+  q='How much can Google clicks grow in one month of SEO?',
+  answer='In this client account, clicks from Google Search rose from 636 to 1.21K between one 28 day period and the next, an increase of about 90%. Impressions rose from 51.9K to 133K over the same comparison. The figures come from the comparison view in the client\'s own Search Console.',
+  sections=[
+   ('The result in numbers', 'In the latest 28 days the site received 1,210 clicks from Google Search and was shown 133,000 times. In the 28 days before that it received 636 clicks and was shown 51,900 times. Clicks are up by about 90% and impressions are about 2.6 times the earlier figure.'),
+   ('What the comparison shows', 'Impressions grew faster than clicks. That is the usual order: Google first shows a site for more searches, often at lower positions, and clicks follow as those positions improve. Here both moved in the same month, which means the new visibility is already close enough to the top of the results to be clicked.'),
+   ('What these numbers mean, honestly', 'This is one month compared with the month before it, not a long record. A single comparison can be helped by season or by one page doing well, so we treat it as a strong month and not as a trend until the following months confirm it. The report was shared with us in December 2026.'),
+   ('What this report does not show', SUMMARY_ONLY),
+   ('The program behind it', PROGRAM),
+   ('How this result is verified', VERIFY_SUMMARY),
+  ]),
+ dict(num='19', slug='18-9k-clicks-28-days', src='c19.webp', img='r-gsc20.webp', name='Large account, 28 days',
+  title='Case Study: 18.9K Clicks in 28 Days', card='18.9K Clicks and 2.17M Impressions in 28 Days',
+  desc='Verified Google Search Console comparison from a client account: 18.9K clicks and 2.17M impressions in 28 days, up from 12.5K clicks and 1.55M.',
+  h1='18.9K clicks and 2.17M impressions in 28 days',
+  lead='A large client account that was already earning 12.5K clicks every 28 days and added about half as much again in the next period.',
+  metrics=[('18.9', 'K', 'Clicks in 28 days'), ('2.17', 'M', 'Impressions in 28 days'), ('12.5', 'K', 'Clicks in the previous 28 days'), ('1.55', 'M', 'Impressions in the previous 28 days')],
+  tags=['Client account', 'Search Console comparison', 'Last 28 days against the previous 28'],
+  badgeA=('18.9K clicks', 'up from 12.5K'), badgeB=('2.17M impressions', 'up from 1.55M'),
+  q='Can an established site still grow its Google traffic?',
+  answer='Yes. This client account already earned 12.5K clicks every 28 days, and in the next 28 days it earned 18.9K, about 51% more. Impressions rose from 1.55M to 2.17M, about 40% more. The figures come from the comparison view in the client\'s own Google Search Console.',
+  sections=[
+   ('The result in numbers', 'In the latest 28 days the site received 18,900 clicks from Google Search and was shown 2.17 million times. In the 28 days before that it received 12,500 clicks from 1.55 million impressions. Clicks are up by about 51% and impressions by about 40%.'),
+   ('What the comparison shows', 'Clicks grew faster than impressions. When that happens, the site is not only being shown more often, it is also being chosen more often when it is shown. That points to better positions or better titles and descriptions on searches the site already appeared for, as well as new searches.'),
+   ('What these numbers mean, honestly', 'Growth is harder on a large base. Adding 6,400 clicks in a month to a site that already had 12,500 takes more than a single lucky page. It is still one month against the month before, so season and news can play a part, and we do not claim the whole increase as our work without the longer record. The report was shared with us in December 2026.'),
+   ('What this report does not show', SUMMARY_ONLY),
+   ('The program behind it', PROGRAM),
+   ('How this result is verified', VERIFY_SUMMARY),
+  ]),
+ dict(num='20', slug='487-clicks-28-days', src='c20.webp', img='r-gsc21.webp', name='New visibility, 28 days',
+  title='Case Study: 39 to 487 Clicks in 28 Days', card='From 39 to 487 Clicks in 28 Days',
+  desc='Verified Google Search Console comparison from a client account: 487 clicks and 146K impressions in 28 days, up from 39 clicks and 2.89K impressions.',
+  h1='From 39 clicks to 487 clicks in 28 days',
+  lead='A client account that Google had barely been showing. In one 28 day period impressions went from under 3,000 to 146,000 and clicks from 39 to 487.',
+  metrics=[('487', '', 'Clicks in 28 days'), ('146', 'K', 'Impressions in 28 days'), ('39', '', 'Clicks in the previous 28 days'), ('2.89', 'K', 'Impressions in the previous 28 days')],
+  tags=['Client account', 'Search Console comparison', 'Last 28 days against the previous 28'],
+  badgeA=('487 clicks', 'up from 39'), badgeB=('146K impressions', 'up from 2.89K'),
+  q='How fast can a site go from almost no Google traffic to real visits?',
+  answer='In this client account, clicks from Google Search went from 39 to 487 between one 28 day period and the next, and impressions went from 2.89K to 146K. That is about 12 times the clicks and about 50 times the impressions. The figures come from the client\'s own Search Console comparison.',
+  sections=[
+   ('The result in numbers', 'In the latest 28 days the site received 487 clicks from Google Search and was shown 146,000 times. In the 28 days before that it received 39 clicks and was shown 2,890 times. Clicks are about 12 times the earlier figure and impressions about 50 times.'),
+   ('What the comparison shows', 'The earlier period is a site Google hardly showed at all: about 100 impressions a day. The later period averages more than 5,000 a day. A change of that size in one month usually means Google has started indexing and testing many more pages, not that a few pages moved up a little.'),
+   ('What these numbers mean, honestly', 'The growth figures look dramatic because the starting point was close to zero, and we say so plainly. 487 clicks from 146,000 impressions is a click rate of about 0.3%, which tells us most of the new impressions are still on deep pages of the results. This is the visibility stage. The next job is to move the best of those searches toward page one, where clicks happen. The report was shared with us in December 2026.'),
+   ('What this report does not show', SUMMARY_ONLY),
+   ('The program behind it', PROGRAM),
+   ('How this result is verified', VERIFY_SUMMARY),
   ]),
 ]
 

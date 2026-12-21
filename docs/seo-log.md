@@ -464,3 +464,10 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - A "Chat on WhatsApp" band now sits above the footer on every page (industries, countries, cities, services, tools, blog), with the same page-specific first message as the floating button, which stays.
 - First-party click counter: every WhatsApp click (floating button, band, in-page link) is recorded by /wa/count.php with time, page and button. No IP or personal data. Totals are on a private stats page opened with a key that is stored on the server only, never in the repository. The GA4 whatsapp_click event is unchanged.
 - Data file lives outside the web root (rankempire-data), so deploys do not reset it.
+
+## 21 Dec 2026: three new case studies (owner request)
+- Source: three Search Console comparison screenshots sent by the owner on 21 Dec (last 28 days against the previous 28). Only the totals in the images are quoted; no dates, click rate or position are claimed because the images do not show them. Client names are not published.
+- /case-studies/1-21k-clicks-28-days/ (case 18): 1.21K clicks and 133K impressions, up from 636 and 51.9K.
+- /case-studies/18-9k-clicks-28-days/ (case 19): 18.9K clicks and 2.17M impressions, up from 12.5K and 1.55M.
+- /case-studies/487-clicks-28-days/ (case 20): 487 clicks and 146K impressions, up from 39 and 2.89K.
+- Added to the case studies hub and to the related links of the eight earlier case pages. The published count changed from 17 to 20 verified reports wherever it appears (hub, proof strip and about 44 guide mentions). That count fix changed the last-modified date of about 42 pages; it is a factual correction and does not count as a content edit for the 7-day rule.

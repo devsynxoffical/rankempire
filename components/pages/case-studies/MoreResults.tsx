@@ -492,6 +492,66 @@ export default function MoreResults() {
       badgeA: { title: "41.7K impressions", subtitle: "most of it in November" },
       badgeB: { title: "Under 100 to 1,300 a day", subtitle: "daily impressions" },
       href: "/case-studies/41k-impressions-4-months/"
+    },
+    {
+      id: "case-1-21k-clicks-28-days",
+      num: "18",
+      name: "Clicks nearly doubled, 28 days",
+      eyebrow: "Verified client result · Case 18",
+      title: "1.21K Clicks in 28 Days, Up From 636",
+      description: "Verified Google Search Console comparison from a client account: 1.21K clicks and 133K impressions in 28 days, up from 636 clicks and 51.9K.",
+      clicksCount: "1.21", clicksNum: "1.21", clicksSuffix: "K", clicksLabel: "Clicks in 28 days",
+      impressionsCount: "133", impressionsNum: "133", impressionsSuffix: "K", impressionsLabel: "Impressions in 28 days",
+      ctrCount: "636", ctrNum: "636", ctrSuffix: "", ctrLabel: "Clicks in the previous 28 days",
+      posCount: "51.9", posNum: "51.9", posSuffix: "K", posLabel: "Impressions in the previous 28 days",
+      tags: ["Client account", "Search Console comparison", "Last 28 days against the previous 28"],
+      image: "/img/r-gsc19.webp",
+      alt: "Google Search Console performance report for a client account: 1.21K clicks and 133K impressions in 28 days, up from 636 clicks and 51.9K.",
+      width: 960,
+      height: 436,
+      badgeA: { title: "1.21K clicks", subtitle: "up from 636" },
+      badgeB: { title: "133K impressions", subtitle: "up from 51.9K" },
+      href: "/case-studies/1-21k-clicks-28-days/"
+    },
+    {
+      id: "case-18-9k-clicks-28-days",
+      num: "19",
+      name: "Large account, 28 days",
+      eyebrow: "Verified client result · Case 19",
+      title: "18.9K Clicks and 2.17M Impressions in 28 Days",
+      description: "Verified Google Search Console comparison from a client account: 18.9K clicks and 2.17M impressions in 28 days, up from 12.5K clicks and 1.55M.",
+      clicksCount: "18.9", clicksNum: "18.9", clicksSuffix: "K", clicksLabel: "Clicks in 28 days",
+      impressionsCount: "2.17", impressionsNum: "2.17", impressionsSuffix: "M", impressionsLabel: "Impressions in 28 days",
+      ctrCount: "12.5", ctrNum: "12.5", ctrSuffix: "K", ctrLabel: "Clicks in the previous 28 days",
+      posCount: "1.55", posNum: "1.55", posSuffix: "M", posLabel: "Impressions in the previous 28 days",
+      tags: ["Client account", "Search Console comparison", "Last 28 days against the previous 28"],
+      image: "/img/r-gsc20.webp",
+      alt: "Google Search Console performance report for a client account: 18.9K clicks and 2.17M impressions in 28 days, up from 12.5K clicks and 1.55M.",
+      width: 960,
+      height: 406,
+      badgeA: { title: "18.9K clicks", subtitle: "up from 12.5K" },
+      badgeB: { title: "2.17M impressions", subtitle: "up from 1.55M" },
+      href: "/case-studies/18-9k-clicks-28-days/"
+    },
+    {
+      id: "case-487-clicks-28-days",
+      num: "20",
+      name: "New visibility, 28 days",
+      eyebrow: "Verified client result · Case 20",
+      title: "From 39 to 487 Clicks in 28 Days",
+      description: "Verified Google Search Console comparison from a client account: 487 clicks and 146K impressions in 28 days, up from 39 clicks and 2.89K impressions.",
+      clicksCount: "487", clicksNum: "487", clicksSuffix: "", clicksLabel: "Clicks in 28 days",
+      impressionsCount: "146", impressionsNum: "146", impressionsSuffix: "K", impressionsLabel: "Impressions in 28 days",
+      ctrCount: "39", ctrNum: "39", ctrSuffix: "", ctrLabel: "Clicks in the previous 28 days",
+      posCount: "2.89", posNum: "2.89", posSuffix: "K", posLabel: "Impressions in the previous 28 days",
+      tags: ["Client account", "Search Console comparison", "Last 28 days against the previous 28"],
+      image: "/img/r-gsc21.webp",
+      alt: "Google Search Console performance report for a client account: 487 clicks and 146K impressions in 28 days, up from 39 clicks and 2.89K impressions.",
+      width: 960,
+      height: 418,
+      badgeA: { title: "487 clicks", subtitle: "up from 39" },
+      badgeB: { title: "146K impressions", subtitle: "up from 2.89K" },
+      href: "/case-studies/487-clicks-28-days/"
     }
   ];
 
@@ -521,7 +581,7 @@ export default function MoreResults() {
             <span>{"impressions in Search Console"}</span>
           </div>
           <div>
-            <b>{"17"}</b>
+            <b>{"20"}</b>
             <span>{"verified reports published"}</span>
           </div>
           <div>

@@ -1,11 +1,11 @@
 {
  "about-us": {
-  "hash": "8503fbb6947c",
-  "date": "2026-11-30"
+  "hash": "a87ed8c09895",
+  "date": "2026-12-21"
  },
  "aeo": {
-  "hash": "bc0e4128bd49",
-  "date": "2026-11-29"
+  "hash": "95dcc40d1c60",
+  "date": "2026-12-21"
  },
  "b2b-seo": {
   "hash": "34b9ff81eaf9",
@@ -64,24 +64,24 @@
   "date": ""
  },
  "content-seo": {
-  "hash": "c3e1ac40dcdb",
-  "date": "2026-11-29"
+  "hash": "cca3889f0c8c",
+  "date": "2026-12-21"
  },
  "ecommerce-seo": {
-  "hash": "92e3852a35a3",
-  "date": "2026-11-29"
+  "hash": "93657e9fded5",
+  "date": "2026-12-21"
  },
  "enterprise-seo": {
   "hash": "4bc83df4a3da",
   "date": "2026-11-14"
  },
  "geo": {
-  "hash": "6b9cc0f7f3db",
-  "date": "2026-11-29"
+  "hash": "12202732f215",
+  "date": "2026-12-21"
  },
  "google-business-profile-seo": {
-  "hash": "a97c35ccd670",
-  "date": "2026-12-15"
+  "hash": "0e3a1a327018",
+  "date": "2026-12-21"
  },
  "": {
   "hash": "68567fedebf6",
@@ -100,12 +100,12 @@
   "date": "2026-11-11"
  },
  "link-building": {
-  "hash": "b3e9f149509e",
-  "date": "2026-11-29"
+  "hash": "3d6897de83ca",
+  "date": "2026-12-21"
  },
  "local-seo": {
-  "hash": "06e7819e4fcb",
-  "date": "2026-11-29"
+  "hash": "c8785ad2c405",
+  "date": "2026-12-21"
  },
  "locations/atlanta": {
   "hash": "975d44267810",
@@ -124,20 +124,20 @@
   "date": "2026-11-14"
  },
  "locations/chicago": {
-  "hash": "c9733d18906c",
-  "date": "2026-12-11"
+  "hash": "01bf8b1caaea",
+  "date": "2026-12-21"
  },
  "locations/dallas": {
-  "hash": "5ca0dc379061",
-  "date": "2026-12-11"
+  "hash": "61cbafc1053f",
+  "date": "2026-12-21"
  },
  "locations/denver": {
   "hash": "cae7f664cfd2",
   "date": "2026-11-26"
  },
  "locations/houston": {
-  "hash": "9d7d59503065",
-  "date": "2026-11-30"
+  "hash": "9d45c85189cc",
+  "date": "2026-12-21"
  },
  "locations": {
   "hash": "64aa046009ff",
@@ -164,8 +164,8 @@
   "date": "2026-11-26"
  },
  "locations/phoenix": {
-  "hash": "5f60a96f5359",
-  "date": "2026-11-30"
+  "hash": "a53f8cca4a9a",
+  "date": "2026-12-21"
  },
  "locations/san-diego": {
   "hash": "e958f28441eb",
@@ -180,8 +180,8 @@
   "date": ""
  },
  "national-seo": {
-  "hash": "9c98602eb4b7",
-  "date": "2026-12-17"
+  "hash": "2dd51ca455ee",
+  "date": "2026-12-21"
  },
  "off-page-seo": {
   "hash": "edaf08af6030",
@@ -204,16 +204,16 @@
   "date": "2026-12-21"
  },
  "seo-audit": {
-  "hash": "6425fa80e6a6",
-  "date": "2026-11-29"
+  "hash": "378e41968b06",
+  "date": "2026-12-21"
  },
  "seo-company": {
-  "hash": "dff2b0f2e2a6",
-  "date": "2026-11-29"
+  "hash": "f8f254a68336",
+  "date": "2026-12-21"
  },
  "seo-consulting": {
-  "hash": "557fb573191d",
-  "date": "2026-12-20"
+  "hash": "7bcdd14e7d84",
+  "date": "2026-12-21"
  },
  "seo-for-accountants": {
   "hash": "b986379a2215",
@@ -400,8 +400,8 @@
   "date": "2026-11-11"
  },
  "seo-packages": {
-  "hash": "3c98864e2a91",
-  "date": "2026-11-29"
+  "hash": "0b167323853d",
+  "date": "2026-12-21"
  },
  "seo-packages/local-seo": {
   "hash": "fcb420e33b5e",
@@ -412,8 +412,8 @@
   "date": "2026-11-13"
  },
  "seo-services": {
-  "hash": "1e599b32f74d",
-  "date": "2026-11-29"
+  "hash": "9c479b470054",
+  "date": "2026-12-21"
  },
  "seo-tools/backlink-checker": {
   "hash": "df16fcfbed6f",
@@ -464,7 +464,7 @@
   "date": "2026-12-15"
  },
  "technical-seo": {
-  "hash": "135b25f3c9ed",
+  "hash": "27f1b981fd30",
   "date": "2026-12-21"
  },
  "terms": {
@@ -588,16 +588,16 @@
   "date": "2026-11-26"
  },
  "small-business-seo": {
-  "hash": "c2cf06a04467",
-  "date": "2026-11-29"
+  "hash": "cfd05d1175f1",
+  "date": "2026-12-21"
  },
  "shopify-seo": {
-  "hash": "96f1af15652c",
-  "date": "2026-11-29"
+  "hash": "9a938273a2a3",
+  "date": "2026-12-21"
  },
  "local-citation-building": {
-  "hash": "b88f6e7f7857",
-  "date": "2026-11-29"
+  "hash": "80981d648324",
+  "date": "2026-12-21"
  },
  "blog/how-to-rank-in-chatgpt": {
   "hash": "68567fedebf6",
@@ -616,16 +616,16 @@
   "date": "2026-11-29"
  },
  "locations/texas": {
-  "hash": "d5f0469cf50c",
-  "date": "2026-11-30"
+  "hash": "ad3ee42503e2",
+  "date": "2026-12-21"
  },
  "locations/california": {
-  "hash": "7910fcf9e706",
-  "date": "2026-11-30"
+  "hash": "d6cff360a6bb",
+  "date": "2026-12-21"
  },
  "locations/florida": {
-  "hash": "98bed8902009",
-  "date": "2026-11-30"
+  "hash": "7ca2901d0674",
+  "date": "2026-12-21"
  },
  "seo-tools/seo-roi-calculator": {
   "hash": "daa508c1e673",
@@ -640,36 +640,36 @@
   "date": "2026-11-30"
  },
  "seo-experts": {
-  "hash": "e170939c0612",
-  "date": "2026-12-17"
+  "hash": "2bf0d65558ed",
+  "date": "2026-12-21"
  },
  "aeo-experts": {
-  "hash": "e6c9c1445e7c",
-  "date": "2026-12-17"
+  "hash": "16261d453a8e",
+  "date": "2026-12-21"
  },
  "geo-experts": {
-  "hash": "d53d1e069a8a",
-  "date": "2026-12-07"
+  "hash": "77d52e765e93",
+  "date": "2026-12-21"
  },
  "locations/uk": {
-  "hash": "d63de57de194",
-  "date": "2026-12-11"
+  "hash": "7f8a4299299c",
+  "date": "2026-12-21"
  },
  "locations/australia": {
-  "hash": "b93694be07da",
-  "date": "2026-12-11"
+  "hash": "4eb32a7f27ca",
+  "date": "2026-12-21"
  },
  "locations/canada": {
-  "hash": "26a836bc6901",
-  "date": "2026-12-11"
+  "hash": "eb330539e831",
+  "date": "2026-12-21"
  },
  "locations/germany": {
-  "hash": "a821dc2bb034",
-  "date": "2026-12-07"
+  "hash": "adaa97ff374a",
+  "date": "2026-12-21"
  },
  "locations/uae": {
-  "hash": "9bc9c0ae7035",
-  "date": "2026-12-11"
+  "hash": "ff267980419c",
+  "date": "2026-12-21"
  },
  "case-studies/149k-clicks-16-months": {
   "hash": "390194c64ec9",
@@ -704,36 +704,36 @@
   "date": "2026-12-07"
  },
  "locations/uk/london": {
-  "hash": "11176dd392f6",
-  "date": "2026-12-11"
+  "hash": "afa708edba4a",
+  "date": "2026-12-21"
  },
  "locations/uk/manchester": {
-  "hash": "65ac01a08c75",
-  "date": "2026-12-11"
+  "hash": "955059bede8c",
+  "date": "2026-12-21"
  },
  "locations/australia/sydney": {
-  "hash": "32798617f41e",
-  "date": "2026-12-11"
+  "hash": "3e91dc3a08ac",
+  "date": "2026-12-21"
  },
  "locations/australia/melbourne": {
-  "hash": "f18e361fd099",
-  "date": "2026-12-11"
+  "hash": "678de149b60c",
+  "date": "2026-12-21"
  },
  "locations/canada/toronto": {
-  "hash": "22650ee7141f",
-  "date": "2026-12-11"
+  "hash": "fff7ac0b491d",
+  "date": "2026-12-21"
  },
  "locations/canada/vancouver": {
-  "hash": "7323a040a518",
-  "date": "2026-12-11"
+  "hash": "14cd4ed3c107",
+  "date": "2026-12-21"
  },
  "locations/uae/dubai": {
-  "hash": "28f8a8cb9715",
-  "date": "2026-12-11"
+  "hash": "6e1c5cfe230a",
+  "date": "2026-12-21"
  },
  "locations/uae/abu-dhabi": {
-  "hash": "a44e2467e08a",
-  "date": "2026-12-11"
+  "hash": "8146f31dab59",
+  "date": "2026-12-21"
  },
  "blog/seo-audit-checklist": {
   "hash": "68567fedebf6",
@@ -744,8 +744,8 @@
   "date": "2026-12-11"
  },
  "white-label-marketing-agency": {
-  "hash": "33fd3e483c06",
-  "date": "2026-12-15"
+  "hash": "4d12a9c59e73",
+  "date": "2026-12-21"
  },
  "white-label-marketing-services": {
   "hash": "b28b6e3fa014",
@@ -782,5 +782,17 @@
  "digital-marketing-outsourcing": {
   "hash": "d95d51d6d88c",
   "date": "2026-12-15"
+ },
+ "case-studies/1-21k-clicks-28-days": {
+  "hash": "f113c0c3e4a9",
+  "date": "2026-12-21"
+ },
+ "case-studies/18-9k-clicks-28-days": {
+  "hash": "0c0c9d178c56",
+  "date": "2026-12-21"
+ },
+ "case-studies/487-clicks-28-days": {
+  "hash": "36d91474a159",
+  "date": "2026-12-21"
  }
 }
