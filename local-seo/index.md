@@ -32,7 +32,7 @@ Quick answer
 
 Local SEO puts a business in the Google map pack and local organic results for searches near its service area. It includes Google Business Profile optimization, consistent citations, a review system, service and area pages, local links and grid-based rank tracking across the whole area rather than from one address. RankEmpire runs it as a 90-day roadmap, month to month after onboarding.
 
-Updated November 29, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -326,7 +326,7 @@ Local SEO is the work that puts a business in the Google Maps results and the lo
 
 ### Key facts
 
-Who it is for: businesses that serve customers in one or more cities. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: Google Business Profile optimization, service and area pages, reviews, citations and local links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: businesses that serve customers in one or more cities. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: Google Business Profile optimization, service and area pages, reviews, citations and local links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### How Google ranks the local pack
 

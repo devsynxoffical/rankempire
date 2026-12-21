@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company that works with Vancouver businesses remotely. We plan Metro Vancouver city by city, because Surrey, Burnaby and Richmond each return their own local results. The work covers Google Business Profile, service and area pages, reviews and AI search. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
 
-Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -45,7 +45,7 @@ The numbers behind our Vancouver SEO work come straight from clients' Search Con
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 20 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Guide
 
@@ -85,7 +85,7 @@ Our team works US business hours, which line up with Canadian business hours fro
 
 ### Results we can show
 
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Vancouver clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Vancouver clients.
 
 ### More on SEO in Canada
 

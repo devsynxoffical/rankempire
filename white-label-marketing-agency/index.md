@@ -32,7 +32,7 @@ Quick answer
 
 A white label marketing agency does the marketing work for another agency's clients, and the selling agency puts its own name on it. RankEmpire is a white label digital agency for SEO, local SEO, AEO, GEO, Meta ads and GoHighLevel. You own the client and the price, we deliver the work and the branded reports.
 
-Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -45,7 +45,7 @@ The numbers behind our SEO work come straight from clients' Search Console accou
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 20 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Guide
 
@@ -85,7 +85,7 @@ White label pricing is wholesale and quoted per agency after a short call, based
 
 ### Proof you can show your clients
 
-Our published SEO results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on the [case studies](https://www.rankempire.us/case-studies/) page. Every account is overseen by Gaurav Kapoor, lead strategist, who has worked in search for 12+ years. To see the quality before you commit, [book a call](https://www.rankempire.us/book-a-call/) and ask for a sample audit of one of your client sites.
+Our published SEO results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on the [case studies](https://www.rankempire.us/case-studies/) page. Every account is overseen by Gaurav Kapoor, lead strategist, who has worked in search for 12+ years. To see the quality before you commit, [book a call](https://www.rankempire.us/book-a-call/) and ask for a sample audit of one of your client sites.
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 

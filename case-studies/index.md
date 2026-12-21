@@ -1,6 +1,6 @@
 ---
 title: "SEO Case Studies & Results: 3.5M+ Clicks | RankEmpire"
-description: "17 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands."
+description: "20 verified SEO case studies with live Google Search Console proof: 3.5M+ clicks and revenue growth across local, e-commerce and SaaS brands."
 url: https://www.rankempire.us/case-studies/
 ---
 
@@ -188,13 +188,13 @@ No mockups and no estimates. These are live performance reports from client acco
 
 **435M+**impressions in Search Console
 
-**17**verified reports published
+**20**verified reports published
 
 **100%**real screenshots, zero mockups
 
 Jump to verified report
 
-01 Progenius Students02 Education website03 Publisher network04 Digital agency, France05 SaaS analytics blog06 Home services company07 SEO consultant site08 E-commerce store09 B2B SaaS tool10 149K clicks, 16 months11 Growth account, 6 months12 High-CTR account, 12 months13 Early-stage account, 7 months14 New visibility, 28 days15 Rising impressions, 28 days16 High-CTR account, 28 days17 Breakout account, 4 months
+01 Progenius Students02 Education website03 Publisher network04 Digital agency, France05 SaaS analytics blog06 Home services company07 SEO consultant site08 E-commerce store09 B2B SaaS tool10 149K clicks, 16 months11 Growth account, 6 months12 High-CTR account, 12 months13 Early-stage account, 7 months14 New visibility, 28 days15 Rising impressions, 28 days16 High-CTR account, 28 days17 Breakout account, 4 months18 Clicks nearly doubled, 28 days19 Large account, 28 days20 New visibility, 28 days
 
 Verified client result · Case 01
 
@@ -653,6 +653,90 @@ search.google.com / search-console / performance *Live client data*
 **41.7K impressions**most of it in November
 
 **Under 100 to 1,300 a day**daily impressions
+
+Verified client result · Case 18
+
+### 1.21K Clicks in 28 Days, Up From 636
+
+Verified Google Search Console comparison from a client account: 1.21K clicks and 133K impressions in 28 days, up from 636 clicks and 51.9K.
+
+**1.21 K**Clicks in 28 days
+
+**133 K**Impressions in 28 days
+
+**636**Clicks in the previous 28 days
+
+**51.9 K**Impressions in the previous 28 days
+
+Client account Search Console comparison Last 28 days against the previous 28
+
+[Read the full case study](https://www.rankempire.us/case-studies/1-21k-clicks-28-days/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 1.21K clicks and 133K impressions in 28 days, up from 636 clicks and 51.9K.](https://www.rankempire.us/img/r-gsc19.webp)
+
+**1.21K clicks**up from 636
+
+**133K impressions**up from 51.9K
+
+Verified client result · Case 19
+
+### 18.9K Clicks and 2.17M Impressions in 28 Days
+
+Verified Google Search Console comparison from a client account: 18.9K clicks and 2.17M impressions in 28 days, up from 12.5K clicks and 1.55M.
+
+**18.9 K**Clicks in 28 days
+
+**2.17 M**Impressions in 28 days
+
+**12.5 K**Clicks in the previous 28 days
+
+**1.55 M**Impressions in the previous 28 days
+
+Client account Search Console comparison Last 28 days against the previous 28
+
+[Read the full case study](https://www.rankempire.us/case-studies/18-9k-clicks-28-days/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 18.9K clicks and 2.17M impressions in 28 days, up from 12.5K clicks and 1.55M.](https://www.rankempire.us/img/r-gsc20.webp)
+
+**18.9K clicks**up from 12.5K
+
+**2.17M impressions**up from 1.55M
+
+Verified client result · Case 20
+
+### From 39 to 487 Clicks in 28 Days
+
+Verified Google Search Console comparison from a client account: 487 clicks and 146K impressions in 28 days, up from 39 clicks and 2.89K impressions.
+
+**487**Clicks in 28 days
+
+**146 K**Impressions in 28 days
+
+**39**Clicks in the previous 28 days
+
+**2.89 K**Impressions in the previous 28 days
+
+Client account Search Console comparison Last 28 days against the previous 28
+
+[Read the full case study](https://www.rankempire.us/case-studies/487-clicks-28-days/)
+
+[Request a quote](https://www.rankempire.us/contact-us/)[Get results like this](https://www.rankempire.us/contact-us/)
+
+search.google.com / search-console / performance *Live client data*
+
+![Google Search Console performance report for a client account: 487 clicks and 146K impressions in 28 days, up from 39 clicks and 2.89K impressions.](https://www.rankempire.us/img/r-gsc21.webp)
+
+**487 clicks**up from 39
+
+**146K impressions**up from 2.89K
 
 [Get results like this](https://www.rankempire.us/contact-us/)
 

@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO agency that works with businesses in Germany and with international brands entering the German market. We run technical SEO, local SEO, Google Business Profile work, content planning and AI search optimization for google.de, in English and German. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
 
-Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -45,7 +45,7 @@ The numbers behind our Germany SEO work come straight from clients' Search Conso
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 20 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Guide
 
@@ -85,7 +85,7 @@ Our team works US business hours, which overlap with German afternoons. Calls ar
 
 ### Results we can show
 
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
 
 ### Other countries we work in
 

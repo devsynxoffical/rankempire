@@ -20,7 +20,7 @@ Local SEO plans are $599 a month for one location, $1,199 for up to three locati
 1. Request a free SEO audit (https://www.rankempire.us/seo-audit/), returned in 2 business days. 2. Review the findings and a 90-day roadmap on a call with Gaurav. 3. Choose a plan. 4. Work starts with technical fixes, Google Business Profile and the pages that matter most. 5. Every month you get a Search Console report and the plan for next month.
 
 ### What results has RankEmpire published?
-3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We publish Search Console data, not estimates, and only with client permission.
+3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We publish Search Console data, not estimates, and only with client permission.
 
 ### Where does RankEmpire work?
 RankEmpire works with businesses across the United States, remotely. We have city pages for 29 US metros and state pages for Texas (https://www.rankempire.us/locations/texas/), California (https://www.rankempire.us/locations/california/) and Florida (https://www.rankempire.us/locations/florida/); see all locations (https://www.rankempire.us/locations/). Our free SEO tools (https://www.rankempire.us/seo-tools/) are open to anyone.
@@ -34,7 +34,7 @@ A: Answer engine optimization (AEO) structures your pages so Google, voice assis
 Answer engine optimization (AEO) is the practice of structuring pages so search engines, voice assistants and AI answer boxes can lift a direct answer from them. It focuses on the passage rather than the page: a real question as the heading, a complete answer in the first two sentences, and schema that labels what each block is.
 
 ### Key facts
-Who it is for: brands that want to be the direct answer in featured snippets, People Also Ask and AI Overviews. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; AEO is included in every plan. What is included: question research, answer-first page sections, tables and steps, FAQ schema and snippet tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: brands that want to be the direct answer in featured snippets, People Also Ask and AI Overviews. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; AEO is included in every plan. What is included: question research, answer-first page sections, tables and steps, FAQ schema and snippet tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### How to optimize for answer engines in 2026
 1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) guide, and how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants. For Google specifically, see how to show up in Google AI Overviews (https://www.rankempire.us/blog/how-to-show-up-in-google-ai-overviews/).
@@ -112,7 +112,7 @@ A: Content SEO is the planning, writing and maintenance of pages that match real
 Content SEO is the planning, writing and updating of pages so they match what people search, answer it better than competing pages and lead readers to act. This guide covers how we plan and produce content that earns rankings, featured snippets and AI citations.
 
 ### Key facts
-Who it is for: businesses that need pages and articles that rank and convert. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: search intent research, content briefs, writing, updates and internal links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: businesses that need pages and articles that rank and convert. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: search intent research, content briefs, writing, updates and internal links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Start with search intent
 Every page targets one intent: a service page for people ready to hire, a guide for people researching, a comparison for people choosing. Map each keyword to one page with keyword research (https://www.rankempire.us/keyword-research/) so pages do not compete with each other.
@@ -138,7 +138,7 @@ A: E-commerce SEO grows organic revenue by making category and product pages ran
 Ecommerce SEO helps online stores rank category and product pages for the searches shoppers make before they buy. Stores face problems service sites rarely do: thousands of similar pages, faceted navigation, out-of-stock products and thin descriptions. This guide covers how we approach them.
 
 ### Key facts
-Who it is for: online stores that want more organic revenue. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and product page optimization, technical fixes, product schema, content and links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: online stores that want more organic revenue. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and product page optimization, technical fixes, product schema, content and links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Category pages carry the most demand
 Category searches such as "women's running shoes" usually have the most commercial volume. Give each priority category a unique introduction, helpful filters, internal links to subcategories and FAQs that answer buying questions.
@@ -184,7 +184,7 @@ A: Generative engine optimization (GEO) gets your brand named and cited by AI as
 Generative engine optimization (GEO) is the work of making a brand easy for AI systems to find, understand, trust and cite when they write answers. ChatGPT, Perplexity, Gemini and Google AI Overviews read several sources and combine them; GEO makes sure your business is one of those sources. No one can guarantee a citation, but these practices make one far more likely.
 
 ### Key facts
-Who it is for: brands that want to be named and cited by ChatGPT, Perplexity, Gemini and Google AI Mode. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; GEO is included in every plan. What is included: AI crawler access, quotable facts, entity and schema work, brand mentions and prompt tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: brands that want to be named and cited by ChatGPT, Perplexity, Gemini and Google AI Mode. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; GEO is included in every plan. What is included: AI crawler access, quotable facts, entity and schema work, brand mentions and prompt tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Generative engine optimization best practices: a checklist
 1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) and the best GEO tools (https://www.rankempire.us/blog/best-generative-engine-optimization-tools/) for the details. For Google specifically, see how to show up in Google AI Overviews (https://www.rankempire.us/blog/how-to-show-up-in-google-ai-overviews/).
@@ -228,7 +228,7 @@ A: Google Business Profile optimization is the work of making your profile the m
 Your Google Business Profile is often the first thing a local customer sees, and for many searches it decides who gets the call. This guide explains how Google Business Profile optimization works, what to fix first and how to keep the profile ranking.
 
 ### Key facts
-Who it is for: businesses that want to rank in the Google Maps pack. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and service setup, photos, posts, Q&A, reviews and grid-based rank tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: businesses that want to rank in the Google Maps pack. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and service setup, photos, posts, Q&A, reviews and grid-based rank tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Choose the right primary category
 The primary category is the strongest relevance signal on the profile. Pick the most specific category for your main revenue service, then add secondary categories only for work you actually do. A wrong primary category can keep you out of the map pack for your core searches.
@@ -309,7 +309,7 @@ A: RankEmpire earns editorial backlinks from real, relevant websites through out
 Links from other websites remain one of the strongest signals Google uses to judge authority. White hat link building earns those links with content, relationships and digital PR instead of buying them. This guide explains what link building services include and how to judge the quality of a backlink.
 
 ### Key facts
-Who it is for: sites that need authority to compete. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: relevant editorial links, digital PR and local links, with no paid link schemes. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: sites that need authority to compete. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: relevant editorial links, digital PR and local links, with no paid link schemes. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### What makes a good backlink
 A good backlink comes from a real site relevant to your industry or location, sits inside content people read, and is earned rather than paid for. One link from a local newspaper or industry association is worth more than hundreds from unrelated directories. Check a link profile with our backlink checker (https://www.rankempire.us/seo-tools/backlink-checker/).
@@ -335,7 +335,7 @@ A: Local SEO puts a business in the Google map pack and local organic results fo
 Local SEO is the work that puts a business in the Google Maps results and the local pack, the three map listings shown for searches like "plumber near me" or "dentist in Austin". This guide explains what local SEO and map SEO services include, how the local pack is ranked and what results to expect. For plans and prices, see our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
 
 ### Key facts
-Who it is for: businesses that serve customers in one or more cities. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: Google Business Profile optimization, service and area pages, reviews, citations and local links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: businesses that serve customers in one or more cities. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: Google Business Profile optimization, service and area pages, reviews, citations and local links. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### How Google ranks the local pack
 Google ranks local results on three factors: relevance (how well your profile and site match the search), distance (how close you are to the searcher) and prominence (reviews, links, mentions and overall reputation). You cannot change distance, so local SEO works on relevance and prominence. Comparing agencies? See who is the best local SEO company (https://www.rankempire.us/blog/who-is-the-best-local-seo-company/) for what to check.
@@ -480,7 +480,7 @@ Neighborhood and suburb searches often move within two to three months. Broad te
 Searching "best SEO company near me" in Chicago returns agencies across the Loop, River North and the suburbs, and the closest office is rarely the deciding factor. Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding. Ask how they would rank you across the neighborhoods and suburbs you serve, from the Loop to Naperville, not just near their office. Walk away from guaranteed rankings or results promised in 30 days. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists twelve questions to ask, our verified client results (https://www.rankempire.us/case-studies/) show the reports we share, and SEO consulting (https://www.rankempire.us/seo-consulting/) suits teams that need direction rather than a full team. For other Midwest markets, see our Columbus SEO company (https://www.rankempire.us/locations/columbus/) and Milwaukee SEO (https://www.rankempire.us/locations/milwaukee/) pages. See our local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) services, our SEO packages (https://www.rankempire.us/seo-packages/) and all locations (https://www.rankempire.us/locations/).
 
 ### What results can a Chicago SEO company show?
-Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### Should you hire a Chicago SEO agency or a national one?
 A Chicago-based agency can meet in person, while a national agency like RankEmpire works remotely with the same tools and reports. What matters for rankings is whether the agency plans for your Chicago neighborhoods and suburbs, shows real Search Console results and prices openly. Our plans start at $599 a month, month to month after onboarding. Compare the details on our SEO company (https://www.rankempire.us/seo-company/) and local SEO (https://www.rankempire.us/local-seo/) pages, use our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/) to check the numbers, or book a free call (https://www.rankempire.us/book-a-call/).
@@ -524,7 +524,7 @@ Suburban and specialty searches often move in 60 to 90 days; broad Dallas terms 
 Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding. Ask how they would split Dallas from the suburbs: Plano, Frisco and Fort Worth each have their own map results. Walk away from guaranteed rankings or results promised in 30 days. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists twelve questions to ask, and our verified client results (https://www.rankempire.us/case-studies/) show the reports we share. Businesses on the west side of the Metroplex should see our Fort Worth SEO company (https://www.rankempire.us/locations/fort-worth/) page. See our local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) services, our SEO packages (https://www.rankempire.us/seo-packages/) and all locations (https://www.rankempire.us/locations/).
 
 ### What results can a Dallas SEO company show?
-Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### Should you hire a Dallas SEO agency or a national one?
 A Dallas-based agency knows the market, while a national agency like RankEmpire works remotely with the same tools and reports. DFW is many markets, so what matters most is whether the agency plans pages and Google Business Profile work for each suburb you serve and reports real Search Console data. Our plans start at $599 a month, month to month after onboarding. See our Texas SEO company (https://www.rankempire.us/locations/texas/) page, our Fort Worth SEO company (https://www.rankempire.us/locations/fort-worth/) page, our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/), or book a free call (https://www.rankempire.us/book-a-call/).
@@ -579,7 +579,7 @@ Searches near your location often improve within 60 to 90 days. Visibility acros
 Searching "SEO experts near me" in Houston returns agencies from Downtown to Katy and The Woodlands, and the nearest office is rarely what decides results. Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding. Ask how they would rank you across the areas you serve, from Sugar Land to Pearland, and walk away from guaranteed rankings. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists the questions to ask, and our Dallas SEO company (https://www.rankempire.us/locations/dallas/) and Austin SEO company (https://www.rankempire.us/locations/austin/) pages cover the rest of Texas. See our local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) services, our SEO packages (https://www.rankempire.us/seo-packages/) and all locations (https://www.rankempire.us/locations/).
 
 ### What results can a Houston SEO company show?
-Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### Should you hire a Houston SEO agency or a national one?
 A Houston-based agency knows the city, while a national agency like RankEmpire works remotely with the same tools and reports. Because Greater Houston is so spread out, what matters most is whether the agency plans pages and Google Business Profile work for each area you serve. Our plans start at $599 a month, month to month after onboarding. See our Texas SEO company (https://www.rankempire.us/locations/texas/) page for other Texas metros, our local SEO (https://www.rankempire.us/local-seo/) service, our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/), or book a free call (https://www.rankempire.us/book-a-call/).
@@ -752,7 +752,7 @@ Every plan combines local SEO (https://www.rankempire.us/local-seo/), technical 
 Suburban and long-tail searches often move within 60 to 90 days. Broad terms like seo company phoenix usually take four to six months. Impressions in Search Console rise first, then positions, then calls. Local plans start at $599 a month, month to month after onboarding, as listed on our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/) page. See our local SEO (https://www.rankempire.us/local-seo/) and Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) services, our SEO packages (https://www.rankempire.us/seo-packages/) and all locations (https://www.rankempire.us/locations/).
 
 ### What results can a Phoenix SEO company show?
-Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### Should you hire a Phoenix SEO agency or a national one?
 A Phoenix-based agency knows the Valley, while a national agency like RankEmpire works remotely with the same tools and reports. What matters most is whether the agency plans for each Valley city you serve and for seasonal demand, and whether it shows real Search Console results. Our plans start at $599 a month, month to month after onboarding. See our local SEO (https://www.rankempire.us/local-seo/) and SEO company (https://www.rankempire.us/seo-company/) pages, our free SEO ROI calculator (https://www.rankempire.us/seo-tools/seo-roi-calculator/), or book a free call (https://www.rankempire.us/book-a-call/).
@@ -844,7 +844,7 @@ A: National SEO targets competitive, non-local searches across an entire country
 National SEO services help brands that sell everywhere rank for competitive, non-local searches across the United States. Unlike local SEO, proximity does not decide these results; authority, content depth and technical strength do. A national SEO agency has to build all three at once.
 
 ### Key facts
-Who it is for: brands that sell across the whole United States. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: keyword strategy, content at scale, digital PR and technical SEO. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: brands that sell across the whole United States. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: keyword strategy, content at scale, digital PR and technical SEO. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### What our national SEO services include
 Competitive keyword strategy mapped to pages, a technical foundation that scales to thousands of URLs, content that covers each topic in more depth than the current top results, digital PR and link building (https://www.rankempire.us/link-building/) for national authority, and answer engine and AI search optimization so the brand is cited in AI Overviews and assistants.
@@ -978,7 +978,7 @@ A: A RankEmpire SEO audit covers technical health (crawling, indexing, speed, st
 A professional SEO audit is a structured review of everything that affects how your website ranks: technical health, content, links, local signals, AI search readiness and competitors. The output that matters is a prioritized plan, not a list of warnings.
 
 ### Key facts
-Who it is for: site owners who want to know exactly what is holding rankings back. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; the first audit is free. What is included: technical, on-page, content, Google Business Profile and competitor review, with fixes ranked by impact. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: site owners who want to know exactly what is holding rankings back. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page; the first audit is free. What is included: technical, on-page, content, Google Business Profile and competitor review, with fixes ranked by impact. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### What our professional SEO audit covers
 Crawling, indexing and Search Console coverage; site speed and Core Web Vitals; structured data; site architecture and internal links; content gaps and cannibalization against your target keywords; backlink profile and toxic link risk; Google Business Profile and citations for local businesses; and visibility in AI Overviews and assistants.
@@ -998,7 +998,7 @@ A: RankEmpire is a US-focused SEO company for local businesses, e-commerce brand
 An SEO company improves how often your business appears in Google, Google Maps and AI answers for the searches your customers make, then turns that visibility into calls, leads and sales. This guide explains what an SEO company actually does, how it differs from an SEO agency or consultant, how to find a good one near you or remotely, and what it should cost.
 
 ### Key facts
-Who it is for: local, e-commerce and SaaS businesses choosing an SEO company. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audit, strategy, technical fixes, content, links, local SEO and AI search optimization in one program. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: local, e-commerce and SaaS businesses choosing an SEO company. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audit, strategy, technical fixes, content, links, local SEO and AI search optimization in one program. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### What does an SEO company do?
 A good SEO company fixes the technical health of your site, maps every important search to one page, improves or writes those pages, optimizes your Google Business Profile (https://www.rankempire.us/google-business-profile-seo/), earns links and mentions from other sites, and reports results from Google Search Console. Work runs in a fixed order: audit, foundations, then content and authority. Our guide to what an SEO company does (https://www.rankempire.us/blog/what-does-an-seo-company-do/) covers each service, the first 90 days and the red flags to avoid.
@@ -1027,7 +1027,7 @@ A: SEO consulting fits teams that have in-house capacity but need expert directi
 SEO consulting is for teams that can do the work but want expert direction: a marketing manager, a developer, an in-house content writer, or a founder who wants a second opinion before spending on an agency. A good SEO consultant sets the strategy, reviews what your team ships and catches problems before they cost rankings.
 
 ### Key facts
-Who it is for: in-house teams and founders who need senior direction rather than a full agency. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audits, strategy, migrations, team training and monthly advisory calls with the founder. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: in-house teams and founders who need senior direction rather than a full agency. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audits, strategy, migrations, team training and monthly advisory calls with the founder. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Who your SEO consultant is
 RankEmpire's SEO consulting is led by founder Gaurav Kapoor, an SEO strategist with 12+ years in search who works on every account himself: the audit, the 90-day roadmap and the monthly call. You speak to the person doing the analysis, not an account manager passing notes along. See his profile on our team (https://www.rankempire.us/our-team/) page, the verified client results (https://www.rankempire.us/case-studies/) we publish from Search Console, and our SEO audit (https://www.rankempire.us/seo-audit/) if you want to start with a one-off review.
@@ -2060,7 +2060,7 @@ URL: https://www.rankempire.us/seo-packages/
 RankEmpire's SEO packages are monthly plans for local businesses, e-commerce stores and SaaS companies. Every plan includes onboarding, a 90-day roadmap, a dedicated strategist and monthly reporting, with month-to-month terms after onboarding. This guide explains how to choose between them.
 
 ### Key facts
-Who it is for: small businesses comparing monthly SEO plans. Price: Local plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: clear monthly deliverables, reporting and no long-term contract. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: small businesses comparing monthly SEO plans. Price: Local plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: clear monthly deliverables, reporting and no long-term contract. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Local SEO packages
 For service businesses, clinics and multi-location brands that depend on calls and visits: Starter at $599 a month for one location, Pro at $1,199 for up to three locations and Multi-location at $2,199 for four or more. See local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
@@ -2120,7 +2120,7 @@ A: RankEmpire offers local SEO, e-commerce SEO, SaaS and B2B SEO, technical SEO,
 SEO ranking services are only worth paying for if the rankings bring customers. Our services are organized around the searches that produce calls, leads and sales for your business, measured in Search Console and in your revenue, not in vanity keyword counts.
 
 ### Key facts
-Who it is for: US businesses that want more calls, leads and sales from Google and AI search. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: technical SEO, on-page and content work, local SEO, link building, AEO and GEO, with monthly Search Console reporting. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: US businesses that want more calls, leads and sales from Google and AI search. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: technical SEO, on-page and content work, local SEO, link building, AEO and GEO, with monthly Search Console reporting. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### What is a search engine ranking service?
 A search engine ranking service improves where your website appears in Google and Bing for the searches your customers use, and turns those rankings into calls, leads and sales. Good ranking services fix technical problems first, then build the pages, content, Google Business Profile and links that earn higher positions, and report the results from Google Search Console every month. Be wary of any service that guarantees a number one position: Google does not sell rankings. See how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/), how to tell if SEO is working (https://www.rankempire.us/blog/how-to-tell-if-seo-is-working/) and our free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/) to check where you rank today. To be recommended by AI assistants as well, see AI search optimization (https://www.rankempire.us/blog/ai-search-optimization/).
@@ -2378,7 +2378,7 @@ A: Technical SEO makes sure search engines can crawl, render, index and quickly 
 Technical SEO makes sure search engines can crawl, render, understand and index your site, and that pages load fast on mobile. If the technical foundation is broken, content and links cannot do their job. This guide explains what technical SEO services cover and what to fix first.
 
 ### Key facts
-Who it is for: sites with crawling, indexing, speed or migration problems. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: crawl and index fixes, Core Web Vitals, structured data, site architecture and migrations. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: sites with crawling, indexing, speed or migration problems. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: crawl and index fixes, Core Web Vitals, structured data, site architecture and migrations. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Crawling and indexing
 Robots.txt rules, XML sitemaps, canonical tags, noindex tags, redirects and internal links decide which pages search engines find and index. Test crawl rules with our robots.txt checker (https://www.rankempire.us/seo-tools/robots-txt-checker/) and sitemaps with the sitemap checker (https://www.rankempire.us/seo-tools/sitemap-checker/).
@@ -2878,7 +2878,7 @@ A: SEO services for small business make a local or owner-run company show up whe
 Small businesses get the most from SEO by doing a few things well, in the right order. This is the order we use and what each step changes.
 
 ### Key facts
-Who it is for: owner-run and local businesses with one to three locations. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: Google Business Profile, service and area pages, reviews, citations, technical fixes and lead tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: owner-run and local businesses with one to three locations. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: Google Business Profile, service and area pages, reviews, citations, technical fixes and lead tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Start with the Google Business Profile
 For most small businesses the profile drives more calls than the website. Choose the most specific primary category, list every service, set accurate hours and service areas, add real photos and post every week. Our Google Business Profile checklist (https://www.rankempire.us/blog/google-business-profile-optimization-checklist/) covers every field.
@@ -2904,7 +2904,7 @@ A: A Shopify SEO expert makes a Shopify store rank for the searches its buyers u
 Shopify gives stores a solid base, but a few platform habits hold most stores back. This is the order we fix them in.
 
 ### Key facts
-Who it is for: Shopify and Shopify Plus stores. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: collection and product pages, duplicate URL fixes, theme speed, product schema and content. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: Shopify and Shopify Plus stores. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: collection and product pages, duplicate URL fixes, theme speed, product schema and content. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Make collection pages worth ranking
 Collections usually match the searches with the most buyers, such as "men's trail running shoes". Add a short, useful introduction, clear filters and FAQs, and link related collections. A collection with no text rarely beats a marketplace.
@@ -2930,7 +2930,7 @@ A: Local citation building lists your business name, address and phone number co
 Citation work pays off when it is done in the right order. This is the order we use for every local business.
 
 ### Key facts
-Who it is for: local businesses with wrong, missing or duplicate listings. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: citation audit, core listings, NAP cleanup, industry and city directories and duplicate removal. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
+Who it is for: local businesses with wrong, missing or duplicate listings. Price: Plans from $599 a month for one location, $1,199 for up to three and $2,199 for four or more. What is included: citation audit, core listings, NAP cleanup, industry and city directories and duplicate removal. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 ### Agree one exact version of your details
 Pick one business name, address format and phone number, matching your website and Google Business Profile, and use it everywhere. Small differences such as Suite vs Ste matter less than wrong numbers or old addresses.
@@ -2968,7 +2968,7 @@ Texas metros behave like separate markets. Greater Houston spreads from Downtown
 Local plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page, and our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets.
 
 ### Results we can show
-Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### One statewide SEO partner or a local agency in each city?
 A local agency in each city knows its own market, but a business in several metros ends up with separate plans, reports and prices. One partner can run the same system in every metro you serve, with pages and Google Business Profiles planned for each city and one monthly report. What matters most is not where the agency sits but whether it plans for each metro you serve. See our local SEO (https://www.rankempire.us/local-seo/) and SEO company (https://www.rankempire.us/seo-company/) pages, or book a free call (https://www.rankempire.us/book-a-call/).
@@ -2994,7 +2994,7 @@ California regions are separate search markets. Los Angeles County splits into D
 Local plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page, and our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets.
 
 ### Results we can show
-Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### One statewide SEO partner or a local agency in each city?
 A local agency in each city knows its own market, but a business in several metros ends up with separate plans, reports and prices. One partner can run the same system in every metro you serve, with pages and Google Business Profiles planned for each city and one monthly report. What matters most is not where the agency sits but whether it plans for each metro you serve. See our local SEO (https://www.rankempire.us/local-seo/) and SEO company (https://www.rankempire.us/seo-company/) pages, or book a free call (https://www.rankempire.us/book-a-call/).
@@ -3020,7 +3020,7 @@ Florida metros are separate search markets. Miami spans Brickell and Downtown, D
 Local plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page, and our guide to how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains typical budgets.
 
 ### Results we can show
-Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### One statewide SEO partner or a local agency in each city?
 A local agency in each city knows its own market, but a business in several metros ends up with separate plans, reports and prices. One partner can run the same system in every metro you serve, with pages and Google Business Profiles planned for each city and one monthly report. What matters most is not where the agency sits but whether it plans for each metro you serve. See our local SEO (https://www.rankempire.us/local-seo/) and SEO company (https://www.rankempire.us/seo-company/) pages, or book a free call (https://www.rankempire.us/book-a-call/).
@@ -3081,7 +3081,7 @@ Days 1 to 2: the free audit comes back with the causes ranked by impact. Weeks 1
 An in-house marketer can keep a site healthy, but ranking against established competitors needs technical, content and outreach skills at the same time. An SEO experts company makes sense when the site has stalled for three months or more, when a redesign or migration is planned, when you are opening new locations, or when leads from search have dropped and nobody can say why.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ## What AEO experts do, and how to hire one
 URL: https://www.rankempire.us/aeo-experts/
@@ -3116,7 +3116,7 @@ Four signs point to it. A competitor is quoted in the featured snippet or AI Ove
 Take a service page that ranks eighth. The expert adds a question as a heading, exactly as buyers phrase it. Under it goes a 40 to 60 word answer that stands on its own. Next come supporting details, a short table or steps, and FAQ schema that matches the visible text. The author and business details are made clear. The page keeps its ranking content, and now also has a passage an answer engine can lift.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ## What GEO experts do, and how to hire one
 URL: https://www.rankempire.us/geo-experts/
@@ -3145,7 +3145,7 @@ SEO gets your pages ranked in search results. AEO gets a passage from your page 
 Plans start at $599 a month for one location, $1,199 for up to three locations and $2,199 for four or more, month to month after a three-month onboarding. GEO is included in every plan rather than sold as an add-on, because AI assistants learn about you from the same site your SEO depends on. Full details are on our SEO packages (https://www.rankempire.us/seo-packages/) page.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. AI assistants do not yet share reliable traffic data, so we report AI visibility as a monthly record of prompts tested and the answers given, not as an estimated number.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. AI assistants do not yet share reliable traffic data, so we report AI visibility as a monthly record of prompts tested and the answers given, not as an estimated number.
 
 ## SEO in the UK: how it works and what it costs
 URL: https://www.rankempire.us/locations/uk/
@@ -3177,7 +3177,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which overlap with UK afternoons. Calls are booked in UK time, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
 
 ### Other countries we work in
 The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in Australia (https://www.rankempire.us/locations/australia/), Canada (https://www.rankempire.us/locations/canada/), Germany (https://www.rankempire.us/locations/germany/), United Arab Emirates (https://www.rankempire.us/locations/uae/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
@@ -3212,7 +3212,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which overlap with Australian mornings. Calls are booked in your local time, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
 
 ### Other countries we work in
 The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in United Kingdom (https://www.rankempire.us/locations/uk/), Canada (https://www.rankempire.us/locations/canada/), Germany (https://www.rankempire.us/locations/germany/), United Arab Emirates (https://www.rankempire.us/locations/uae/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
@@ -3247,7 +3247,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which line up with Canadian business hours from Atlantic to Pacific time. Calls are booked in your local time, and reports arrive by email every month. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
 
 ### Other countries we work in
 The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in United Kingdom (https://www.rankempire.us/locations/uk/), Australia (https://www.rankempire.us/locations/australia/), Germany (https://www.rankempire.us/locations/germany/), United Arab Emirates (https://www.rankempire.us/locations/uae/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
@@ -3282,7 +3282,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which overlap with German afternoons. Calls are booked in Central European Time and held in English, and reports arrive by email every month. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
 
 ### Other countries we work in
 The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in United Kingdom (https://www.rankempire.us/locations/uk/), Australia (https://www.rankempire.us/locations/australia/), Canada (https://www.rankempire.us/locations/canada/), United Arab Emirates (https://www.rankempire.us/locations/uae/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
@@ -3317,7 +3317,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours. Calls are booked in Gulf Standard Time at a time that suits you, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not specific to one country.
 
 ### Other countries we work in
 The United States is our home market, with pages for 29 US cities (https://www.rankempire.us/locations/). We also work with businesses in United Kingdom (https://www.rankempire.us/locations/uk/), Australia (https://www.rankempire.us/locations/australia/), Canada (https://www.rankempire.us/locations/canada/), Germany (https://www.rankempire.us/locations/germany/). If you sell in several countries, our international SEO (https://www.rankempire.us/international-seo/) service plans the languages, domains and hreflang tags that keep each market separate.
@@ -3560,7 +3560,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which overlap with UK afternoons. Calls are booked in UK time, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from London clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from London clients.
 
 ### More on SEO in the UK
 This page is part of our guide to SEO in the UK (https://www.rankempire.us/locations/uk/), which covers the national picture: how the UK search results differ, the rules that apply and the other regions we plan for. We also have a page for Manchester (https://www.rankempire.us/locations/uk/manchester/). For brands selling in several countries, see international SEO (https://www.rankempire.us/international-seo/).
@@ -3595,7 +3595,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which overlap with UK afternoons. Calls are booked in UK time, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Manchester clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Manchester clients.
 
 ### More on SEO in the UK
 This page is part of our guide to SEO in the UK (https://www.rankempire.us/locations/uk/), which covers the national picture: how the UK search results differ, the rules that apply and the other regions we plan for. We also have a page for London (https://www.rankempire.us/locations/uk/london/). For brands selling in several countries, see international SEO (https://www.rankempire.us/international-seo/).
@@ -3630,7 +3630,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which overlap with Australian mornings. Calls are booked in your local time, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Sydney clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Sydney clients.
 
 ### More on SEO in Australia
 This page is part of our guide to SEO in Australia (https://www.rankempire.us/locations/australia/), which covers the national picture: how Australia search results differ, the rules that apply and the other regions we plan for. We also have a page for Melbourne (https://www.rankempire.us/locations/australia/melbourne/). For brands selling in several countries, see international SEO (https://www.rankempire.us/international-seo/).
@@ -3665,7 +3665,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which overlap with Australian mornings. Calls are booked in your local time, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Melbourne clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Melbourne clients.
 
 ### More on SEO in Australia
 This page is part of our guide to SEO in Australia (https://www.rankempire.us/locations/australia/), which covers the national picture: how Australia search results differ, the rules that apply and the other regions we plan for. We also have a page for Sydney (https://www.rankempire.us/locations/australia/sydney/). For brands selling in several countries, see international SEO (https://www.rankempire.us/international-seo/).
@@ -3700,7 +3700,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which line up with Canadian business hours from Atlantic to Pacific time. Calls are booked in your local time, and reports arrive by email every month. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Toronto clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Toronto clients.
 
 ### More on SEO in Canada
 This page is part of our guide to SEO in Canada (https://www.rankempire.us/locations/canada/), which covers the national picture: how Canada search results differ, the rules that apply and the other regions we plan for. We also have a page for Vancouver (https://www.rankempire.us/locations/canada/vancouver/). For brands selling in several countries, see international SEO (https://www.rankempire.us/international-seo/).
@@ -3735,7 +3735,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours, which line up with Canadian business hours from Atlantic to Pacific time. Calls are booked in your local time, and reports arrive by email every month. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Vancouver clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Vancouver clients.
 
 ### More on SEO in Canada
 This page is part of our guide to SEO in Canada (https://www.rankempire.us/locations/canada/), which covers the national picture: how Canada search results differ, the rules that apply and the other regions we plan for. We also have a page for Toronto (https://www.rankempire.us/locations/canada/toronto/). For brands selling in several countries, see international SEO (https://www.rankempire.us/international-seo/).
@@ -3770,7 +3770,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours. Calls are booked in Gulf Standard Time at a time that suits you, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Dubai clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Dubai clients.
 
 ### More on SEO in the UAE
 This page is part of our guide to SEO in the UAE (https://www.rankempire.us/locations/uae/), which covers the national picture: how the UAE search results differ, the rules that apply and the other regions we plan for. We also have a page for Abu Dhabi (https://www.rankempire.us/locations/uae/abu-dhabi/). For brands selling in several countries, see international SEO (https://www.rankempire.us/international-seo/).
@@ -3805,7 +3805,7 @@ Plans start at $599 a month for one location, $1,199 for up to three locations a
 Our team works US business hours. Calls are booked in Gulf Standard Time at a time that suits you, and reports arrive by email so nothing waits for a meeting. You can book a free call (https://www.rankempire.us/book-a-call/) at a time that suits you.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Abu Dhabi clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Abu Dhabi clients.
 
 ### More on SEO in the UAE
 This page is part of our guide to SEO in the UAE (https://www.rankempire.us/locations/uae/), which covers the national picture: how the UAE search results differ, the rules that apply and the other regions we plan for. We also have a page for Dubai (https://www.rankempire.us/locations/uae/dubai/). For brands selling in several countries, see international SEO (https://www.rankempire.us/international-seo/).
@@ -3840,7 +3840,7 @@ Week one is access and facts: we collect logins through your agency accounts, re
 White label pricing is wholesale and quoted per agency after a short call, based on the services you resell and the number of client accounts. You set your own retail price and keep the margin. There is no setup fee to become a partner, and you can start with a single client to test the fit.
 
 ### Proof you can show your clients
-Our published SEO results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on the case studies (https://www.rankempire.us/case-studies/) page. Every account is overseen by Gaurav Kapoor, lead strategist, who has worked in search for 12+ years. To see the quality before you commit, book a call (https://www.rankempire.us/book-a-call/) and ask for a sample audit of one of your client sites.
+Our published SEO results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on the case studies (https://www.rankempire.us/case-studies/) page. Every account is overseen by Gaurav Kapoor, lead strategist, who has worked in search for 12+ years. To see the quality before you commit, book a call (https://www.rankempire.us/book-a-call/) and ask for a sample audit of one of your client sites.
 
 ## The white label marketing services menu
 URL: https://www.rankempire.us/white-label-marketing-services/
@@ -4123,6 +4123,84 @@ We start with a call and a written plan. Each month has a set list of work, a we
 
 ### Costs
 For agencies, white label pricing is wholesale and quoted per agency after a short call, based on the services you resell and the number of client accounts. You set your own retail price and keep the margin. For businesses hiring us directly, retail plans are listed on the SEO packages (https://www.rankempire.us/seo-packages/) page. Either way, book a call (https://www.rankempire.us/book-a-call/) and we will tell you plainly whether outsourcing to us makes sense for your situation.
+
+## The full story behind this report
+URL: https://www.rankempire.us/case-studies/1-21k-clicks-28-days/
+
+Q: How much can Google clicks grow in one month of SEO?
+A: In this client account, clicks from Google Search rose from 636 to 1.21K between one 28 day period and the next, an increase of about 90%. Impressions rose from 51.9K to 133K over the same comparison. The figures come from the comparison view in the client's own Search Console.
+
+A client account where clicks from Google nearly doubled from one 28 day period to the next, while impressions grew to more than two and a half times their earlier level.
+
+### The result in numbers
+In the latest 28 days the site received 1,210 clicks from Google Search and was shown 133,000 times. In the 28 days before that it received 636 clicks and was shown 51,900 times. Clicks are up by about 90% and impressions are about 2.6 times the earlier figure.
+
+### What the comparison shows
+Impressions grew faster than clicks. That is the usual order: Google first shows a site for more searches, often at lower positions, and clicks follow as those positions improve. Here both moved in the same month, which means the new visibility is already close enough to the top of the results to be clicked.
+
+### What these numbers mean, honestly
+This is one month compared with the month before it, not a long record. A single comparison can be helped by season or by one page doing well, so we treat it as a strong month and not as a trend until the following months confirm it. The report was shared with us in December 2026.
+
+### What this report does not show
+The image is the comparison summary from Search Console: total clicks and total impressions for the last 28 days and for the 28 days before. It does not show the daily graph, the click-through rate, the average position or the searches behind the totals, so we do not quote any of those here. Reports with the full graph are on our case studies (https://www.rankempire.us/case-studies/) page.
+
+### The program behind it
+Every RankEmpire account runs on the same program. It starts with a full SEO audit (https://www.rankempire.us/seo-audit/) and a 90-day roadmap that ranks the work by impact. Then comes the work itself: technical SEO (https://www.rankempire.us/technical-seo/) so Google can crawl and index every important page, content SEO (https://www.rankempire.us/content-seo/) that matches each page to the words buyers type, and answer-first sections and schema so the pages can be quoted by answer boxes and AI search (see our AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/)). Results are reviewed every month in Search Console. We do not publish this client's name or the page-level details of the account.
+
+### How this result is verified
+The image on this page is taken from the client's own Google Search Console, shown as Search Console displays it. No number has been edited and nothing is estimated. Clicks and impressions are counted by Google, not by us. The growth figures in the text are worked out from the two totals in the image. We share Search Console access or screenshots only with the client's permission. You can see the other reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
+## The full story behind this report
+URL: https://www.rankempire.us/case-studies/18-9k-clicks-28-days/
+
+Q: Can an established site still grow its Google traffic?
+A: Yes. This client account already earned 12.5K clicks every 28 days, and in the next 28 days it earned 18.9K, about 51% more. Impressions rose from 1.55M to 2.17M, about 40% more. The figures come from the comparison view in the client's own Google Search Console.
+
+A large client account that was already earning 12.5K clicks every 28 days and added about half as much again in the next period.
+
+### The result in numbers
+In the latest 28 days the site received 18,900 clicks from Google Search and was shown 2.17 million times. In the 28 days before that it received 12,500 clicks from 1.55 million impressions. Clicks are up by about 51% and impressions by about 40%.
+
+### What the comparison shows
+Clicks grew faster than impressions. When that happens, the site is not only being shown more often, it is also being chosen more often when it is shown. That points to better positions or better titles and descriptions on searches the site already appeared for, as well as new searches.
+
+### What these numbers mean, honestly
+Growth is harder on a large base. Adding 6,400 clicks in a month to a site that already had 12,500 takes more than a single lucky page. It is still one month against the month before, so season and news can play a part, and we do not claim the whole increase as our work without the longer record. The report was shared with us in December 2026.
+
+### What this report does not show
+The image is the comparison summary from Search Console: total clicks and total impressions for the last 28 days and for the 28 days before. It does not show the daily graph, the click-through rate, the average position or the searches behind the totals, so we do not quote any of those here. Reports with the full graph are on our case studies (https://www.rankempire.us/case-studies/) page.
+
+### The program behind it
+Every RankEmpire account runs on the same program. It starts with a full SEO audit (https://www.rankempire.us/seo-audit/) and a 90-day roadmap that ranks the work by impact. Then comes the work itself: technical SEO (https://www.rankempire.us/technical-seo/) so Google can crawl and index every important page, content SEO (https://www.rankempire.us/content-seo/) that matches each page to the words buyers type, and answer-first sections and schema so the pages can be quoted by answer boxes and AI search (see our AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/)). Results are reviewed every month in Search Console. We do not publish this client's name or the page-level details of the account.
+
+### How this result is verified
+The image on this page is taken from the client's own Google Search Console, shown as Search Console displays it. No number has been edited and nothing is estimated. Clicks and impressions are counted by Google, not by us. The growth figures in the text are worked out from the two totals in the image. We share Search Console access or screenshots only with the client's permission. You can see the other reports on our case studies (https://www.rankempire.us/case-studies/) page.
+
+## The full story behind this report
+URL: https://www.rankempire.us/case-studies/487-clicks-28-days/
+
+Q: How fast can a site go from almost no Google traffic to real visits?
+A: In this client account, clicks from Google Search went from 39 to 487 between one 28 day period and the next, and impressions went from 2.89K to 146K. That is about 12 times the clicks and about 50 times the impressions. The figures come from the client's own Search Console comparison.
+
+A client account that Google had barely been showing. In one 28 day period impressions went from under 3,000 to 146,000 and clicks from 39 to 487.
+
+### The result in numbers
+In the latest 28 days the site received 487 clicks from Google Search and was shown 146,000 times. In the 28 days before that it received 39 clicks and was shown 2,890 times. Clicks are about 12 times the earlier figure and impressions about 50 times.
+
+### What the comparison shows
+The earlier period is a site Google hardly showed at all: about 100 impressions a day. The later period averages more than 5,000 a day. A change of that size in one month usually means Google has started indexing and testing many more pages, not that a few pages moved up a little.
+
+### What these numbers mean, honestly
+The growth figures look dramatic because the starting point was close to zero, and we say so plainly. 487 clicks from 146,000 impressions is a click rate of about 0.3%, which tells us most of the new impressions are still on deep pages of the results. This is the visibility stage. The next job is to move the best of those searches toward page one, where clicks happen. The report was shared with us in December 2026.
+
+### What this report does not show
+The image is the comparison summary from Search Console: total clicks and total impressions for the last 28 days and for the 28 days before. It does not show the daily graph, the click-through rate, the average position or the searches behind the totals, so we do not quote any of those here. Reports with the full graph are on our case studies (https://www.rankempire.us/case-studies/) page.
+
+### The program behind it
+Every RankEmpire account runs on the same program. It starts with a full SEO audit (https://www.rankempire.us/seo-audit/) and a 90-day roadmap that ranks the work by impact. Then comes the work itself: technical SEO (https://www.rankempire.us/technical-seo/) so Google can crawl and index every important page, content SEO (https://www.rankempire.us/content-seo/) that matches each page to the words buyers type, and answer-first sections and schema so the pages can be quoted by answer boxes and AI search (see our AEO experts (https://www.rankempire.us/aeo-experts/) and GEO experts (https://www.rankempire.us/geo-experts/)). Results are reviewed every month in Search Console. We do not publish this client's name or the page-level details of the account.
+
+### How this result is verified
+The image on this page is taken from the client's own Google Search Console, shown as Search Console displays it. No number has been edited and nothing is estimated. Clicks and impressions are counted by Google, not by us. The growth figures in the text are worked out from the two totals in the image. We share Search Console access or screenshots only with the client's permission. You can see the other reports on our case studies (https://www.rankempire.us/case-studies/) page.
 
 # Blog posts
 

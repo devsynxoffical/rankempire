@@ -32,7 +32,7 @@ Quick answer
 
 Google Business Profile optimization is the work of making your profile the most relevant and trusted result for local searches: the right primary and secondary categories, complete services and attributes, regular photos and posts, a steady flow of reviews with replies, answered Q&A and accurate hours. It is the single biggest lever in the Google map pack, and RankEmpire manages it monthly as part of every local plan.
 
-Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -332,7 +332,7 @@ Your Google Business Profile is often the first thing a local customer sees, and
 
 ### Key facts
 
-Who it is for: businesses that want to rank in the Google Maps pack. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and service setup, photos, posts, Q&A, reviews and grid-based rank tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: businesses that want to rank in the Google Maps pack. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: category and service setup, photos, posts, Q&A, reviews and grid-based rank tracking. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### Choose the right primary category
 

@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO agency that works with Abu Dhabi businesses remotely. We treat Abu Dhabi as its own market, separate from Dubai. The work covers Google Business Profile, service and area pages, reviews and AI search in English and Arabic. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
 
-Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -45,7 +45,7 @@ The numbers behind our Abu Dhabi SEO work come straight from clients' Search Con
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 20 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Guide
 
@@ -85,7 +85,7 @@ Our team works US business hours. Calls are booked in Gulf Standard Time at a ti
 
 ### Results we can show
 
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Abu Dhabi clients.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. These results come from our client work to date and are not from Abu Dhabi clients.
 
 ### More on SEO in the UAE
 

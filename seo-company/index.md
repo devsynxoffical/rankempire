@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is a US-focused SEO company for local businesses, e-commerce brands and SaaS companies, led personally by founder Gaurav Kapoor. Every account gets one senior strategist, a free audit, a 90-day roadmap, month-to-month plans after onboarding, plain-English reporting and results published from Google Search Console rather than mockups.
 
-Updated November 29, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -326,7 +326,7 @@ An SEO company improves how often your business appears in Google, Google Maps a
 
 ### Key facts
 
-Who it is for: local, e-commerce and SaaS businesses choosing an SEO company. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audit, strategy, technical fixes, content, links, local SEO and AI search optimization in one program. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: local, e-commerce and SaaS businesses choosing an SEO company. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: audit, strategy, technical fixes, content, links, local SEO and AI search optimization in one program. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### What does an SEO company do?
 

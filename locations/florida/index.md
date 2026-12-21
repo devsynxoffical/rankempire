@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is a Florida SEO company for businesses in Miami, Tampa and Orlando. We run local SEO, Google Business Profile work, service and area pages, reviews and AI search optimization, planned metro by metro and in English and Spanish where customers need it. Local plans start at $599 a month, with a free audit in 2 business days.
 
-Updated December 9, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Cities in Florida
 
@@ -51,7 +51,7 @@ The numbers behind our Florida SEO work come straight from clients' Search Conso
 - **822K**impressions in 3 monthsHome services company
 - **3.45M**organic clicks in 3 monthsPublisher network
 
-[See all 17 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
+[See all 20 verified reports](https://www.rankempire.us/case-studies/)[Get a free SEO audit](https://www.rankempire.us/contact-us/)
 
 Guide
 
@@ -79,7 +79,7 @@ Local plans start at $599 a month for one location, $1,199 for up to three locat
 
 ### Results we can show
 
-Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one state: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### One statewide SEO partner or a local agency in each city?
 

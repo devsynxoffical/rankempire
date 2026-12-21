@@ -32,7 +32,7 @@ Quick answer
 
 The best Dallas SEO company for you is the one that shows real Search Console results, explains its plan in plain words and prices clearly. Ask every agency for live reports, not screenshots of rankings alone. RankEmpire plans for Dallas start at $599 a month.
 
-Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in Dallas
 
@@ -256,7 +256,7 @@ Ask for real Google Search Console results shared with permission, a named strat
 
 ### What results can a Dallas SEO company show?
 
-Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results are national, not specific to one city: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
 
 ### Should you hire a Dallas SEO agency or a national one?
 

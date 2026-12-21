@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire earns editorial backlinks from real, relevant websites through outreach, digital PR, guest contributions, original data and linkable assets. We do not buy links, use private blog networks or submit to bulk directories, because those get sites filtered. Link building is reported as referring domains and brand mentions, which also drive citations in AI answers.
 
-Updated November 29, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -326,7 +326,7 @@ Links from other websites remain one of the strongest signals Google uses to jud
 
 ### Key facts
 
-Who it is for: sites that need authority to compete. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: relevant editorial links, digital PR and local links, with no paid link schemes. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 17 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
+Who it is for: sites that need authority to compete. Price: Plans from $799 a month (Local), $1,499 (Growth) and $2,999 (Empire), as shown in the pricing section on this page. What is included: relevant editorial links, digital PR and local links, with no paid link schemes. Timeline: Free audit returned in 2 business days, then a 90-day roadmap led by one senior strategist; month to month after a three-month onboarding. Proof: 3.5M+ clicks and 435M+ impressions tracked in client Google Search Console accounts, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page.
 
 ### What makes a good backlink
 
