@@ -447,3 +447,15 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - Design check at 390 and 1366 px on the five pages plus the home page, /locations/washington-dc/ and /seo-tools/serp-checker/: nothing to fix.
 - Noted, not changed: the /seo-consulting/ guide also lists plans from $799, $1,499 and $2,999 (same mismatch as /national-seo/).
 - Queue: /seo-services/ (22 Dec), /technical-seo/, /local-seo/, /seo-company/, /seo-audit/, /saas-seo/, /locations/columbus/ and /locations/washington-dc/ (thin guides, eligible).
+
+## 21 Dec 2026: daily run
+- Search Console 12 to 18 Dec against 5 to 11 Dec: impressions 42,188 against 55,678; clicks 5 against 8; average position about 73 against 68.
+- Drop investigated. It starts on 12 Dec. /seo-tools/keyword-rank-checker/ went from position 53 to 80 and lost its searches inside the top 25; /seo-tools/backlink-checker/ went from about 900 impressions a day to about 60 (most of it one search for another brand's tool, "backlink checker regalseo"). The noindexed US city pages (Houston, Miami, Austin, Kansas City) are leaving the results as planned on 9 Dec.
+- Not caused by the 15 Dec edits: Google last crawled the rank checker on 10 Dec and the backlink checker on 11 Dec, so it has not seen the new title yet. Both pages are indexed, allowed and return 200 with the right canonical. No technical fault found. Cause on Google's side is not confirmed.
+- Google has not recrawled most service and industry pages since 10 or 11 Dec, so the daily changes since 15 Dec are not yet reflected. The white label hub and /white-label-seo/ are indexed (crawled 15 Dec).
+- /saas-seo/: four guide sections added (what is included, what to ask a SaaS SEO company, integration and use-case pages, timelines). Reason: "saas seo company" at 48, "saas seo services" at 59.5; guide was 134 words.
+- /technical-seo/: four guide sections added (what is included, JavaScript rendering, migrations, timelines). Reason: guide was 253 words; description promises rendering and migrations that the guide did not cover.
+- /seo-tools/seo-score-checker/: two guide sections added (how to read the score, score against ranking). Reason: about 100 impressions a day at 80 to 88, many for "check seo ranking", which is a different tool; the new section explains the difference and links to the rank checker.
+- Titles and descriptions unchanged.
+- Design check at 390 and 1366 px on the three pages plus /seo-services/, /locations/canada/toronto/, /blog/how-long-does-seo-take/ and /contact-us/: nothing to fix.
+- Queue: /seo-services/ (22 Dec), /seo-tools/keyword-rank-checker/ (22 Dec, review once Google has crawled the new title), /local-seo/, /seo-company/, /seo-packages/ (no price changes), /seo-tools/backlink-checker/, /seo-tools/keyword-research-tool/.
