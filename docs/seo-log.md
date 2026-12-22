@@ -471,3 +471,15 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - /case-studies/18-9k-clicks-28-days/ (case 19): 18.9K clicks and 2.17M impressions, up from 12.5K and 1.55M.
 - /case-studies/487-clicks-28-days/ (case 20): 487 clicks and 146K impressions, up from 39 and 2.89K.
 - Added to the case studies hub and to the related links of the eight earlier case pages. The published count changed from 17 to 20 verified reports wherever it appears (hub, proof strip and about 44 guide mentions). That count fix changed the last-modified date of about 42 pages; it is a factual correction and does not count as a content edit for the 7-day rule.
+
+## 22 Dec 2026: daily run
+- Search Console 13 to 19 Dec against 6 to 12 Dec: impressions 40,823 against 53,858; clicks 3 against 10; average position about 73 against 68. Daily impressions have held between about 4,800 and 5,700 since 15 Dec (19 Dec 5,341; 20 Dec 5,488), so the fall that began on 12 Dec has levelled off.
+- /seo-services/: three guide sections added (what the ranking services include, how website ranking services are measured, managed service or one-off project). Reason: "search engine ranking service" at 25.3 with 231 impressions, "search engine ranking services" at 29.3, "ranking services" at 35.4, "website ranking services" at 39.2. Last content change 15 Dec (links only).
+- /seo-for-auto-repair/: three guide sections added (first 90 days, specialists and multi-location shops, measuring). Reason: "auto repair seo" at 41.9 (44 impressions), "automotive repair seo" at 44.7 (32 impressions). Last content change 11 Dec.
+- /local-seo/: three guide sections added (what the services include, service-area businesses, reviews). Reason: about 260 impressions a week at 86; guide was 360 words.
+- Titles and descriptions unchanged; they already carry the search terms.
+- Design check at 390 and 1366 px on the three pages plus the home page, /white-label-local-seo/, /seo-tools/backlink-checker/ and /locations/canada/vancouver/: nothing to fix.
+- Not changed: /locations/columbus/ and /locations/washington-dc/ show searches near page 2 and 3 but are in the group kept out of Google since 9 Dec; owner decision. /seo-tools/keyword-rank-checker/ left alone until Google has crawled the 15 Dec title.
+- Noted, not changed: the /local-seo/ guide lists plans from $799 in one place and $599 in another.
+- Weekly report for 14 to 18 Dec delivered to the owner (PDF, dated 18 Dec).
+- Queue: /seo-company/, /seo-audit/, /seo-packages/ (no price changes), /seo-for-cleaning/ (23 Dec, "cleaning company seo" at 43), /seo-tools/backlink-checker/, /seo-tools/keyword-research-tool/, /seo-tools/serp-checker/ ("serp rank checker online" at 40.4, eligible 22 Dec).
