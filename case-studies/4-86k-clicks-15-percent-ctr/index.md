@@ -44,7 +44,7 @@ Quick answer
 
 Between 8 November and 5 December 2026, this client account earned 4.86K clicks from 32.2K impressions in Google Search. That is a 15.1% click-through rate at an average position of 7.5, with 110 to 240 visits a day. In the final 7 days it earned 1.17K clicks. The figures come from the client's Search Console report.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Guide
 

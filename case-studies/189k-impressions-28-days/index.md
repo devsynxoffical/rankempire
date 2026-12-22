@@ -44,7 +44,7 @@ Quick answer
 
 In the 28 days to 5 December 2026, this client account went from no search visibility to 189K impressions in Google Search, at an average position of 24.8. It earned 7 clicks in that time, so this is a visibility result, not a traffic result yet. The figures come from the client's Search Console report.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Guide
 

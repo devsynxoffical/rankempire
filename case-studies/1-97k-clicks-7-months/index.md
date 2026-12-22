@@ -38,7 +38,7 @@ Quick answer
 
 In under seven months, from 18 May to early December 2026, this client account grew from a few clicks a week to 1.97K clicks and 34.9K impressions, with a 5.6% average click-through rate. Daily impressions rose about tenfold, from around 30 to around 300. The figures come from the client's Google Search Console report.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Guide
 

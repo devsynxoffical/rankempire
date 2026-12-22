@@ -38,7 +38,7 @@ Quick answer
 
 In six months, from August 2025 to early February 2026, this client account grew from almost no search visibility to 6.91K clicks and 468K impressions, with an average position of 8.6. Growth was slow for the first three months, then climbed steadily. The numbers come from the client's Google Search Console report.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Guide
 

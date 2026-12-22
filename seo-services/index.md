@@ -30,7 +30,7 @@ Quick answer
 
 RankEmpire offers local SEO, e-commerce SEO, SaaS and B2B SEO, technical SEO, SEO audits, Google Business Profile optimization, content SEO, link building, keyword research, competitor analysis, national, enterprise and international SEO, plus answer engine (AEO) and generative engine (GEO) optimization for AI search. Every plan includes an audit, a 90-day roadmap and monthly reporting.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 22, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -317,7 +317,7 @@ Guide
 
 ## SEO ranking services: how we move rankings that turn into revenue
 
-Key factsWhat is a search engine ranking service?How our SEO ranking service worksWhich SEO service fits your businessWhat ranking results to expect
+Key factsWhat is a search engine ranking service?How our SEO ranking service worksWhich SEO service fits your businessWhat our search engine ranking services includeHow website ranking services are measuredManaged SEO service or a one-off projectWhat ranking results to expect
 
 SEO ranking services are only worth paying for if the rankings bring customers. Our services are organized around the searches that produce calls, leads and sales for your business, measured in Search Console and in your revenue, not in vanity keyword counts.
 
@@ -336,6 +336,18 @@ Every engagement starts with an [SEO audit](https://www.rankempire.us/seo-audit/
 ### Which SEO service fits your business
 
 Local businesses start with [local SEO](https://www.rankempire.us/local-seo/) and the Google Business Profile; online stores with [e-commerce SEO](https://www.rankempire.us/ecommerce-seo/); software companies with [SaaS SEO](https://www.rankempire.us/saas-seo/); and large sites with [enterprise SEO](https://www.rankempire.us/enterprise-seo/). Every plan includes answer engine, generative engine and AI agent optimization for AI search.
+
+### What our search engine ranking services include
+
+Our search engine ranking services cover the full path from a search to a customer. That means a technical audit and fixes, a keyword-to-page map, new and rewritten service pages, [on-page SEO](https://www.rankempire.us/on-page-seo/), content, Google Business Profile work for local firms, and [off-page SEO](https://www.rankempire.us/off-page-seo/) to earn links and mentions. Every plan also prepares your pages for AI answers through [AEO](https://www.rankempire.us/aeo/) and [GEO](https://www.rankempire.us/geo/). You get one plan and one monthly report, not a set of separate projects.
+
+### How website ranking services are measured
+
+A website ranking service should report on four things, in this order: leads and sales from organic search, clicks, impressions, and average position for the searches that matter to your business. Position alone can mislead, because ranking first for a search nobody makes brings no customers. We report from Google Search Console and your analytics each month, and you keep access to both accounts, so every number can be checked.
+
+### Managed SEO service or a one-off project
+
+A managed SEO service suits a business that wants rankings to keep growing: the work continues every month and the plan adapts to what the data shows. A one-off project suits a single need, such as an [SEO audit](https://www.rankempire.us/seo-audit/), a site migration or a [technical SEO](https://www.rankempire.us/technical-seo/) cleanup. Many clients start with the free audit, fix the urgent issues first and then move to a monthly plan once they see the direction.
 
 ### What ranking results to expect
 

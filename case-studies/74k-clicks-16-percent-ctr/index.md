@@ -38,7 +38,7 @@ Quick answer
 
 Over 12 months, from December 2025 to December 2026, this client account earned 74.7K clicks from 465K impressions in Google Search. That is a 16% average click-through rate at an average position of 8, so about one in six appearances in Google became a visit. The figures come from the client's Search Console report.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Guide
 

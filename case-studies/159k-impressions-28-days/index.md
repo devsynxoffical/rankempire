@@ -38,7 +38,7 @@ Quick answer
 
 Between 8 November and 5 December 2026, this client account was shown 159K times in Google Search, and daily impressions rose from about 3,000 to more than 8,000. Average position was 74.9 and the site earned 14 clicks, so this is early visibility, not traffic yet. The figures come from the client's Search Console report.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Guide
 

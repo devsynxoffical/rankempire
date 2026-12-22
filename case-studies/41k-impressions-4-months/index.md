@@ -44,7 +44,7 @@ Quick answer
 
 Across four months, from 9 August to 4 December 2026, this client account earned 171 clicks and 41.7K impressions at an average position of 42.6. For the first three months impressions stayed under 100 a day. In November they climbed past 1,300 a day. The figures come from the client's Google Search Console report.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Guide
 

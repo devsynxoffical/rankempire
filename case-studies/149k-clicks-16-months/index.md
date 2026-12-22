@@ -38,7 +38,7 @@ Quick answer
 
 Across 16 months, from August 2025 to December 2026, this client account earned 149K clicks and 1.03M impressions from Google Search, with a 14.5% average click-through rate and an average position of 11.3. The numbers come straight from the client's Google Search Console performance report, shared with permission.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Guide
 

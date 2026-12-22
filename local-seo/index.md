@@ -32,7 +32,7 @@ Quick answer
 
 Local SEO puts a business in the Google map pack and local organic results for searches near its service area. It includes Google Business Profile optimization, consistent citations, a review system, service and area pages, local links and grid-based rank tracking across the whole area rather than from one address. RankEmpire runs it as a 90-day roadmap, month to month after onboarding.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 22, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -320,7 +320,7 @@ Guide
 
 ## Local SEO services: how to rank in Google Maps and the local pack
 
-Key factsHow Google ranks the local packWhat map SEO services includeMap pack optimization in practiceLocal SEO for multiple locationsHow long local SEO takes
+Key factsHow Google ranks the local packWhat map SEO services includeMap pack optimization in practiceLocal SEO for multiple locationsWhat our local SEO services includeLocal SEO for service-area businessesReviews: what helps local rankingsHow long local SEO takes
 
 Local SEO is the work that puts a business in the Google Maps results and the local pack, the three map listings shown for searches like "plumber near me" or "dentist in Austin". This guide explains what local SEO and map SEO services include, how the local pack is ranked and what results to expect. For plans and prices, see our [local SEO packages](https://www.rankempire.us/seo-packages/local-seo/).
 
@@ -343,6 +343,18 @@ Most gains come from fixing the primary category, adding every service to the pr
 ### Local SEO for multiple locations
 
 Each location needs its own verified profile, its own landing page with unique local detail and consistent details everywhere. Copying one page and swapping the city name rarely works. See how we approach cities like [Chicago](https://www.rankempire.us/locations/chicago/) and [Houston](https://www.rankempire.us/locations/houston/).
+
+### What our local SEO services include
+
+Our local SEO services start with an audit of your Google Business Profile, your website and the businesses that hold the map pack today. From that we fix the profile, build a page for each service and each real service area, correct your business details across directories, set up a review request routine and earn links from local sources. Each month you get a report on calls, direction requests, map visibility and organic leads.
+
+### Local SEO for service-area businesses
+
+Plumbers, cleaners, mobile detailers and other businesses that travel to the customer can hide their address on the Google Business Profile and list the areas they serve instead. The profile still ranks from the location it was verified at, so nearby searches are the easiest to win. To reach the rest of your area, build a useful page for each town or neighborhood you serve, with real jobs, photos and reviews from customers there.
+
+### Reviews: what helps local rankings
+
+Reviews support local rankings and, more directly, decide who gets the call. Three things matter: a steady flow of new reviews, a rating customers trust, and wording that mentions the service and the area. Ask every satisfied customer soon after the job, with a direct link to the review form. Reply to every review, good or bad. Never buy reviews or offer rewards for them: both break Google's rules and can get reviews removed.
 
 ### How long local SEO takes
 
