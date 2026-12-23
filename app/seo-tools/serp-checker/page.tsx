@@ -4,6 +4,8 @@ import Preloader from '@/components/layout/Preloader';
 import Header from '@/components/layout/Header';
 import MobileMenu from '@/components/layout/MobileMenu';
 import Footer from '@/components/layout/Footer';
+import ToolCta from '@/components/sections/ToolCta';
+import QuickAnswer from '@/components/seo/QuickAnswer';
 import DeepGuide from '@/components/sections/DeepGuide';
 import OrgSchema from '@/components/seo/OrgSchema';
 import PageHero from '@/components/pages/seo-tools__serp-checker/PageHero';
@@ -16,11 +18,11 @@ import Robo from '@/components/sections/Robo';
 
 export const metadata: Metadata = {
   title: { absolute: "Free SERP Rank Checker: Check Google Rankings | RankEmpire" },
-  description: "Free SERP rank checker. Preview how your page looks in Google and check where it ranks for any keyword. No sign-up needed.",
+  description: "Free SERP rank checker online: preview how your page looks in Google and check where it ranks for any keyword. No sign-up. Try the SERP checker now.",
   alternates: { canonical: "https://www.rankempire.us/seo-tools/serp-checker/" },
   robots: "index,follow,max-image-preview:large,max-snippet:-1",
-  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Free SERP Rank Checker: Check Google Rankings | RankEmpire", description: "Free SERP rank checker. Preview how your page looks in Google and check where it ranks for any keyword. No sign-up needed.", url: "https://www.rankempire.us/seo-tools/serp-checker/", images: ["https://www.rankempire.us/img/s-tech.webp"] },
-  twitter: { card: 'summary_large_image', title: "Free SERP Rank Checker: Check Google Rankings | RankEmpire", description: "Free SERP rank checker. Preview how your page looks in Google and check where it ranks for any keyword. No sign-up needed." },
+  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Free SERP Rank Checker: Check Google Rankings | RankEmpire", description: "Free SERP rank checker online: preview how your page looks in Google and check where it ranks for any keyword. No sign-up. Try the SERP checker now.", url: "https://www.rankempire.us/seo-tools/serp-checker/", images: ["https://www.rankempire.us/img/s-tech.webp"] },
+  twitter: { card: 'summary_large_image', title: "Free SERP Rank Checker: Check Google Rankings | RankEmpire", description: "Free SERP rank checker online: preview how your page looks in Google and check where it ranks for any keyword. No sign-up. Try the SERP checker now." },
 };
 
 export default function Page() {
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/serp-checker" />
         <How />
+        <ToolCta title="Want more clicks from the rankings you have?" text="A better title and description is the first step. Our team finds the pages that rank but do not get clicked and rewrites them. Start with a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/serp-checker" />
         <Faq />

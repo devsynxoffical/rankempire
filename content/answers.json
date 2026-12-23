@@ -733,5 +733,15 @@
     "q": "How fast can a site go from almost no Google traffic to real visits?",
     "a": "In this client account, clicks from Google Search went from 39 to 487 between one 28 day period and the next, and impressions went from 2.89K to 146K. That is about 12 times the clicks and about 50 times the impressions. The figures come from the client's own Search Console comparison.",
     "description": "Verified Google Search Console comparison from a client account: 487 clicks and 146K impressions in 28 days, up from 39 clicks and 2.89K impressions."
+  },
+  "seo-tools/serp-checker": {
+    "q": "What is a SERP checker and how do I use it?",
+    "a": "A SERP checker shows how your page will look on a Google results page before anyone clicks. Enter your title, keyword, URL and description above to see where Google would cut the text. To check your position, search the keyword in a private window and paste the results into the tool.",
+    "description": "Free SERP rank checker online: preview how your page looks in Google and check where it ranks for any keyword. No sign-up. Try the SERP checker now."
+  },
+  "seo-tools/backlink-checker": {
+    "q": "How do I check the backlinks of my website for free?",
+    "a": "To check your backlinks for free, export your links from Google Search Console under Links, then paste the list into this backlink checker. It counts referring domains, shows which sites link most and breaks down your anchor text. The tool runs in your browser, so the list is not uploaded.",
+    "description": "Free backlink checker tool: check backlinks free with referring domains, anchor text and backlink analysis from your export. Private, no sign-up."
   }
 }

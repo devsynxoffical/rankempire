@@ -173,12 +173,6 @@ export default function Explore() {
               {"Local SEO strategies for 29 US cities, built around how each city searches."}
             </p>
             <div className="lk">
-              <a href="/locations/new-york/" tabIndex={-1}>
-                {"New York"}
-              </a>
-              <a href="/locations/los-angeles/" tabIndex={-1}>
-                {"Los Angeles"}
-              </a>
               <a href="/locations/chicago/" tabIndex={-1}>
                 {"Chicago"}
               </a>
@@ -191,53 +185,11 @@ export default function Explore() {
               <a href="/locations/miami/" tabIndex={-1}>
                 {"Miami"}
               </a>
-              <a href="/locations/sacramento/" tabIndex={-1}>
-                {"Sacramento"}
-              </a>
-              <a href="/locations/kansas-city/" tabIndex={-1}>
-                {"Kansas City"}
-              </a>
-              <a href="/locations/fort-worth/" tabIndex={-1}>
-                {"Fort Worth"}
-              </a>
-              <a href="/locations/milwaukee/" tabIndex={-1}>
-                {"Milwaukee"}
-              </a>
-              <a href="/locations/philadelphia/" tabIndex={-1}>
-                {"Philadelphia"}
-              </a>
               <a href="/locations/columbus/" tabIndex={-1}>
                 {"Columbus"}
               </a>
-              <a href="/locations/baltimore/" tabIndex={-1}>
-                {"Baltimore"}
-              </a>
-              <a href="/locations/washington-dc/" tabIndex={-1}>
-                {"Washington DC"}
-              </a>
-              <a href="/locations/manhattan/" tabIndex={-1}>
-                {"Manhattan"}
-              </a>
-              <a href="/locations/nashville/" tabIndex={-1}>
-                {"Nashville"}
-              </a>
-              <a href="/locations/tampa/" tabIndex={-1}>
-                {"Tampa"}
-              </a>
-              <a href="/locations/brooklyn/" tabIndex={-1}>
-                {"Brooklyn"}
-              </a>
-              <a href="/locations/phoenix/" tabIndex={-1}>
-                {"Phoenix"}
-              </a>
               <a href="/locations/san-diego/" tabIndex={-1}>
                 {"San Diego"}
-              </a>
-              <a href="/locations/san-francisco/" tabIndex={-1}>
-                {"San Francisco"}
-              </a>
-              <a href="/locations/austin/" tabIndex={-1}>
-                {"Austin"}
               </a>
             </div>
             <a className="all" href="/locations/" tabIndex={-1}>

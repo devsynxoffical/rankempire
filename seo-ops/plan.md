@@ -31,7 +31,7 @@ Tool pages: every free tool gets a service call to action (one page a day; rank 
 ## City pages: NEEDS APPROVAL
 The brief asks for the 5 best city pages to become unique pages with real local proof and the rest to stay out of Google.
 - Already indexable and unique: Chicago, Dallas, San Diego.
-- Proposal for the other two: Houston (6,112 impressions in 28 days, "seo company near me" at 21.2) and Columbus (1,878 impressions, four searches between 14 and 29). Both are kept out of Google today. To return them: rewrite to at least 1,500 unique words, then remove the noindex.
+- The other two: the owner's SEO plan names Houston (6,112 impressions in 28 days, "seo company near me" at 21.2) and Miami (4,654 impressions, 1 click). Both are kept out of Google today. To return them: rewrite to at least 1,500 unique words, then remove the noindex. Columbus (1,878 impressions, four searches between 14 and 29) is the reserve.
 - Real local proof is missing for all five: [[TODO: owner input: a named client, result, review or photo from each city]]. Without it the pages can only carry local market facts.
 - The other 24 US city pages and 3 state pages stay out of Google. No new city pages.
 - International city pages (8): keep Toronto and Vancouver and deepen them. Proposal for Melbourne, Sydney, London, Manchester, Dubai and Abu Dhabi: keep indexed until 31 Jan 2027, then keep only those with a search inside the top 30.
@@ -51,7 +51,9 @@ The brief asks for the 5 best city pages to become unique pages with real local 
 
 ## Cleanup list (max 30 URLs a day)
 - Done 23 Dec: header and mobile menu.
-- Open: body links to the 29 city and state pages kept out of Google, on about 60 pages (industry city lists, related links, /locations/ hub, 3 blog and company pages). If Houston and Columbus are approved to return, their links stay.
+- Done 23 Dec: 664 body links to 26 hidden city and state pages removed from industry city lists and related links.
+- Open: links to hidden pages in guide text, 2 blog posts, /about-us/ and the /locations/ hub; links to Houston, Miami and Columbus stay until the city list is decided.
+- Open: the 8 noindex, 2 404 and 13 "alternative page with canonical" URLs reported in Search Console. [[TODO: owner input: the URL lists]]. None of them is in the sitemap or linked as a 404 in the current build.
 
 ## Data still needed from the owner
 - Search Console exports in seo-ops/data/: Queries.csv, Pages.csv, Countries.csv and the Page indexing "not indexed" lists (56 URLs). Positions here come from the connected Search Console property; the not indexed lists cannot be read that way.

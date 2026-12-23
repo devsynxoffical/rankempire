@@ -39,7 +39,7 @@ export default function Faq() {
             </div>
             <div>
               <b>
-                {"2"}
+                {"5"}
               </b>
               <span>
                 {"questions answered"}
@@ -61,7 +61,7 @@ export default function Faq() {
               <button type="button" className="on" data-c="all">
                 {"All"}
                 <b>
-                  {"2"}
+                  {"5"}
                 </b>
               </button>
             </div>
@@ -88,7 +88,7 @@ export default function Faq() {
                 <em>
                   {"01"}
                 </em>
-                {" / 2"}
+                {" / 5"}
               </span>
               <div className="fx-nav">
                 <button type="button" id="fxp" aria-label="Previous question">
@@ -116,7 +116,7 @@ export default function Faq() {
         </div>
         {"\n"}
       </div>
-      <script dangerouslySetInnerHTML={{ __html: "window.FXDATA=[{\"c\": \"general\", \"q\": \"Where do I get a backlink export?\", \"a\": \"Google Search Console, under Links, lets you export top linking sites for free. Paid tools like Ahrefs and Semrush provide fuller exports.\", \"t\": [\"Plain English\", \"Free audit\", \"No contracts\"]}, {\"c\": \"general\", \"q\": \"What is a healthy anchor text mix?\", \"a\": \"Most natural profiles are led by brand and URL anchors, with a smaller share of exact match keywords.\", \"t\": [\"Plain English\", \"Free audit\", \"No contracts\"]}];window.FXMAIL=\"hello@rankempire.com\"" }} />
+      <script dangerouslySetInnerHTML={{ __html: "window.FXDATA=[{\"c\": \"general\", \"q\": \"Where do I get a backlink export?\", \"a\": \"Google Search Console, under Links, lets you export top linking sites for free. Paid tools like Ahrefs and Semrush provide fuller exports.\", \"t\": [\"Plain English\", \"Free audit\", \"No contracts\"]}, {\"c\": \"general\", \"q\": \"What is a healthy anchor text mix?\", \"a\": \"Most natural profiles are led by brand and URL anchors, with a smaller share of exact match keywords.\", \"t\": [\"Plain English\", \"Free audit\", \"No contracts\"]}, {\"c\": \"general\", \"t\": [\"Plain English\", \"Free audit\", \"No contracts\"], \"q\": \"Is this backlink checker free?\", \"a\": \"Yes. The backlink checker is free and needs no sign-up. It runs entirely in your browser, so the link list you paste is not uploaded or stored. There is no limit on how often you use it. If you want an expert to review your link profile, you can request a free SEO audit from RankEmpire.\"}, {\"c\": \"general\", \"t\": [\"Plain English\", \"Free audit\", \"No contracts\"], \"q\": \"Can it find the backlinks of any website?\", \"a\": \"No. This tool analyzes a link export that you paste in, such as the Links report from Google Search Console. It does not crawl the web, so it cannot look up the backlinks of a domain you do not have data for. For a competitor, export their links from a paid tool and paste that list here.\"}, {\"c\": \"general\", \"t\": [\"Plain English\", \"Free audit\", \"No contracts\"], \"q\": \"How many backlinks do I need to rank?\", \"a\": \"There is no fixed number. What matters is how many different, relevant websites link to you compared with the pages that rank above you. Ten links from real sites in your industry or city usually help more than hundreds from automated directories, which Google tends to ignore. Count referring domains, not total links.\"}];window.FXMAIL=\"hello@rankempire.com\"" }} />
     </section>
   );
 }

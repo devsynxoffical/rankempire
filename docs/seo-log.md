@@ -492,3 +492,4 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - /seo-tools/keyword-rank-checker/: service call to action under the tool.
 - Design check at 390 and 1366 px on the three pages plus the home page, /seo-for-hvac/, /locations/chicago/ and /blog/: nothing to fix.
 - Waiting on the owner: see seo-ops/plan.md (city pages, package page merge, exports, keyword data, prices).
+- Second pass, same day: rank checker title and description, SERP checker and backlink checker (direct answer, service call to action, FAQs), 664 body links to hidden city pages removed. Daily scheduled run switched to the recovery loop. Details in seo-ops/daily/2026-12-23.md.
