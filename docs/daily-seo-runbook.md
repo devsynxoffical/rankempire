@@ -53,3 +53,5 @@ The owner's "Daily SEO Recovery" brief of 23 Dec now leads. Where it differs fro
 - Mark missing facts as [[TODO: owner input]]. Never invent local proof.
 - Every Monday: refresh keywords.csv and report positions, clicks, impressions, CTR and indexed pages against last week.
 - International city pages come from scripts/intl_cities.py through scripts/gen-global.py. That generator also rewrites the /seo-experts/ and /aeo-experts/ guides, so restore those two from git after running it.
+- From 24 Dec 2026 the run starts at 10:50 Asia/Karachi. First step each day: write seo-ops/daily/YYYY-MM-DD-prompt.md (per page: URL, main keyword, current position and impressions, exact changes, checks to pass) from fresh Search Console data, the plan and the log, then carry it out.
+- After the deploy, open every changed page and the homepage on the live site at mobile and desktop width: status 200, right title and canonical, schema parses, no broken internal links, no console errors, layout fine. Fix or restore in the same run and check again. Report each page as "live and checked" or say exactly what stopped it. Items waiting for approval stay unshipped.
