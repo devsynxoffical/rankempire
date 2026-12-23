@@ -419,6 +419,7 @@ for ck, P in CITIES.items():
      (f'{P["name"]} areas we plan for', P['areas']),
      ('Local directories, reviews and trust signals', P['trust']),
      (f'A first 90 days in {P["name"]}', P['plan']),
+    ] + P.get('extra', []) + [
      ('What it costs', COST.format(extra=USD)),
      ('Working together across time zones', CO['tz'] + ' You can [book a free call](/book-a-call/) at a time that suits you.'),
      ('Results we can show', RESULTS + f' These results come from our client work to date and are not from {P["name"]} clients.'),

@@ -4,6 +4,7 @@ import Preloader from '@/components/layout/Preloader';
 import Header from '@/components/layout/Header';
 import MobileMenu from '@/components/layout/MobileMenu';
 import Footer from '@/components/layout/Footer';
+import ToolCta from '@/components/sections/ToolCta';
 import DeepGuide from '@/components/sections/DeepGuide';
 import OrgSchema from '@/components/seo/OrgSchema';
 import QuickAnswer from '@/components/seo/QuickAnswer';
@@ -40,6 +41,7 @@ export default function Page() {
         <Section />
         <QuickAnswer slug="seo-tools/keyword-rank-checker" />
         <How />
+        <ToolCta title="Not on page 1 for your keyword?" text="This tool shows where you rank. Our team works on moving you up: a free SEO audit, returned in 2 business days, shows what is holding the page back and what to fix first." />
         <More />
         <DeepGuide slug="seo-tools/keyword-rank-checker" />
         <Faq />

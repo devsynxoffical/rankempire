@@ -2995,3 +2995,10 @@ main>section.x,main>section.ytb,main>section.fxs,main>section.pmq,main>section.r
 .nh .word span[data-l]::before{content:attr(data-l)}
 .nh .nh-wordbox{margin:0;position:relative}
 .nh h1.nh-h1{font-family:var(--fd);font-weight:600;font-size:clamp(21px,1.9vw,28px);line-height:1.16;letter-spacing:-.02em;color:#fff;margin:0 0 14px;max-width:24ch}
+.tool-cta{background:#101828;color:#fff;padding:clamp(32px,4vw,48px) 0}
+.tool-cta-in{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.tool-cta h2{color:#fff;font-size:clamp(22px,2.4vw,30px);margin:0 0 6px}
+.tool-cta p{color:#d5dbe6;margin:0;max-width:60ch}
+.tool-cta-b{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.tool-cta-l{color:#fff;text-decoration:underline;font-weight:600}
+@media print{.tool-cta{display:none}}

@@ -507,92 +507,14 @@ export default function Header({ active = '' }: { active?: string }) {
             </a>
             <div className="dd" role="menu" style={{width: "min(720px,calc(100vw - 32px))"} as React.CSSProperties}>
               <div className="ddg dsl" style={{gridTemplateColumns: "repeat(3,1fr)", gap: "2px 16px"} as React.CSSProperties}>
-                <a href="/locations/new-york/">
-                  {"SEO Company in New York"}
-                </a>
-                <a href="/locations/los-angeles/">
-                  {"SEO Company in Los Angeles"}
-                </a>
                 <a href="/locations/chicago/">
                   {"SEO Company in Chicago"}
-                </a>
-                <a href="/locations/houston/">
-                  {"SEO Company in Houston"}
                 </a>
                 <a href="/locations/dallas/">
                   {"SEO Company in Dallas"}
                 </a>
-                <a href="/locations/miami/">
-                  {"SEO Company in Miami"}
-                </a>
-                <a href="/locations/sacramento/">
-                  {"SEO Company in Sacramento"}
-                </a>
-                <a href="/locations/kansas-city/">
-                  {"SEO Company in Kansas City"}
-                </a>
-                <a href="/locations/fort-worth/">
-                  {"SEO Company in Fort Worth"}
-                </a>
-                <a href="/locations/milwaukee/">
-                  {"SEO Company in Milwaukee"}
-                </a>
-                <a href="/locations/philadelphia/">
-                  {"SEO Company in Philadelphia"}
-                </a>
-                <a href="/locations/columbus/">
-                  {"SEO Company in Columbus"}
-                </a>
-                <a href="/locations/baltimore/">
-                  {"SEO Company in Baltimore"}
-                </a>
-                <a href="/locations/washington-dc/">
-                  {"SEO Company in Washington DC"}
-                </a>
-                <a href="/locations/manhattan/">
-                  {"SEO Company in Manhattan"}
-                </a>
-                <a href="/locations/nashville/">
-                  {"SEO Company in Nashville"}
-                </a>
-                <a href="/locations/tampa/">
-                  {"SEO Company in Tampa"}
-                </a>
-                <a href="/locations/brooklyn/">
-                  {"SEO Company in Brooklyn"}
-                </a>
-                <a href="/locations/phoenix/">
-                  {"SEO Company in Phoenix"}
-                </a>
                 <a href="/locations/san-diego/">
                   {"SEO Company in San Diego"}
-                </a>
-                <a href="/locations/san-francisco/">
-                  {"SEO Company in San Francisco"}
-                </a>
-                <a href="/locations/austin/">
-                  {"SEO Company in Austin"}
-                </a>
-                <a href="/locations/atlanta/">
-                  {"SEO Company in Atlanta"}
-                </a>
-                <a href="/locations/seattle/">
-                  {"SEO Company in Seattle"}
-                </a>
-                <a href="/locations/denver/">
-                  {"SEO Company in Denver"}
-                </a>
-                <a href="/locations/boston/">
-                  {"SEO Company in Boston"}
-                </a>
-                <a href="/locations/las-vegas/">
-                  {"SEO Company in Las Vegas"}
-                </a>
-                <a href="/locations/charlotte/">
-                  {"SEO Company in Charlotte"}
-                </a>
-                <a href="/locations/orlando/">
-                  {"SEO Company in Orlando"}
                 </a>
                 <a href="/locations/uk/">
                   {"SEO Agency for the UK"}
@@ -608,6 +530,30 @@ export default function Header({ active = '' }: { active?: string }) {
                 </a>
                 <a href="/locations/uae/">
                   {"SEO Agency for Dubai and the UAE"}
+                </a>
+                <a href="/locations/canada/toronto/">
+                  {"SEO Company in Toronto"}
+                </a>
+                <a href="/locations/canada/vancouver/">
+                  {"SEO Company in Vancouver"}
+                </a>
+                <a href="/locations/uk/london/">
+                  {"SEO Company in London"}
+                </a>
+                <a href="/locations/uk/manchester/">
+                  {"SEO Company in Manchester"}
+                </a>
+                <a href="/locations/australia/sydney/">
+                  {"SEO Company in Sydney"}
+                </a>
+                <a href="/locations/australia/melbourne/">
+                  {"SEO Company in Melbourne"}
+                </a>
+                <a href="/locations/uae/dubai/">
+                  {"SEO Company in Dubai"}
+                </a>
+                <a href="/locations/uae/abu-dhabi/">
+                  {"SEO Company in Abu Dhabi"}
                 </a>
               </div>
               <div className="dfoot">

@@ -44,3 +44,12 @@ If the data gives no reason to change anything, or nothing is eligible under the
 - Confirm the white label promises (NDA, no client contact, branded reports, no setup fee, 2-day sample audit, snapshot ownership, Meta creative).
 - Mark whatsapp_click, generate_lead, book_call_click and email_click as key events in GA4.
 - US phone, US address, business email on the domain; $599 or $799 price; hosting firewall for Bingbot and GPTBot; team bios and photos; named client results and reviews for Dallas, Chicago and San Diego.
+
+## Update 23 Dec 2026: recovery brief
+The owner's "Daily SEO Recovery" brief of 23 Dec now leads. Where it differs from the steps above, follow it:
+- Order each day: 1. clean (links to 404, redirect or noindex URLs, sitemap, approved plan actions; max 30 URLs), 2. push 3 striking-distance pages (positions 4 to 30, most impressions, not edited in 7 days: title under 60 characters with the keyword first, description 140 to 155 with a call to action, 40 to 60 word answer under the H1, missing subtopics, 4 to 6 FAQs with schema, 3 or more internal links in), 3. one intent fix (tool pages funnel to a service call to action; no new city pages), 4. one new page only with a measured keyword, 5. AEO and GEO, 6. report.
+- Records live in seo-ops/: log.md (7-day rule), pages.csv (python3 scripts/seo-inventory.py after a build), keywords.csv, plan.md, daily/YYYY-MM-DD.md. Keep docs/seo-log.md as the long history with one short entry a day.
+- Ask before: deleting pages, changing URLs, robots.txt, sitemap structure, noindex changes, merges. Approved items are in seo-ops/plan.md.
+- Mark missing facts as [[TODO: owner input]]. Never invent local proof.
+- Every Monday: refresh keywords.csv and report positions, clicks, impressions, CTR and indexed pages against last week.
+- International city pages come from scripts/intl_cities.py through scripts/gen-global.py. That generator also rewrites the /seo-experts/ and /aeo-experts/ guides, so restore those two from git after running it.

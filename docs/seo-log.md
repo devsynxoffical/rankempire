@@ -483,3 +483,12 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - Noted, not changed: the /local-seo/ guide lists plans from $799 in one place and $599 in another.
 - Weekly report for 14 to 18 Dec delivered to the owner (PDF, dated 18 Dec).
 - Queue: /seo-company/, /seo-audit/, /seo-packages/ (no price changes), /seo-for-cleaning/ (23 Dec, "cleaning company seo" at 43), /seo-tools/backlink-checker/, /seo-tools/keyword-research-tool/, /seo-tools/serp-checker/ ("serp rank checker online" at 40.4, eligible 22 Dec).
+
+## 23 Dec 2026: recovery brief, setup and first loop
+- Owner's "Daily SEO Recovery" brief adopted for this site. Records are now in seo-ops/ (log, page inventory, keywords, plan, daily reports); the runbook has the new order of work.
+- Inventory: 200 pages, 170 indexable and in the sitemap, 30 kept out of Google. Sitemap clean, no broken links, no canonical mismatches.
+- Cleaned: header and mobile menu no longer link to 26 city pages kept out of Google; the 8 indexable international city pages were added.
+- /locations/canada/toronto/ and /locations/canada/vancouver/: new titles and descriptions, new sections and 2 more FAQs each (details and before positions in seo-ops/log.md).
+- /seo-tools/keyword-rank-checker/: service call to action under the tool.
+- Design check at 390 and 1366 px on the three pages plus the home page, /seo-for-hvac/, /locations/chicago/ and /blog/: nothing to fix.
+- Waiting on the owner: see seo-ops/plan.md (city pages, package page merge, exports, keyword data, prices).

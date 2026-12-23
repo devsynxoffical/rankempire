@@ -160,92 +160,14 @@ export default function MobileMenu() {
           <a href="/locations/">
             {"Locations"}
           </a>
-          <a href="/locations/new-york/">
-            {"New York"}
-          </a>
-          <a href="/locations/los-angeles/">
-            {"Los Angeles"}
-          </a>
           <a href="/locations/chicago/">
             {"Chicago"}
-          </a>
-          <a href="/locations/houston/">
-            {"Houston"}
           </a>
           <a href="/locations/dallas/">
             {"Dallas"}
           </a>
-          <a href="/locations/miami/">
-            {"Miami"}
-          </a>
-          <a href="/locations/sacramento/">
-            {"Sacramento"}
-          </a>
-          <a href="/locations/kansas-city/">
-            {"Kansas City"}
-          </a>
-          <a href="/locations/fort-worth/">
-            {"Fort Worth"}
-          </a>
-          <a href="/locations/milwaukee/">
-            {"Milwaukee"}
-          </a>
-          <a href="/locations/philadelphia/">
-            {"Philadelphia"}
-          </a>
-          <a href="/locations/columbus/">
-            {"Columbus"}
-          </a>
-          <a href="/locations/baltimore/">
-            {"Baltimore"}
-          </a>
-          <a href="/locations/washington-dc/">
-            {"Washington DC"}
-          </a>
-          <a href="/locations/manhattan/">
-            {"Manhattan"}
-          </a>
-          <a href="/locations/nashville/">
-            {"Nashville"}
-          </a>
-          <a href="/locations/tampa/">
-            {"Tampa"}
-          </a>
-          <a href="/locations/brooklyn/">
-            {"Brooklyn"}
-          </a>
-          <a href="/locations/phoenix/">
-            {"Phoenix"}
-          </a>
           <a href="/locations/san-diego/">
             {"San Diego"}
-          </a>
-          <a href="/locations/san-francisco/">
-            {"San Francisco"}
-          </a>
-          <a href="/locations/austin/">
-            {"Austin"}
-          </a>
-          <a href="/locations/atlanta/">
-            {"Atlanta"}
-          </a>
-          <a href="/locations/seattle/">
-            {"Seattle"}
-          </a>
-          <a href="/locations/denver/">
-            {"Denver"}
-          </a>
-          <a href="/locations/boston/">
-            {"Boston"}
-          </a>
-          <a href="/locations/las-vegas/">
-            {"Las Vegas"}
-          </a>
-          <a href="/locations/charlotte/">
-            {"Charlotte"}
-          </a>
-          <a href="/locations/orlando/">
-            {"Orlando"}
           </a>
           <a href="/locations/uk/">
             {"SEO Agency for the UK"}
@@ -261,6 +183,30 @@ export default function MobileMenu() {
           </a>
           <a href="/locations/uae/">
             {"SEO Agency for Dubai and the UAE"}
+          </a>
+          <a href="/locations/canada/toronto/">
+            {"SEO Company in Toronto"}
+          </a>
+          <a href="/locations/canada/vancouver/">
+            {"SEO Company in Vancouver"}
+          </a>
+          <a href="/locations/uk/london/">
+            {"SEO Company in London"}
+          </a>
+          <a href="/locations/uk/manchester/">
+            {"SEO Company in Manchester"}
+          </a>
+          <a href="/locations/australia/sydney/">
+            {"SEO Company in Sydney"}
+          </a>
+          <a href="/locations/australia/melbourne/">
+            {"SEO Company in Melbourne"}
+          </a>
+          <a href="/locations/uae/dubai/">
+            {"SEO Company in Dubai"}
+          </a>
+          <a href="/locations/uae/abu-dhabi/">
+            {"SEO Company in Abu Dhabi"}
           </a>
         </div>
       </details>
