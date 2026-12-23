@@ -4,10 +4,10 @@ import RelatedLinks from '@/components/sections/RelatedLinks';
 // strongest page passes authority to them. Update from `npm run pages` as rankings change.
 const ITEMS = [
   { href: '/locations/', label: 'SEO company in the USA' },
-  { href: '/locations/new-york/', label: 'New York SEO company' },
+  { href: '/locations/dallas/', label: 'Dallas SEO company' },
   { href: '/locations/chicago/', label: 'Chicago SEO company' },
   { href: '/locations/houston/', label: 'Houston SEO agency' },
-  { href: '/locations/los-angeles/', label: 'Los Angeles SEO company' },
+  { href: '/locations/san-diego/', label: 'San Diego SEO company' },
   { href: '/seo-consulting/', label: 'SEO consultant services' },
   { href: '/seo-audit/', label: 'SEO audit services' },
   { href: '/aeo/', label: 'Answer engine optimization' },

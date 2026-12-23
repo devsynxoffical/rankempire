@@ -1,7 +1,7 @@
 url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in_sitemap,last_seo_edit,status
-/,home,,RankEmpire: SEO Company in the USA for Google and AI Search,1709,,,yes,yes,2026-12-09,ok
+/,home,,RankEmpire: SEO Company in the USA for Google and AI Search,1708,,,yes,yes,2026-12-23,ok
 /404/,service,,Page not found | RankEmpire | RankEmpire,22,,,no,no,,noindex
-/about-us/,company,,About Us: SEO Built for Compounding Growth | RankEmpire,1765,,,yes,yes,2026-12-21,ok
+/about-us/,company,,About Us: SEO Built for Compounding Growth | RankEmpire,1763,,,yes,yes,2026-12-23,ok
 /aeo-experts/,service,,AEO Experts: Answer Engine Optimization | RankEmpire,1421,,,yes,yes,2026-12-21,ok
 /aeo/,service,,AEO Agency: Answer Engine Optimization | RankEmpire,2486,,,yes,yes,2026-12-21,ok
 /b2b-seo/,service,,B2B SEO Agency: Pipeline From Organic Search | RankEmpire,1820,,,yes,yes,2026-11-26,ok
@@ -57,8 +57,8 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /keyword-research/,service,,Keyword Research Services & Intent Mapping | RankEmpire,2434,,,yes,yes,2026-11-16,ok
 /link-building/,service,,Link Building Services: White Hat Backlinks | RankEmpire,2547,,,yes,yes,2026-12-21,ok
 /local-citation-building/,service,,Local Citation Building Services for Local SEO | RankEmpire,2628,,,yes,yes,2026-12-21,ok
-/local-seo/,service,,Local SEO Services & Google Maps SEO | RankEmpire,3044,,,yes,yes,2026-12-22,ok
-/locations/,location,,SEO Services USA: SEO Companies by City | RankEmpire,1990,1460,26,yes,yes,2026-12-11,ok
+/local-seo/,service,,Local SEO Services & Google Maps SEO | RankEmpire,3044,,,yes,yes,2026-12-23,ok
+/locations/,location,,SEO Services USA: SEO Companies by City | RankEmpire,1990,1460,26,yes,yes,2026-12-23,ok
 /locations/atlanta/,location,,Atlanta SEO Company & SEO Agency | RankEmpire,1975,1254,36,no,no,2026-12-09,noindex
 /locations/austin/,location,,Austin SEO Company & Texas SEO Agency | RankEmpire,2284,1527,33,no,no,2026-12-09,noindex
 /locations/australia/,location,,"SEO Agency Australia: SEO, AEO and GEO | RankEmpire",1273,699,45,yes,yes,2026-12-21,over 40% shared text
@@ -72,9 +72,9 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /locations/canada/toronto/,location,,SEO Company Toronto: SEO Services & Packages | RankEmpire,1575,1011,34,yes,yes,2026-12-23,ok
 /locations/canada/vancouver/,location,,SEO Company Vancouver: SEO Experts & Services | RankEmpire,1455,892,37,yes,yes,2026-12-23,ok
 /locations/charlotte/,location,,Charlotte SEO Company & SEO Expert Services | RankEmpire,2097,1340,36,no,no,2026-12-09,noindex
-/locations/chicago/,location,,Chicago SEO Company for Local Businesses | RankEmpire,3217,2255,29,yes,yes,2026-12-21,ok
+/locations/chicago/,location,,Chicago SEO Company for Local Businesses | RankEmpire,3217,2255,29,yes,yes,2026-12-23,ok
 /locations/columbus/,location,,"Columbus SEO Company & SEO Agency, Ohio | RankEmpire",2086,1246,40,no,no,2026-12-09,noindex
-/locations/dallas/,location,,Dallas SEO Company for DFW Businesses | RankEmpire,2833,1950,31,yes,yes,2026-12-21,ok
+/locations/dallas/,location,,Dallas SEO Company for DFW Businesses | RankEmpire,2833,1950,31,yes,yes,2026-12-23,ok
 /locations/denver/,location,,Denver SEO Company & SEO Agency | RankEmpire,1953,1229,37,no,no,2026-12-09,noindex
 /locations/florida/,location,,"Florida SEO Company: Miami, Tampa and Orlando | RankEmpire",1098,545,50,no,no,2026-12-21,noindex; over 40% shared text; under 600 unique words
 /locations/fort-worth/,location,,"Fort Worth SEO Company & SEO Agency, TX | RankEmpire",2138,1280,40,no,no,2026-12-09,noindex
@@ -92,7 +92,7 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /locations/philadelphia/,location,,Philadelphia SEO Company & Philly SEO Services | RankEmpire,2221,1423,36,no,no,2026-12-09,noindex
 /locations/phoenix/,location,,Phoenix SEO Company for Local Businesses | RankEmpire,2430,1575,35,no,no,2026-12-21,noindex
 /locations/sacramento/,location,,"Sacramento SEO Company & SEO Agency, CA | RankEmpire",2045,1195,41,no,no,2026-12-09,noindex; over 40% shared text
-/locations/san-diego/,location,,San Diego SEO Company & SEO Agency | RankEmpire,2508,1669,33,yes,yes,2026-12-11,ok
+/locations/san-diego/,location,,San Diego SEO Company & SEO Agency | RankEmpire,2505,1666,33,yes,yes,2026-12-23,ok
 /locations/san-francisco/,location,,San Francisco SEO Company & Bay Area Agency | RankEmpire,2194,1383,37,no,no,2026-12-09,noindex
 /locations/seattle/,location,,Seattle SEO Company & SEO Agency | RankEmpire,1977,1231,37,no,no,2026-12-09,noindex
 /locations/tampa/,location,,Tampa SEO Company & SEO Agency | RankEmpire,2207,1426,35,no,no,2026-12-09,noindex
@@ -112,63 +112,63 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /privacy-policy/,service,,Privacy Policy | RankEmpire,136,,,yes,yes,2026-11-16,ok
 /saas-seo/,service,,SaaS SEO Agency for B2B Software Companies | RankEmpire,2764,,,yes,yes,2026-12-21,ok
 /seo-audit/,service,,SEO Audit Services: Free Expert SEO Audit | RankEmpire,2629,,,yes,yes,2026-12-21,ok
-/seo-company/,service,,SEO Company & SEO Agency in the USA | RankEmpire,3153,,,yes,yes,2026-12-21,ok
+/seo-company/,service,,SEO Company & SEO Agency in the USA | RankEmpire,3149,,,yes,yes,2026-12-23,ok
 /seo-consulting/,service,,SEO Consultant for Hire: Audits and Strategy | RankEmpire,3478,,,yes,yes,2026-12-21,ok
 /seo-experts/,service,,SEO Experts: Hire a Senior SEO Team | RankEmpire,1458,,,yes,yes,2026-12-21,ok
-/seo-for-accountants/,industry,,SEO for Accountants and CPA Firms | RankEmpire,2776,2094,24,yes,yes,2026-12-11,ok
-/seo-for-auto-detailing/,industry,,Auto Detailing SEO Company & Car Detailing SEO | RankEmpire,2744,2101,23,yes,yes,2026-11-26,ok
-/seo-for-auto-repair/,industry,,SEO for Auto Repair Shops: Auto Repair SEO | RankEmpire,2933,2289,22,yes,yes,2026-12-22,ok
-/seo-for-bakeries/,industry,,SEO for Bakeries: Bakery SEO Services | RankEmpire,2611,1964,24,yes,yes,2026-12-16,ok
-/seo-for-barbers/,industry,,Barbershop SEO & SEO for Barbers | RankEmpire,2264,1592,29,yes,yes,2026-11-17,ok
-/seo-for-cafes/,industry,,Cafe & Coffee Shop SEO Services | RankEmpire,2654,2015,24,yes,yes,2026-12-15,ok
-/seo-for-car-accident-lawyers/,industry,,Car Accident Lawyer SEO & MVA Landing Pages | RankEmpire,2358,1689,28,yes,yes,2026-11-18,ok
-/seo-for-chiropractors/,industry,,Chiropractic SEO Services for Chiropractors | RankEmpire,2244,1590,29,yes,yes,2026-11-26,ok
-/seo-for-cleaning/,industry,,Cleaning & Carpet Cleaning Company SEO | RankEmpire,2660,1977,25,yes,yes,2026-12-16,ok
-/seo-for-daycares/,industry,,Preschool & Daycare SEO Company | RankEmpire,2421,1748,28,yes,yes,2026-11-18,ok
-/seo-for-dentists/,industry,,Dental SEO Services & SEO for Dentists | RankEmpire,2658,1994,24,yes,yes,2026-12-20,ok
-/seo-for-doctors/,industry,,SEO Services for Doctors & Medical Practices | RankEmpire,2503,1863,25,yes,yes,2026-11-17,ok
-/seo-for-electricians/,industry,,Electrician & Electrical Contractor SEO | RankEmpire,2973,2297,22,yes,yes,2026-12-17,ok
-/seo-for-exotic-car-rental/,industry,,Exotic Car Rental SEO Services | RankEmpire,2258,1583,29,yes,yes,2026-11-26,ok
-/seo-for-fencing-companies/,industry,,Fence Company SEO for Fencing Contractors | RankEmpire,2290,1620,29,yes,yes,2026-11-26,ok
-/seo-for-final-expense-insurance/,industry,,Final Expense & Burial Insurance SEO | RankEmpire,2290,1642,28,yes,yes,2026-11-26,ok
-/seo-for-financial-advisors/,industry,,Financial Advisor SEO & SEO for Advisors | RankEmpire,2249,1587,29,yes,yes,2026-11-26,ok
-/seo-for-flooring-companies/,industry,,SEO for Flooring Companies & Flooring SEO | RankEmpire,2426,1759,27,yes,yes,2026-11-26,ok
-/seo-for-florists/,industry,,Florist SEO & SEO for Flower Shops | RankEmpire,2248,1572,30,yes,yes,2026-11-17,ok
-/seo-for-general-contractors/,industry,,General Contractor SEO Services & Experts | RankEmpire,2255,1582,29,yes,yes,2026-11-26,ok
-/seo-for-gyms/,industry,,Gym SEO & Fitness Studio SEO | RankEmpire,2356,1681,28,yes,yes,2026-11-17,ok
-/seo-for-home-builders/,industry,,Home Builder SEO & SEO for Builders | RankEmpire,2337,1694,27,yes,yes,2026-11-26,ok
-/seo-for-hvac/,industry,,HVAC SEO Services & HVAC SEO Experts | RankEmpire,2791,2115,24,yes,yes,2026-12-15,ok
-/seo-for-insurance/,industry,,Insurance Agency SEO Services for Agents | RankEmpire,2300,1626,29,yes,yes,2026-11-18,ok
-/seo-for-landscaping/,industry,,Landscaping SEO & SEO for Landscapers | RankEmpire,2250,1580,29,yes,yes,2026-11-26,ok
-/seo-for-lawyers/,industry,,Law Firm SEO & SEO for Lawyers | RankEmpire,2682,2005,25,yes,yes,2026-12-20,ok
-/seo-for-limousine-companies/,industry,,Limo Service SEO for Limousine Companies | RankEmpire,2198,1554,29,yes,yes,2026-11-26,ok
-/seo-for-locksmiths/,industry,,Locksmith SEO & SEO for Locksmiths | RankEmpire,2287,1641,28,yes,yes,2026-11-16,ok
-/seo-for-luxury-wedding-businesses/,industry,,Luxury Wedding SEO for Planners & Vendors | RankEmpire,2215,1579,28,yes,yes,2026-11-26,ok
-/seo-for-mass-tort-lawyers/,industry,,Mass Tort Marketing: SEO & Landing Pages | RankEmpire,2227,1577,29,yes,yes,2026-11-18,ok
-/seo-for-med-spas/,industry,,Med Spa SEO Agency: Medspa & Medical Spa SEO | RankEmpire,2549,1906,25,yes,yes,2026-12-16,ok
-/seo-for-movers/,industry,,Moving Company SEO Services for Movers | RankEmpire,2396,1743,27,yes,yes,2026-11-16,ok
-/seo-for-orthodontists/,industry,,Orthodontist SEO & Orthodontic SEO Company | RankEmpire,2305,1660,28,yes,yes,2026-11-17,ok
-/seo-for-painters/,industry,,Painting Company SEO for Painting Contractors | RankEmpire,2756,2082,24,yes,yes,2026-12-15,ok
-/seo-for-personal-injury-lawyers/,industry,,Personal Injury Lawyer SEO & PI Law Firm SEO | RankEmpire,2437,1797,26,yes,yes,2026-11-26,ok
-/seo-for-pest-control/,industry,,Pest Control SEO & SEO for Exterminators | RankEmpire,2319,1649,28,yes,yes,2026-11-16,ok
-/seo-for-photographers/,industry,,Photographer SEO & SEO for Photographers | RankEmpire,2210,1565,29,yes,yes,2026-11-17,ok
-/seo-for-plastic-surgeons/,industry,,Plastic Surgeon SEO & Plastic Surgery SEO | RankEmpire,2245,1591,29,yes,yes,2026-11-26,ok
-/seo-for-plumbers/,industry,,SEO for Plumbers & Plumbing SEO Company | RankEmpire,2775,2135,23,yes,yes,2026-12-16,ok
-/seo-for-pool-service-companies/,industry,,Pool Service SEO Company & Pool Company SEO | RankEmpire,2628,1992,24,yes,yes,2026-12-20,ok
-/seo-for-private-jet-charter/,industry,,Private Jet Charter SEO Services | RankEmpire,2344,1708,27,yes,yes,2026-11-26,ok
-/seo-for-property-management/,industry,,Property Management SEO Services | RankEmpire,2309,1669,27,yes,yes,2026-11-17,ok
-/seo-for-real-estate/,industry,,Real Estate SEO Services for Agents & Brokers | RankEmpire,2392,1755,26,yes,yes,2026-11-26,ok
-/seo-for-restaurants/,industry,,Restaurant SEO Services & Catering SEO | RankEmpire,2339,1690,27,yes,yes,2026-11-17,ok
-/seo-for-roofing/,industry,,Roofing SEO Services & Roofing SEO Experts | RankEmpire,2270,1629,28,yes,yes,2026-11-26,ok
-/seo-for-salons/,industry,,Salon SEO & SEO for Hair Salons | RankEmpire,2365,1691,28,yes,yes,2026-11-26,ok
-/seo-for-therapists/,industry,,Therapist & Counselor SEO Services | RankEmpire,2283,1609,29,yes,yes,2026-11-26,ok
-/seo-for-towing/,industry,,Towing SEO & SEO for Towing Companies | RankEmpire,2264,1597,29,yes,yes,2026-11-26,ok
-/seo-for-tutors/,industry,,Tutoring SEO & SEO for Tutoring Centers | RankEmpire,2408,1723,28,yes,yes,2026-11-26,ok
-/seo-for-veterinarians/,industry,,Veterinary SEO & SEO for Vet Clinics | RankEmpire,2261,1616,28,yes,yes,2026-11-26,ok
-/seo-for-wedding-planners/,industry,,Wedding Planner SEO & SEO for Planners | RankEmpire,2537,1862,26,yes,yes,2026-12-15,ok
-/seo-for-wedding-venues/,industry,,Wedding Venue SEO Services & Marketing | RankEmpire,2255,1608,28,yes,yes,2026-11-26,ok
-/seo-for-yacht-charter/,industry,,Yacht Charter SEO Services & Marketing | RankEmpire,2744,2092,23,yes,yes,2026-12-15,ok
-/seo-for-yoga-studios/,industry,,Yoga Studio SEO & SEO for Yoga Teachers | RankEmpire,2242,1595,29,yes,yes,2026-11-26,ok
+/seo-for-accountants/,industry,,SEO for Accountants and CPA Firms | RankEmpire,2776,2094,24,yes,yes,2026-12-23,ok
+/seo-for-auto-detailing/,industry,,Auto Detailing SEO Company & Car Detailing SEO | RankEmpire,2744,2101,23,yes,yes,2026-12-23,ok
+/seo-for-auto-repair/,industry,,SEO for Auto Repair Shops: Auto Repair SEO | RankEmpire,2933,2289,22,yes,yes,2026-12-23,ok
+/seo-for-bakeries/,industry,,SEO for Bakeries: Bakery SEO Services | RankEmpire,2611,1964,24,yes,yes,2026-12-23,ok
+/seo-for-barbers/,industry,,Barbershop SEO & SEO for Barbers | RankEmpire,2264,1592,29,yes,yes,2026-12-23,ok
+/seo-for-cafes/,industry,,Cafe & Coffee Shop SEO Services | RankEmpire,2653,2014,24,yes,yes,2026-12-23,ok
+/seo-for-car-accident-lawyers/,industry,,Car Accident Lawyer SEO & MVA Landing Pages | RankEmpire,2358,1689,28,yes,yes,2026-12-23,ok
+/seo-for-chiropractors/,industry,,Chiropractic SEO Services for Chiropractors | RankEmpire,2243,1589,29,yes,yes,2026-12-23,ok
+/seo-for-cleaning/,industry,,Cleaning & Carpet Cleaning Company SEO | RankEmpire,2658,1975,25,yes,yes,2026-12-23,ok
+/seo-for-daycares/,industry,,Preschool & Daycare SEO Company | RankEmpire,2420,1747,28,yes,yes,2026-12-23,ok
+/seo-for-dentists/,industry,,Dental SEO Services & SEO for Dentists | RankEmpire,2657,1993,25,yes,yes,2026-12-23,ok
+/seo-for-doctors/,industry,,SEO Services for Doctors & Medical Practices | RankEmpire,2503,1863,25,yes,yes,2026-12-23,ok
+/seo-for-electricians/,industry,,Electrician & Electrical Contractor SEO | RankEmpire,2973,2297,22,yes,yes,2026-12-23,ok
+/seo-for-exotic-car-rental/,industry,,Exotic Car Rental SEO Services | RankEmpire,2258,1583,29,yes,yes,2026-12-23,ok
+/seo-for-fencing-companies/,industry,,Fence Company SEO for Fencing Contractors | RankEmpire,2290,1620,29,yes,yes,2026-12-23,ok
+/seo-for-final-expense-insurance/,industry,,Final Expense & Burial Insurance SEO | RankEmpire,2290,1642,28,yes,yes,2026-12-23,ok
+/seo-for-financial-advisors/,industry,,Financial Advisor SEO & SEO for Advisors | RankEmpire,2249,1587,29,yes,yes,2026-12-23,ok
+/seo-for-flooring-companies/,industry,,SEO for Flooring Companies & Flooring SEO | RankEmpire,2426,1759,27,yes,yes,2026-12-23,ok
+/seo-for-florists/,industry,,Florist SEO & SEO for Flower Shops | RankEmpire,2247,1571,30,yes,yes,2026-12-23,ok
+/seo-for-general-contractors/,industry,,General Contractor SEO Services & Experts | RankEmpire,2254,1581,29,yes,yes,2026-12-23,ok
+/seo-for-gyms/,industry,,Gym SEO & Fitness Studio SEO | RankEmpire,2356,1681,28,yes,yes,2026-12-23,ok
+/seo-for-home-builders/,industry,,Home Builder SEO & SEO for Builders | RankEmpire,2337,1694,27,yes,yes,2026-12-23,ok
+/seo-for-hvac/,industry,,HVAC SEO Services & HVAC SEO Experts | RankEmpire,2791,2115,24,yes,yes,2026-12-23,ok
+/seo-for-insurance/,industry,,Insurance Agency SEO Services for Agents | RankEmpire,2300,1626,29,yes,yes,2026-12-23,ok
+/seo-for-landscaping/,industry,,Landscaping SEO & SEO for Landscapers | RankEmpire,2250,1580,29,yes,yes,2026-12-23,ok
+/seo-for-lawyers/,industry,,Law Firm SEO & SEO for Lawyers | RankEmpire,2681,2004,25,yes,yes,2026-12-23,ok
+/seo-for-limousine-companies/,industry,,Limo Service SEO for Limousine Companies | RankEmpire,2197,1553,29,yes,yes,2026-12-23,ok
+/seo-for-locksmiths/,industry,,Locksmith SEO & SEO for Locksmiths | RankEmpire,2286,1640,28,yes,yes,2026-12-23,ok
+/seo-for-luxury-wedding-businesses/,industry,,Luxury Wedding SEO for Planners & Vendors | RankEmpire,2215,1579,28,yes,yes,2026-12-23,ok
+/seo-for-mass-tort-lawyers/,industry,,Mass Tort Marketing: SEO & Landing Pages | RankEmpire,2227,1577,29,yes,yes,2026-12-23,ok
+/seo-for-med-spas/,industry,,Med Spa SEO Agency: Medspa & Medical Spa SEO | RankEmpire,2547,1904,25,yes,yes,2026-12-23,ok
+/seo-for-movers/,industry,,Moving Company SEO Services for Movers | RankEmpire,2396,1743,27,yes,yes,2026-12-23,ok
+/seo-for-orthodontists/,industry,,Orthodontist SEO & Orthodontic SEO Company | RankEmpire,2305,1660,28,yes,yes,2026-12-23,ok
+/seo-for-painters/,industry,,Painting Company SEO for Painting Contractors | RankEmpire,2756,2082,24,yes,yes,2026-12-23,ok
+/seo-for-personal-injury-lawyers/,industry,,Personal Injury Lawyer SEO & PI Law Firm SEO | RankEmpire,2437,1797,26,yes,yes,2026-12-23,ok
+/seo-for-pest-control/,industry,,Pest Control SEO & SEO for Exterminators | RankEmpire,2318,1648,29,yes,yes,2026-12-23,ok
+/seo-for-photographers/,industry,,Photographer SEO & SEO for Photographers | RankEmpire,2208,1563,29,yes,yes,2026-12-23,ok
+/seo-for-plastic-surgeons/,industry,,Plastic Surgeon SEO & Plastic Surgery SEO | RankEmpire,2243,1589,29,yes,yes,2026-12-23,ok
+/seo-for-plumbers/,industry,,SEO for Plumbers & Plumbing SEO Company | RankEmpire,2775,2135,23,yes,yes,2026-12-23,ok
+/seo-for-pool-service-companies/,industry,,Pool Service SEO Company & Pool Company SEO | RankEmpire,2628,1992,24,yes,yes,2026-12-23,ok
+/seo-for-private-jet-charter/,industry,,Private Jet Charter SEO Services | RankEmpire,2344,1708,27,yes,yes,2026-12-23,ok
+/seo-for-property-management/,industry,,Property Management SEO Services | RankEmpire,2309,1669,27,yes,yes,2026-12-23,ok
+/seo-for-real-estate/,industry,,Real Estate SEO Services for Agents & Brokers | RankEmpire,2391,1754,26,yes,yes,2026-12-23,ok
+/seo-for-restaurants/,industry,,Restaurant SEO Services & Catering SEO | RankEmpire,2339,1690,27,yes,yes,2026-12-23,ok
+/seo-for-roofing/,industry,,Roofing SEO Services & Roofing SEO Experts | RankEmpire,2267,1626,28,yes,yes,2026-12-23,ok
+/seo-for-salons/,industry,,Salon SEO & SEO for Hair Salons | RankEmpire,2363,1689,28,yes,yes,2026-12-23,ok
+/seo-for-therapists/,industry,,Therapist & Counselor SEO Services | RankEmpire,2283,1609,29,yes,yes,2026-12-23,ok
+/seo-for-towing/,industry,,Towing SEO & SEO for Towing Companies | RankEmpire,2263,1596,29,yes,yes,2026-12-23,ok
+/seo-for-tutors/,industry,,Tutoring SEO & SEO for Tutoring Centers | RankEmpire,2406,1721,28,yes,yes,2026-12-23,ok
+/seo-for-veterinarians/,industry,,Veterinary SEO & SEO for Vet Clinics | RankEmpire,2261,1616,28,yes,yes,2026-12-23,ok
+/seo-for-wedding-planners/,industry,,Wedding Planner SEO & SEO for Planners | RankEmpire,2537,1862,26,yes,yes,2026-12-23,ok
+/seo-for-wedding-venues/,industry,,Wedding Venue SEO Services & Marketing | RankEmpire,2254,1607,28,yes,yes,2026-12-23,ok
+/seo-for-yacht-charter/,industry,,Yacht Charter SEO Services & Marketing | RankEmpire,2744,2092,23,yes,yes,2026-12-23,ok
+/seo-for-yoga-studios/,industry,,Yoga Studio SEO & SEO for Yoga Teachers | RankEmpire,2241,1594,29,yes,yes,2026-12-23,ok
 /seo-packages/,package,,SEO Packages & Pricing for Small Business | RankEmpire,1493,756,48,yes,yes,2026-12-21,over 40% shared text
 /seo-packages/ecommerce-seo/,package,,Ecommerce SEO Packages & Pricing | RankEmpire,1354,576,57,yes,yes,2026-11-29,over 40% shared text; under 600 unique words
 /seo-packages/local-seo/,package,,Local SEO Packages & Local SEO Pricing | RankEmpire,1398,683,51,yes,yes,2026-11-29,over 40% shared text

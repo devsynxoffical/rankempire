@@ -2,5 +2,5 @@
 import RelatedLinks from '@/components/sections/RelatedLinks';
 
 export default function Related() {
-  return <RelatedLinks title="Related industries, cities and guides" items={[{"href":"/seo-for-personal-injury-lawyers/","label":"SEO for Personal Injury Lawyers"},{"href":"/seo-for-car-accident-lawyers/","label":"SEO for Car Accident Lawyers"},{"href":"/seo-for-lawyers/","label":"SEO for Lawyers"},{"href":"/locations/brooklyn/","label":"SEO Company in Brooklyn"},{"href":"/locations/tampa/","label":"SEO Company in Tampa"},{"href":"/blog/local-seo-90-day-roadmap/","label":"Guide: Local SEO for Service Businesses"},{"href":"/blog/how-much-does-seo-cost/","label":"Guide: How Much Does SEO Cost in 2026"}]} />;
+  return <RelatedLinks title="Related industries, cities and guides" items={[{"href":"/seo-for-personal-injury-lawyers/","label":"SEO for Personal Injury Lawyers"},{"href":"/seo-for-car-accident-lawyers/","label":"SEO for Car Accident Lawyers"},{"href":"/seo-for-lawyers/","label":"SEO for Lawyers"},{"href":"/locations/chicago/","label":"SEO Company in Chicago"},{"href":"/locations/dallas/","label":"SEO Company in Dallas"},{"href":"/blog/local-seo-90-day-roadmap/","label":"Guide: Local SEO for Service Businesses"},{"href":"/blog/how-much-does-seo-cost/","label":"Guide: How Much Does SEO Cost in 2026"}]} />;
 }
