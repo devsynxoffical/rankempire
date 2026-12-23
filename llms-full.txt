@@ -2164,6 +2164,9 @@ Early movement on branded and low-competition searches in four to eight weeks, m
 ## How to use a free backlink checker to check backlinks and find link opportunities
 URL: https://www.rankempire.us/seo-tools/backlink-checker/
 
+Q: How do I check the backlinks of my website for free?
+A: To check your backlinks for free, export your links from Google Search Console under Links, then paste the list into this backlink checker. It counts referring domains, shows which sites link most and breaks down your anchor text. The tool runs in your browser, so the list is not uploaded.
+
 A backlink checker shows which websites link to yours, which pages they point to and what anchor text they use. Backlinks are still one of the strongest ranking signals in Google, and they increasingly shape which brands AI assistants trust and cite. This free SEO backlink checker tool analyzes a link export privately in your browser, so you can check backlinks without signing up or sharing your data.
 
 ### How to check backlinks for free
@@ -2335,6 +2338,9 @@ Site-wide problems such as blocked crawling, broken sitemaps or duplicate pages 
 
 ## SERP checker: preview your Google result and check where you rank
 URL: https://www.rankempire.us/seo-tools/serp-checker/
+
+Q: What is a SERP checker and how do I use it?
+A: A SERP checker shows how your page will look on a Google results page before anyone clicks. Enter your title, keyword, URL and description above to see where Google would cut the text. To check your position, search the keyword in a private window and paste the results into the tool.
 
 A SERP checker shows what searchers see before they click. Use it to make sure titles and descriptions are not cut off, include the keyword and give people a reason to click. To see where you rank, use the free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/); for a full review of your site, request a free SEO audit (https://www.rankempire.us/seo-audit/) from RankEmpire (https://www.rankempire.us/).
 

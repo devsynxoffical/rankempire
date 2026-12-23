@@ -287,7 +287,7 @@ Locations
 
 We run industry campaigns in all major US metros.
 
-[New York](https://www.rankempire.us/locations/new-york/)[Los Angeles](https://www.rankempire.us/locations/los-angeles/)[Chicago](https://www.rankempire.us/locations/chicago/)[Houston](https://www.rankempire.us/locations/houston/)[Dallas](https://www.rankempire.us/locations/dallas/)[Miami](https://www.rankempire.us/locations/miami/)[Phoenix](https://www.rankempire.us/locations/phoenix/)[San Diego](https://www.rankempire.us/locations/san-diego/)[San Francisco](https://www.rankempire.us/locations/san-francisco/)[Austin](https://www.rankempire.us/locations/austin/)[Atlanta](https://www.rankempire.us/locations/atlanta/)[Seattle](https://www.rankempire.us/locations/seattle/)[Denver](https://www.rankempire.us/locations/denver/)[Boston](https://www.rankempire.us/locations/boston/)[Las Vegas](https://www.rankempire.us/locations/las-vegas/)[Charlotte](https://www.rankempire.us/locations/charlotte/)[Orlando](https://www.rankempire.us/locations/orlando/)
+[Chicago](https://www.rankempire.us/locations/chicago/)[Houston](https://www.rankempire.us/locations/houston/)[Dallas](https://www.rankempire.us/locations/dallas/)[Miami](https://www.rankempire.us/locations/miami/)[San Diego](https://www.rankempire.us/locations/san-diego/)
 
 Guide
 

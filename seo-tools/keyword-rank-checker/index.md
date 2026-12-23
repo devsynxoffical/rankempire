@@ -1,6 +1,6 @@
 ---
-title: "Free Keyword Position & Rank Checker Online | RankEmpire"
-description: "Free keyword position checker online: check where your website ranks in Google for any keyword and who ranks above you. SEO rank tracker, no sign-up."
+title: "Free Keyword Rank Checker & Position Checker | RankEmpire"
+description: "Free keyword rank checker: see where your website ranks in Google for any keyword and who ranks above you. No sign-up. Check your keyword position now."
 url: https://www.rankempire.us/seo-tools/keyword-rank-checker/
 ---
 
@@ -26,7 +26,7 @@ Quick answer
 
 To check your keyword ranking for free, search the keyword in a private browser window from the city you serve, copy the results and paste them into this rank checker. It shows your position and the sites above you. For trends over time, use the average position in Google Search Console.
 
-Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 How to use it
 
