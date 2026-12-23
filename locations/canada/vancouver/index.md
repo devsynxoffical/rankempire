@@ -1,6 +1,6 @@
 ---
-title: "SEO Company Vancouver: Local SEO and AI Search | RankEmpire"
-description: "SEO company for Vancouver businesses: local SEO across Metro Vancouver, Google Maps, reviews and AI search from $599 a month. Free audit."
+title: "SEO Company Vancouver: SEO Experts & Services | RankEmpire"
+description: "SEO company for Vancouver businesses. SEO experts for local SEO across Metro Vancouver, Google Maps and AI search from $599 a month. Get a free audit."
 url: https://www.rankempire.us/locations/canada/vancouver/
 ---
 
@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company that works with Vancouver businesses remotely. We plan Metro Vancouver city by city, because Surrey, Burnaby and Richmond each return their own local results. The work covers Google Business Profile, service and area pages, reviews and AI search. Plans start at $599 a month in US dollars, with a free audit in 2 business days.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -51,7 +51,7 @@ Guide
 
 ## SEO in Vancouver: the local market and the plan
 
-Who it is forHow search works in VancouverVancouver areas we plan forLocal directories, reviews and trust signalsA first 90 days in VancouverWhat it costsWorking together across time zonesResults we can showMore on SEO in Canada
+Who it is forHow search works in VancouverVancouver areas we plan forLocal directories, reviews and trust signalsA first 90 days in VancouverSEO services in Vancouver: what is includedWhat a Vancouver SEO expert checks firstWhat it costsWorking together across time zonesResults we can showMore on SEO in Canada
 
 How search works in Vancouver, the areas we plan for, the local trust signals that matter and what the first 90 days look like.
 
@@ -74,6 +74,14 @@ Google reviews lead, then HomeStars for contractors and the Better Business Bure
 ### A first 90 days in Vancouver
 
 Weeks 1 to 2: a free audit, a Google Business Profile review and a city by city ranking check against your closest competitors. Weeks 3 to 6: technical fixes, clearer service pages and pages for the cities you really serve. Weeks 7 to 12: reviews, corrected listings, local links and answer-first content for AI search. Our working day overlaps with most of the Vancouver day, so calls are easy to arrange.
+
+### SEO services in Vancouver: what is included
+
+For a Vancouver business the work starts with where your customers are: the city itself, the North Shore, Burnaby, Richmond, Surrey or the Fraser Valley. From there our SEO services cover technical fixes, service pages, one page per area you really serve, Google Business Profile management, a review routine and local links. Content is written to be quoted by AI Overviews and assistants. You get a monthly Search Console report with rankings split by area.
+
+### What a Vancouver SEO expert checks first
+
+Before any plan, a Vancouver SEO expert should check four things. Which city your Google Business Profile is verified in, because map results depend on it. Whether your pages name the areas you serve or only say Vancouver. How your review count compares with the three businesses in the map pack. And whether Google can crawl and index your key pages. Our free audit covers all four and is returned in 2 business days.
 
 ### What it costs
 

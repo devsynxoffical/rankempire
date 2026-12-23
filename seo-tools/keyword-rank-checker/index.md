@@ -46,6 +46,12 @@ Copy the URLs in order, top to bottom, one per line.
 
 The tool shows where your domain and competitors appear.
 
+## Not on page 1 for your keyword?
+
+This tool shows where you rank. Our team works on moving you up: a free SEO audit, returned in 2 business days, shows what is holding the page back and what to fix first.
+
+[Get a free SEO audit](https://www.rankempire.us/seo-audit/)[See our SEO services](https://www.rankempire.us/seo-services/)
+
 More free tools
 
 ## More free SEO tools
