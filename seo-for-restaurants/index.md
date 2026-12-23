@@ -32,7 +32,7 @@ Quick answer
 
 Restaurant SEO is decided in the map pack and in discovery searches by cuisine, neighborhood and occasion. A complete Google Business Profile with menu, photos, reservations and reviews, a fast site with menu and location pages, and mentions on local guides drive covers. RankEmpire optimizes the profile and earns the local mentions.
 
-Updated November 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why restaurants need SEO
 

@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is an SEO company serving San Diego County, including Downtown, La Jolla, North Park, Chula Vista, Carlsbad and Escondido. We run local SEO, Google Business Profile optimization, technical SEO and content for San Diego businesses, with a free audit, a 90-day roadmap, one senior strategist per account and results reported from Google Search Console.
 
-Updated December 11, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Local search in San Diego
 
@@ -248,7 +248,7 @@ Neighborhood and long-tail terms often move within 60 to 90 days; competitive Sa
 
 ### Choosing an SEO agency in San Diego
 
-San Diego searches differ a lot between Downtown and the Gaslamp Quarter, coastal areas such as La Jolla and Pacific Beach, North County cities such as Carlsbad, Oceanside and Escondido, and South Bay cities such as Chula Vista. When you compare SEO agencies in San Diego, ask how they would rank you in the parts of the county you serve, not only near their office. Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding, and walk away from guaranteed rankings. Our guide on [how to choose an SEO company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists the questions to ask. For the rest of California, see our [Los Angeles SEO company](https://www.rankempire.us/locations/los-angeles/) and [San Francisco SEO company](https://www.rankempire.us/locations/san-francisco/) pages.
+San Diego searches differ a lot between Downtown and the Gaslamp Quarter, coastal areas such as La Jolla and Pacific Beach, North County cities such as Carlsbad, Oceanside and Escondido, and South Bay cities such as Chula Vista. When you compare SEO agencies in San Diego, ask how they would rank you in the parts of the county you serve, not only near their office. Ask for real Google Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order and month-to-month terms after onboarding, and walk away from guaranteed rankings. Our guide on [how to choose an SEO company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists the questions to ask. For the rest of California, see our Los Angeles SEO company and San Francisco SEO company pages.
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 
@@ -391,7 +391,7 @@ Keep exploring
 
 ## Other cities, industries and guides
 
-[SEO Company in Los Angeles](https://www.rankempire.us/locations/los-angeles/)[SEO Company in Phoenix](https://www.rankempire.us/locations/phoenix/)[SEO Company in Las Vegas](https://www.rankempire.us/locations/las-vegas/)[SEO Company in San Francisco](https://www.rankempire.us/locations/san-francisco/)[SEO for Lawyers](https://www.rankempire.us/seo-for-lawyers/)[SEO for Florists](https://www.rankempire.us/seo-for-florists/)[Guide: How to Find and Choose the Best SEO Company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/)[Book a free strategy call](https://www.rankempire.us/book-a-call/)
+[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[SEO Company in Toronto](https://www.rankempire.us/locations/canada/toronto/)[SEO Company in London](https://www.rankempire.us/locations/uk/london/)[SEO for Lawyers](https://www.rankempire.us/seo-for-lawyers/)[SEO for Florists](https://www.rankempire.us/seo-for-florists/)[Guide: How to Find and Choose the Best SEO Company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/)[Book a free strategy call](https://www.rankempire.us/book-a-call/)
 
 ## We rank
 with

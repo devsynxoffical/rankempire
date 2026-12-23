@@ -25,7 +25,7 @@ Get a free SEO audit with a prioritized 90-day plan.
 
 [Get my audit](https://www.rankempire.us/contact-us/)
 
-Finding the best SEO company for your business starts with knowing what to ask. Choosing an SEO company is hard because most of the work is invisible until months later. Two agencies can send near-identical proposals at very different prices, and the difference only shows up in month six, when one has built rankings that compound and the other has a report full of activity and a flat graph. This guide gives you the twelve questions that separate them, the red flags to walk away from, and a simple way to compare proposals side by side, whether you are hiring an [SEO company in New York](https://www.rankempire.us/locations/new-york/), a [Chicago SEO agency](https://www.rankempire.us/locations/chicago/) or a specialist for your industry.
+Finding the best SEO company for your business starts with knowing what to ask. Choosing an SEO company is hard because most of the work is invisible until months later. Two agencies can send near-identical proposals at very different prices, and the difference only shows up in month six, when one has built rankings that compound and the other has a report full of activity and a flat graph. This guide gives you the twelve questions that separate them, the red flags to walk away from, and a simple way to compare proposals side by side, whether you are hiring an SEO company in New York, a [Chicago SEO agency](https://www.rankempire.us/locations/chicago/) or a specialist for your industry.
 
 ## Start with what you need, not who is selling
 
@@ -113,7 +113,7 @@ Price comes last. A cheaper proposal that fails three rows costs more in the end
 
 ## Local agency or remote specialist?
 
-A local agency knows your city's neighborhoods and competition, and some businesses value meeting in person. A remote specialist may know your industry better and often costs less because overheads are lower. What matters more than location is whether the team understands your market. For local businesses, ask any agency, local or not, to show how they would rank you across your whole service area, not just near your office; that is what a rank grid report is for. RankEmpire is an [SEO company](https://www.rankempire.us/seo-company/) that works remotely with US businesses and runs dedicated programs in cities like [Houston](https://www.rankempire.us/locations/houston/), [Los Angeles](https://www.rankempire.us/locations/los-angeles/), New York and Chicago, and across states such as [Texas](https://www.rankempire.us/locations/texas/), [California](https://www.rankempire.us/locations/california/) and [Florida](https://www.rankempire.us/locations/florida/).
+A local agency knows your city's neighborhoods and competition, and some businesses value meeting in person. A remote specialist may know your industry better and often costs less because overheads are lower. What matters more than location is whether the team understands your market. For local businesses, ask any agency, local or not, to show how they would rank you across your whole service area, not just near your office; that is what a rank grid report is for. RankEmpire is an [SEO company](https://www.rankempire.us/seo-company/) that works remotely with US businesses and runs dedicated programs in cities like [Houston](https://www.rankempire.us/locations/houston/), Los Angeles, New York and Chicago, and across states such as Texas, California and Florida.
 
 ## When SEO consulting is the better choice
 

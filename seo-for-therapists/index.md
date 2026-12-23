@@ -32,7 +32,7 @@ Quick answer
 
 Therapy SEO connects people searching by concern (anxiety, couples, trauma, teens), by insurance and by format (in-person or telehealth) with the right practice. Concern pages written with care, clear insurance and telehealth information, compliant reviews and a Google Business Profile for each office win those inquiries. RankEmpire builds the pages around how people actually search for help.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why therapists and counselors need SEO
 
@@ -437,7 +437,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Dentists](https://www.rankempire.us/seo-for-dentists/)[SEO for Doctors and Medical Practices](https://www.rankempire.us/seo-for-doctors/)[SEO for Orthodontists](https://www.rankempire.us/seo-for-orthodontists/)[SEO for Plastic Surgeons](https://www.rankempire.us/seo-for-plastic-surgeons/)[SEO Company in Austin](https://www.rankempire.us/locations/austin/)[SEO Company in Atlanta](https://www.rankempire.us/locations/atlanta/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: What Is AI Agent Optimization (AGO)](https://www.rankempire.us/blog/ai-agent-optimization/)
+[SEO for Dentists](https://www.rankempire.us/seo-for-dentists/)[SEO for Doctors and Medical Practices](https://www.rankempire.us/seo-for-doctors/)[SEO for Orthodontists](https://www.rankempire.us/seo-for-orthodontists/)[SEO for Plastic Surgeons](https://www.rankempire.us/seo-for-plastic-surgeons/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: What Is AI Agent Optimization (AGO)](https://www.rankempire.us/blog/ai-agent-optimization/)
 
 ## We rank
 with

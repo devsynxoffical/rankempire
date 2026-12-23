@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is a US-focused SEO company for local businesses, e-commerce brands and SaaS companies, led personally by founder Gaurav Kapoor. Every account gets one senior strategist, a free audit, a 90-day roadmap, month-to-month plans after onboarding, plain-English reporting and results published from Google Search Console rather than mockups.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -338,7 +338,7 @@ A good SEO company fixes the technical health of your site, maps every important
 
 ### Finding an SEO company near you
 
-Searching "SEO company near me" shows agencies close to you, but location matters less than whether the team understands your market. A remote company can rank you anywhere if it checks your visibility across your real service area with a rank grid. RankEmpire works remotely with US businesses and runs local programs in cities including [New York](https://www.rankempire.us/locations/new-york/), [Chicago](https://www.rankempire.us/locations/chicago/), [Houston](https://www.rankempire.us/locations/houston/), [Phoenix](https://www.rankempire.us/locations/phoenix/), [Dallas](https://www.rankempire.us/locations/dallas/) and [Los Angeles](https://www.rankempire.us/locations/los-angeles/); see [all locations](https://www.rankempire.us/locations/).
+Searching "SEO company near me" shows agencies close to you, but location matters less than whether the team understands your market. A remote company can rank you anywhere if it checks your visibility across your real service area with a rank grid. RankEmpire works remotely with US businesses and runs local programs in cities including New York, [Chicago](https://www.rankempire.us/locations/chicago/), [Houston](https://www.rankempire.us/locations/houston/), Phoenix, [Dallas](https://www.rankempire.us/locations/dallas/) and Los Angeles; see [all locations](https://www.rankempire.us/locations/).
 
 ### How much does an SEO company cost?
 
@@ -350,7 +350,7 @@ Ask for real Search Console results shared with permission, a named strategist w
 
 ### How long does an SEO company take to show results?
 
-Expect early movement on long-tail and local searches in 60 to 90 days, meaningful gains on core terms in four to six months, and compounding growth after that. Impressions in Search Console rise first, then positions, then clicks and leads, as shown in our [indexing case study](https://www.rankempire.us/blog/how-we-got-our-pages-indexed/). For local work, compare our [SEO services in the USA by city](https://www.rankempire.us/locations/), including our [SEO company in Phoenix](https://www.rankempire.us/locations/phoenix/), [SEO experts in Houston](https://www.rankempire.us/locations/houston/) and the [best SEO company near me in Chicago](https://www.rankempire.us/locations/chicago/).
+Expect early movement on long-tail and local searches in 60 to 90 days, meaningful gains on core terms in four to six months, and compounding growth after that. Impressions in Search Console rise first, then positions, then clicks and leads, as shown in our [indexing case study](https://www.rankempire.us/blog/how-we-got-our-pages-indexed/). For local work, compare our [SEO services in the USA by city](https://www.rankempire.us/locations/), including our SEO company in Phoenix, [SEO experts in Houston](https://www.rankempire.us/locations/houston/) and the [best SEO company near me in Chicago](https://www.rankempire.us/locations/chicago/).
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 

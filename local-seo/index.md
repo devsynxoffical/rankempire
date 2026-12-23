@@ -32,7 +32,7 @@ Quick answer
 
 Local SEO puts a business in the Google map pack and local organic results for searches near its service area. It includes Google Business Profile optimization, consistent citations, a review system, service and area pages, local links and grid-based rank tracking across the whole area rather than from one address. RankEmpire runs it as a 90-day roadmap, month to month after onboarding.
 
-Updated December 22, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -358,7 +358,7 @@ Reviews support local rankings and, more directly, decide who gets the call. Thr
 
 ### How long local SEO takes
 
-Profile fixes and reviews often move map rankings within 30 to 60 days; competitive city terms take three to six months. Our [90-day local SEO roadmap](https://www.rankempire.us/blog/local-seo-90-day-roadmap/) shows the order of work, and local plans start at $599 a month. For one-to-three-location businesses, our [local SEO for small business](https://www.rankempire.us/small-business-seo/) plans start at $599 a month. For city examples, see how we approach the [best SEO company near me in Chicago](https://www.rankempire.us/locations/chicago/) question and our [SEO company in Phoenix](https://www.rankempire.us/locations/phoenix/) page.
+Profile fixes and reviews often move map rankings within 30 to 60 days; competitive city terms take three to six months. Our [90-day local SEO roadmap](https://www.rankempire.us/blog/local-seo-90-day-roadmap/) shows the order of work, and local plans start at $599 a month. For one-to-three-location businesses, our [local SEO for small business](https://www.rankempire.us/small-business-seo/) plans start at $599 a month. For city examples, see how we approach the [best SEO company near me in Chicago](https://www.rankempire.us/locations/chicago/) question and our SEO company in Phoenix page.
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 

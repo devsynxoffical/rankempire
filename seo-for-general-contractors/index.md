@@ -32,7 +32,7 @@ Quick answer
 
 General contractor SEO must separate remodels, additions, kitchens, bathrooms and new builds into their own pages, because homeowners search for the project, not the contractor type. Add project galleries by neighborhood, license and insurance trust signals, reviews and a map pack presence, and the site wins the high-value planned searches. RankEmpire builds the structure first.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why general contractors need SEO
 
@@ -437,7 +437,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for HVAC Companies](https://www.rankempire.us/seo-for-hvac/)[SEO for Landscaping Companies](https://www.rankempire.us/seo-for-landscaping/)[SEO for Locksmiths](https://www.rankempire.us/seo-for-locksmiths/)[SEO for Moving Companies](https://www.rankempire.us/seo-for-movers/)[SEO Company in San Francisco](https://www.rankempire.us/locations/san-francisco/)[SEO Company in Austin](https://www.rankempire.us/locations/austin/)[Guide: SEO for Contractors](https://www.rankempire.us/blog/seo-for-contractors/)[Guide: How Much Does SEO Cost in 2026](https://www.rankempire.us/blog/how-much-does-seo-cost/)
+[SEO for HVAC Companies](https://www.rankempire.us/seo-for-hvac/)[SEO for Landscaping Companies](https://www.rankempire.us/seo-for-landscaping/)[SEO for Locksmiths](https://www.rankempire.us/seo-for-locksmiths/)[SEO for Moving Companies](https://www.rankempire.us/seo-for-movers/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: SEO for Contractors](https://www.rankempire.us/blog/seo-for-contractors/)[Guide: How Much Does SEO Cost in 2026](https://www.rankempire.us/blog/how-much-does-seo-cost/)
 
 ## We rank
 with

@@ -32,7 +32,7 @@ Quick answer
 
 Mass tort marketing is how law firms find and sign claimants harmed by the same product, drug or exposure. RankEmpire builds the organic side: a hub page and an eligibility landing page for each tort, dated lawsuit updates, compliant content and tracking from page to signed case, so firms lower their cost per qualified claimant compared with paid media alone.
 
-Updated November 18, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why mass tort firms need SEO
 
@@ -447,7 +447,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Personal Injury Lawyers](https://www.rankempire.us/seo-for-personal-injury-lawyers/)[SEO for Car Accident Lawyers](https://www.rankempire.us/seo-for-car-accident-lawyers/)[SEO for Lawyers](https://www.rankempire.us/seo-for-lawyers/)[SEO Company in Brooklyn](https://www.rankempire.us/locations/brooklyn/)[SEO Company in Tampa](https://www.rankempire.us/locations/tampa/)[Guide: Local SEO for Service Businesses](https://www.rankempire.us/blog/local-seo-90-day-roadmap/)[Guide: How Much Does SEO Cost in 2026](https://www.rankempire.us/blog/how-much-does-seo-cost/)
+[SEO for Personal Injury Lawyers](https://www.rankempire.us/seo-for-personal-injury-lawyers/)[SEO for Car Accident Lawyers](https://www.rankempire.us/seo-for-car-accident-lawyers/)[SEO for Lawyers](https://www.rankempire.us/seo-for-lawyers/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: Local SEO for Service Businesses](https://www.rankempire.us/blog/local-seo-90-day-roadmap/)[Guide: How Much Does SEO Cost in 2026](https://www.rankempire.us/blog/how-much-does-seo-cost/)
 
 ## We rank
 with

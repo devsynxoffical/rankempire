@@ -32,7 +32,7 @@ Quick answer
 
 Landscaping SEO covers recurring maintenance searches and one-time design and hardscape projects, each with different intent. Maintenance is won locally with the profile, reviews and area pages; design, patios and irrigation are won with project pages and galleries. RankEmpire builds both tracks and times content to the season.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why landscaping companies need SEO
 
@@ -447,7 +447,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Locksmiths](https://www.rankempire.us/seo-for-locksmiths/)[SEO for Moving Companies](https://www.rankempire.us/seo-for-movers/)[SEO for Painting Contractors](https://www.rankempire.us/seo-for-painters/)[SEO for Pest Control Companies](https://www.rankempire.us/seo-for-pest-control/)[SEO Company in Denver](https://www.rankempire.us/locations/denver/)[SEO Company in Boston](https://www.rankempire.us/locations/boston/)[Guide: SEO for Contractors](https://www.rankempire.us/blog/seo-for-contractors/)[Guide: How to Find and Choose the Best SEO Company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/)
+[SEO for Locksmiths](https://www.rankempire.us/seo-for-locksmiths/)[SEO for Moving Companies](https://www.rankempire.us/seo-for-movers/)[SEO for Painting Contractors](https://www.rankempire.us/seo-for-painters/)[SEO for Pest Control Companies](https://www.rankempire.us/seo-for-pest-control/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: SEO for Contractors](https://www.rankempire.us/blog/seo-for-contractors/)[Guide: How to Find and Choose the Best SEO Company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/)
 
 ## We rank
 with

@@ -32,7 +32,7 @@ Quick answer
 
 Med spa SEO targets treatment searches (Botox, fillers, laser hair removal, body contouring) researched by price and provider. Treatment pages with pricing, before-and-after galleries, provider credentials, reviews and a Google Business Profile win consultations in a competitive market. RankEmpire builds the treatment pages and earns the local authority.
 
-Updated December 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why med spas need SEO
 
@@ -316,7 +316,7 @@ Map results for treatment searches can move within 60 to 90 days once the profil
 
 ### Local competition
 
-Med spa searches are very local and very competitive in cities like [Miami](https://www.rankempire.us/locations/miami/), [Los Angeles](https://www.rankempire.us/locations/los-angeles/) and [Tampa](https://www.rankempire.us/locations/tampa/). Neighborhood and treatment-plus-city searches are usually the fastest wins. See also [plastic surgeon SEO](https://www.rankempire.us/seo-for-plastic-surgeons/).
+Med spa searches are very local and very competitive in cities like [Miami](https://www.rankempire.us/locations/miami/), Los Angeles and Tampa. Neighborhood and treatment-plus-city searches are usually the fastest wins. See also [plastic surgeon SEO](https://www.rankempire.us/seo-for-plastic-surgeons/).
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 
@@ -459,7 +459,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Yoga Studios](https://www.rankempire.us/seo-for-yoga-studios/)[SEO for Barbershops](https://www.rankempire.us/seo-for-barbers/)[SEO for Gyms and Fitness Studios](https://www.rankempire.us/seo-for-gyms/)[SEO for Hair Salons](https://www.rankempire.us/seo-for-salons/)[SEO Company in Sacramento](https://www.rankempire.us/locations/sacramento/)[SEO Company in New York](https://www.rankempire.us/locations/new-york/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: What Is AI Agent Optimization (AGO)](https://www.rankempire.us/blog/ai-agent-optimization/)
+[SEO for Yoga Studios](https://www.rankempire.us/seo-for-yoga-studios/)[SEO for Barbershops](https://www.rankempire.us/seo-for-barbers/)[SEO for Gyms and Fitness Studios](https://www.rankempire.us/seo-for-gyms/)[SEO for Hair Salons](https://www.rankempire.us/seo-for-salons/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: What Is AI Agent Optimization (AGO)](https://www.rankempire.us/blog/ai-agent-optimization/)
 
 ## We rank
 with

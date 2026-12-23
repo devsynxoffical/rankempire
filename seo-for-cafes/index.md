@@ -32,7 +32,7 @@ Quick answer
 
 Cafe SEO is won on the map and in discovery searches like best coffee, brunch and work-friendly cafe near me. A Google Business Profile with menu, photos, attributes and reviews does most of the work, supported by a site with hours, menu pages and neighborhood content. RankEmpire optimizes the profile and builds the local content that earns mentions.
 
-Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why cafes need SEO
 
@@ -459,7 +459,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Photographers](https://www.rankempire.us/seo-for-photographers/)[SEO for Restaurants](https://www.rankempire.us/seo-for-restaurants/)[SEO for Wedding Planners](https://www.rankempire.us/seo-for-wedding-planners/)[SEO for Bakeries](https://www.rankempire.us/seo-for-bakeries/)[SEO Company in Milwaukee](https://www.rankempire.us/locations/milwaukee/)[SEO Company in Fort Worth](https://www.rankempire.us/locations/fort-worth/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: What Is AI Agent Optimization (AGO)](https://www.rankempire.us/blog/ai-agent-optimization/)
+[SEO for Photographers](https://www.rankempire.us/seo-for-photographers/)[SEO for Restaurants](https://www.rankempire.us/seo-for-restaurants/)[SEO for Wedding Planners](https://www.rankempire.us/seo-for-wedding-planners/)[SEO for Bakeries](https://www.rankempire.us/seo-for-bakeries/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: What Is AI Agent Optimization (AGO)](https://www.rankempire.us/blog/ai-agent-optimization/)
 
 ## We rank
 with

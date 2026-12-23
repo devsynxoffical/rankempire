@@ -32,7 +32,7 @@ Quick answer
 
 Private jet charter SEO wins the specific searches buyers and their assistants make: city-pair routes, airports, aircraft categories, empty legs and jet card comparisons. The work centers on route and aircraft pages with real flight times and price ranges, prominent safety ratings, reviews from corporate clients and mentions in aviation and luxury travel sources that AI assistants cite.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why private jet charter companies need SEO
 

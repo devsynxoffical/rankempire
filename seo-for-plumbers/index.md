@@ -32,7 +32,7 @@ Quick answer
 
 Plumber SEO wins emergency searches in the map pack and planned work like water heaters, repiping and remodels through detailed service pages. The emergency side needs a complete profile, 24-hour hours, fast reviews and an emergency page; the planned side needs pricing ranges, brands and financing content. RankEmpire builds both and tracks calls from each.
 
-Updated December 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -472,7 +472,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Pool Service Companies](https://www.rankempire.us/seo-for-pool-service-companies/)[SEO for Roofing Companies](https://www.rankempire.us/seo-for-roofing/)[SEO for Cleaning Companies](https://www.rankempire.us/seo-for-cleaning/)[SEO for Electricians](https://www.rankempire.us/seo-for-electricians/)[SEO Company in Baltimore](https://www.rankempire.us/locations/baltimore/)[SEO Company in Columbus](https://www.rankempire.us/locations/columbus/)[Guide: SEO for Contractors](https://www.rankempire.us/blog/seo-for-contractors/)[Guide: What Is AI Agent Optimization (AGO)](https://www.rankempire.us/blog/ai-agent-optimization/)
+[SEO for Pool Service Companies](https://www.rankempire.us/seo-for-pool-service-companies/)[SEO for Roofing Companies](https://www.rankempire.us/seo-for-roofing/)[SEO for Cleaning Companies](https://www.rankempire.us/seo-for-cleaning/)[SEO for Electricians](https://www.rankempire.us/seo-for-electricians/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Columbus](https://www.rankempire.us/locations/columbus/)[Guide: SEO for Contractors](https://www.rankempire.us/blog/seo-for-contractors/)[Guide: What Is AI Agent Optimization (AGO)](https://www.rankempire.us/blog/ai-agent-optimization/)
 
 ## We rank
 with

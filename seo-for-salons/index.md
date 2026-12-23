@@ -32,7 +32,7 @@ Quick answer
 
 Salon SEO is decided in the map pack and by service searches like balayage, extensions and keratin treatments. A Google Business Profile with photos, booking, prices and reviews, plus service pages and stylist profiles, win those bookings. RankEmpire optimizes the profile and builds the service pages that rank for the treatments you want to sell.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -456,7 +456,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Med Spas](https://www.rankempire.us/seo-for-med-spas/)[SEO for Yoga Studios](https://www.rankempire.us/seo-for-yoga-studios/)[SEO for Barbershops](https://www.rankempire.us/seo-for-barbers/)[SEO for Gyms and Fitness Studios](https://www.rankempire.us/seo-for-gyms/)[SEO Company in Fort Worth](https://www.rankempire.us/locations/fort-worth/)[SEO Company in Kansas City](https://www.rankempire.us/locations/kansas-city/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: How to Find and Choose the Best SEO Company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/)
+[SEO for Med Spas](https://www.rankempire.us/seo-for-med-spas/)[SEO for Yoga Studios](https://www.rankempire.us/seo-for-yoga-studios/)[SEO for Barbershops](https://www.rankempire.us/seo-for-barbers/)[SEO for Gyms and Fitness Studios](https://www.rankempire.us/seo-for-gyms/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: How to Find and Choose the Best SEO Company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/)
 
 ## We rank
 with

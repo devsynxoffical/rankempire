@@ -196,7 +196,7 @@ Large national agencies suit brands with big budgets and many locations. Local a
 
 ### How local SEO differs from city to city
 
-Map results depend on where the searcher is, so each market has its own competitors. Dense cities such as [New York](https://www.rankempire.us/locations/new-york/) and [Chicago](https://www.rankempire.us/locations/chicago/) are split by neighborhood, sprawling metros such as [Dallas](https://www.rankempire.us/locations/dallas/), [Houston](https://www.rankempire.us/locations/houston/) and [Phoenix](https://www.rankempire.us/locations/phoenix/) by suburb, and fast-growing markets such as [Austin](https://www.rankempire.us/locations/austin/) reward businesses that build reviews early. Each city page below explains what matters there.
+Map results depend on where the searcher is, so each market has its own competitors. Dense cities such as New York and [Chicago](https://www.rankempire.us/locations/chicago/) are split by neighborhood, sprawling metros such as [Dallas](https://www.rankempire.us/locations/dallas/), [Houston](https://www.rankempire.us/locations/houston/) and Phoenix by suburb, and fast-growing markets such as Austin reward businesses that build reviews early. Each city page below explains what matters there.
 
 ### Finding an SEO company near you
 
@@ -208,7 +208,7 @@ Most small businesses pay $500 to $2,500 a month for ongoing SEO; multi-location
 
 ### SEO by state: Texas, California and Florida
 
-For businesses that serve several cities in one state, our state pages explain how we plan across metros: [Texas SEO company](https://www.rankempire.us/locations/texas/) for Houston, Dallas, Fort Worth and Austin, [California SEO company](https://www.rankempire.us/locations/california/) for Los Angeles, San Francisco, San Diego and Sacramento, and [Florida SEO company](https://www.rankempire.us/locations/florida/) for Miami, Tampa and Orlando. Use our free [SEO ROI calculator](https://www.rankempire.us/seo-tools/seo-roi-calculator/) to check what SEO is worth to you.
+For businesses that serve several cities in one state, our state pages explain how we plan across metros: Texas SEO company for Houston, Dallas, Fort Worth and Austin, California SEO company for Los Angeles, San Francisco, San Diego and Sacramento, and Florida SEO company for Miami, Tampa and Orlando. Use our free [SEO ROI calculator](https://www.rankempire.us/seo-tools/seo-roi-calculator/) to check what SEO is worth to you.
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 

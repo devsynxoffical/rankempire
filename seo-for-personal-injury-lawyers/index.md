@@ -32,7 +32,7 @@ Quick answer
 
 Personal injury SEO is among the most competitive local markets, so it needs a page per case type (car accident, truck, slip and fall, medical malpractice), attorney authority content, case results, reviews, a strong map pack presence and local links. RankEmpire builds the case-type structure and earns the authority that decides these rankings.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why personal injury lawyers need SEO
 
@@ -447,7 +447,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Car Accident Lawyers](https://www.rankempire.us/seo-for-car-accident-lawyers/)[SEO for Mass Tort Lawyers](https://www.rankempire.us/seo-for-mass-tort-lawyers/)[SEO for Lawyers](https://www.rankempire.us/seo-for-lawyers/)[SEO Company in Charlotte](https://www.rankempire.us/locations/charlotte/)[SEO Company in Orlando](https://www.rankempire.us/locations/orlando/)[Guide: Local SEO for Service Businesses](https://www.rankempire.us/blog/local-seo-90-day-roadmap/)[Guide: How to Find and Choose the Best SEO Company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/)
+[SEO for Car Accident Lawyers](https://www.rankempire.us/seo-for-car-accident-lawyers/)[SEO for Mass Tort Lawyers](https://www.rankempire.us/seo-for-mass-tort-lawyers/)[SEO for Lawyers](https://www.rankempire.us/seo-for-lawyers/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: Local SEO for Service Businesses](https://www.rankempire.us/blog/local-seo-90-day-roadmap/)[Guide: How to Find and Choose the Best SEO Company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/)
 
 ## We rank
 with

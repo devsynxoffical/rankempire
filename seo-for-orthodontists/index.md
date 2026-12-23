@@ -32,7 +32,7 @@ Quick answer
 
 Orthodontic SEO targets parents and adults comparing braces, Invisalign and clear aligners over weeks, often by price and location. Treatment pages with cost ranges and financing, before-and-after galleries, reviews, and a Google Business Profile that ranks for the practice's neighborhoods win those consultations. RankEmpire tracks consultation requests from search.
 
-Updated November 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -456,7 +456,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Veterinarians](https://www.rankempire.us/seo-for-veterinarians/)[SEO for Chiropractors](https://www.rankempire.us/seo-for-chiropractors/)[SEO for Dentists](https://www.rankempire.us/seo-for-dentists/)[SEO for Doctors and Medical Practices](https://www.rankempire.us/seo-for-doctors/)[SEO Company in Miami](https://www.rankempire.us/locations/miami/)[SEO Company in Phoenix](https://www.rankempire.us/locations/phoenix/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: Google Business Profile Optimization Checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/)
+[SEO for Veterinarians](https://www.rankempire.us/seo-for-veterinarians/)[SEO for Chiropractors](https://www.rankempire.us/seo-for-chiropractors/)[SEO for Dentists](https://www.rankempire.us/seo-for-dentists/)[SEO for Doctors and Medical Practices](https://www.rankempire.us/seo-for-doctors/)[SEO Company in Miami](https://www.rankempire.us/locations/miami/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: Google Business Profile Optimization Checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/)
 
 ## We rank
 with

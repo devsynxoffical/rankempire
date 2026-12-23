@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is a US SEO agency for local businesses, e-commerce brands and SaaS companies. Founded and led by Gaurav Kapoor, who has 12+ years in search, it runs SEO, answer engine optimization and generative engine optimization as one program, starting with a free audit in 2 business days and reporting results from Google Search Console.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Our story
 
@@ -244,7 +244,7 @@ Local SEO plans are $599 a month for one location, $1,199 for up to three locati
 
 ### Where does RankEmpire work?
 
-RankEmpire works with businesses across the United States, remotely. We have city pages for 29 US metros and state pages for [Texas](https://www.rankempire.us/locations/texas/), [California](https://www.rankempire.us/locations/california/) and [Florida](https://www.rankempire.us/locations/florida/); see all [locations](https://www.rankempire.us/locations/). Our [free SEO tools](https://www.rankempire.us/seo-tools/) are open to anyone.
+RankEmpire works with businesses across the United States, remotely. We have city pages for 29 US metros and state pages for Texas, California and Florida; see all [locations](https://www.rankempire.us/locations/). Our [free SEO tools](https://www.rankempire.us/seo-tools/) are open to anyone.
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 

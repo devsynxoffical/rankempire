@@ -32,7 +32,7 @@ Quick answer
 
 Photography SEO wins clients searching by genre (wedding, family, headshots, real estate) and by city. A page per genre with galleries, pricing guidance and FAQs, location pages for the areas you shoot, a Google Business Profile and reviews bring inquiries. RankEmpire builds the genre and location structure and optimizes galleries for speed.
 
-Updated November 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why photographers need SEO
 
@@ -443,7 +443,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Wedding Planners](https://www.rankempire.us/seo-for-wedding-planners/)[SEO for Bakeries](https://www.rankempire.us/seo-for-bakeries/)[SEO for Cafes](https://www.rankempire.us/seo-for-cafes/)[SEO for Florists](https://www.rankempire.us/seo-for-florists/)[SEO Company in New York](https://www.rankempire.us/locations/new-york/)[SEO Company in Los Angeles](https://www.rankempire.us/locations/los-angeles/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: Google Business Profile Optimization Checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/)
+[SEO for Wedding Planners](https://www.rankempire.us/seo-for-wedding-planners/)[SEO for Bakeries](https://www.rankempire.us/seo-for-bakeries/)[SEO for Cafes](https://www.rankempire.us/seo-for-cafes/)[SEO for Florists](https://www.rankempire.us/seo-for-florists/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: Google Business Profile Optimization Checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/)
 
 ## We rank
 with

@@ -32,7 +32,7 @@ Quick answer
 
 Law firm SEO is practice-area driven: each practice area and each office needs its own page, backed by attorney profiles, case results, reviews and content that answers the questions clients ask before calling. Local map pack rankings matter for every consumer practice. RankEmpire builds the practice-area structure and tracks consultation requests from search.
 
-Updated December 20, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why lawyers need SEO
 
@@ -457,7 +457,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Personal Injury Lawyers](https://www.rankempire.us/seo-for-personal-injury-lawyers/)[SEO for Car Accident Lawyers](https://www.rankempire.us/seo-for-car-accident-lawyers/)[SEO for Mass Tort Lawyers](https://www.rankempire.us/seo-for-mass-tort-lawyers/)[SEO Company in Boston](https://www.rankempire.us/locations/boston/)[SEO Company in Las Vegas](https://www.rankempire.us/locations/las-vegas/)[Guide: Local SEO for Service Businesses](https://www.rankempire.us/blog/local-seo-90-day-roadmap/)[Guide: Google Business Profile Optimization Checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/)
+[SEO for Personal Injury Lawyers](https://www.rankempire.us/seo-for-personal-injury-lawyers/)[SEO for Car Accident Lawyers](https://www.rankempire.us/seo-for-car-accident-lawyers/)[SEO for Mass Tort Lawyers](https://www.rankempire.us/seo-for-mass-tort-lawyers/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Dallas](https://www.rankempire.us/locations/dallas/)[Guide: Local SEO for Service Businesses](https://www.rankempire.us/blog/local-seo-90-day-roadmap/)[Guide: Google Business Profile Optimization Checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/)
 
 ## We rank
 with

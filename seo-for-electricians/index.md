@@ -32,7 +32,7 @@ Quick answer
 
 Electrician SEO captures both emergency calls and planned work like panel upgrades, EV chargers and rewiring. Emergencies are won in the map pack with an optimized profile, 24-hour hours and reviews; planned jobs are won with detailed service pages that explain scope, pricing ranges and permits. RankEmpire builds both and tracks calls, not just rankings.
 
-Updated December 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 

@@ -32,7 +32,7 @@ Quick answer
 
 Wedding planner SEO reaches couples researching months ahead by city, style and budget. Pages per service tier and venue type, real wedding galleries, reviews, vendor partnerships that earn links, and a local presence in the markets you serve drive inquiries. RankEmpire builds the content and the partnerships.
 
-Updated December 15, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why wedding planners need SEO
 

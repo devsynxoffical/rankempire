@@ -32,7 +32,7 @@ Quick answer
 
 Barbershop SEO is won almost entirely in the map pack and on the Google Business Profile: the right categories, photos of cuts, booking link, hours, reviews and posts. A fast site with services, prices and booking supports it. RankEmpire optimizes the profile and builds the review flow that keeps the chair full.
 
-Updated November 17, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why barbershops need SEO
 
@@ -437,7 +437,7 @@ Keep exploring
 
 ## Related industries, cities and guides
 
-[SEO for Gyms and Fitness Studios](https://www.rankempire.us/seo-for-gyms/)[SEO for Hair Salons](https://www.rankempire.us/seo-for-salons/)[SEO for Med Spas](https://www.rankempire.us/seo-for-med-spas/)[SEO for Yoga Studios](https://www.rankempire.us/seo-for-yoga-studios/)[SEO Company in Baltimore](https://www.rankempire.us/locations/baltimore/)[SEO Company in Columbus](https://www.rankempire.us/locations/columbus/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: How Much Does SEO Cost in 2026](https://www.rankempire.us/blog/how-much-does-seo-cost/)
+[SEO for Gyms and Fitness Studios](https://www.rankempire.us/seo-for-gyms/)[SEO for Hair Salons](https://www.rankempire.us/seo-for-salons/)[SEO for Med Spas](https://www.rankempire.us/seo-for-med-spas/)[SEO for Yoga Studios](https://www.rankempire.us/seo-for-yoga-studios/)[SEO Company in Chicago](https://www.rankempire.us/locations/chicago/)[SEO Company in Columbus](https://www.rankempire.us/locations/columbus/)[Guide: The Local SEO Checklist for Service Businesses](https://www.rankempire.us/blog/local-seo-checklist/)[Guide: How Much Does SEO Cost in 2026](https://www.rankempire.us/blog/how-much-does-seo-cost/)
 
 ## We rank
 with
