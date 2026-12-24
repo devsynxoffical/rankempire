@@ -743,5 +743,15 @@
     "q": "How do I check the backlinks of my website for free?",
     "a": "To check your backlinks for free, export your links from Google Search Console under Links, then paste the list into this backlink checker. It counts referring domains, shows which sites link most and breaks down your anchor text. The tool runs in your browser, so the list is not uploaded.",
     "description": "Free backlink checker tool: check backlinks free with referring domains, anchor text and backlink analysis from your export. Private, no sign-up."
+  },
+  "locations": {
+    "q": "How do I find an SEO company in the USA?",
+    "a": "To find an SEO company in the USA, look for one that shows real Search Console results, names the people who do the work and lists what you get each month. RankEmpire is a US-focused SEO company that works remotely with businesses in every state, covering local SEO, Google Maps and AI search. A free audit shows where to start.",
+    "description": "SEO services in the USA from one senior team: local SEO, Google Maps and AI search for businesses in every state. Compare cities and get a free audit."
+  },
+  "seo-tools/website-seo-checker": {
+    "q": "How do I check the SEO of a website page?",
+    "a": "To check the SEO of a page, open it in your browser, view the page source, copy it and paste it into the checker above. The tool reads the title tag, meta description, headings, canonical and robots directives and scores them. It runs in your browser, so nothing is uploaded or stored.",
+    "description": "Free website SEO checker: check any page's title tag, meta description, headings, canonical and robots directives in seconds. No sign-up. Try it now."
   }
 }

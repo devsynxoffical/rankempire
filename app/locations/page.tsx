@@ -1,3 +1,4 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -16,11 +17,11 @@ import Robo from '@/components/sections/Robo';
 
 export const metadata: Metadata = {
   title: { absolute: "SEO Services USA: SEO Companies by City | RankEmpire" },
-  description: "SEO services in the USA from one senior team: local SEO in New York, Chicago, Houston, Phoenix, Dallas, Miami and 23 more cities. Free audit.",
+  description: "SEO services in the USA from one senior team: local SEO, Google Maps and AI search for businesses in every state. Compare cities and get a free audit.",
   alternates: { canonical: "https://www.rankempire.us/locations/" },
   robots: "index,follow,max-image-preview:large,max-snippet:-1",
-  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "SEO Services USA: SEO Companies by City | RankEmpire", description: "SEO services in the USA from one senior team: local SEO in New York, Chicago, Houston, Phoenix, Dallas, Miami and 23 more cities. Free audit.", url: "https://www.rankempire.us/locations/", images: ["https://www.rankempire.us/img/city.webp"] },
-  twitter: { card: 'summary_large_image', title: "SEO Services USA: SEO Companies by City | RankEmpire", description: "SEO services in the USA from one senior team: local SEO in New York, Chicago, Houston, Phoenix, Dallas, Miami and 23 more cities. Free audit." },
+  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "SEO Services USA: SEO Companies by City | RankEmpire", description: "SEO services in the USA from one senior team: local SEO, Google Maps and AI search for businesses in every state. Compare cities and get a free audit.", url: "https://www.rankempire.us/locations/", images: ["https://www.rankempire.us/img/city.webp"] },
+  twitter: { card: 'summary_large_image', title: "SEO Services USA: SEO Companies by City | RankEmpire", description: "SEO services in the USA from one senior team: local SEO, Google Maps and AI search for businesses in every state. Compare cities and get a free audit." },
 };
 
 export default function Page() {
@@ -34,6 +35,7 @@ export default function Page() {
       <MobileMenu />
       <main id="main">
         <V0 />
+        <QuickAnswer slug="locations" />
         <SearchSurfaces slug="locations" kind="hub" audience="your business" kw="local seo company near me" question="Do I need a local SEO company in my city?" />
         <Cities />
         <RelatedLinks eyebrow="Outside the United States" title="Countries we work in" items={[{"href": "/locations/uk/", "label": "SEO agency for the UK"}, {"href": "/locations/australia/", "label": "SEO agency for Australia"}, {"href": "/locations/canada/", "label": "SEO agency for Canada"}, {"href": "/locations/germany/", "label": "SEO agency for Germany"}, {"href": "/locations/uae/", "label": "SEO agency for Dubai and the UAE"}]} />

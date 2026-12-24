@@ -26,12 +26,12 @@ import Related from '@/components/pages/international-seo/Related';
 import Robo from '@/components/sections/Robo';
 
 export const metadata: Metadata = {
-  title: { absolute: "International SEO Services | RankEmpire" },
-  description: "International SEO for brands entering new countries and languages: market research, hreflang, site structure, localization and global link building.",
+  title: { absolute: "International SEO Services & Packages | RankEmpire" },
+  description: "International SEO services and packages for brands entering new countries: market research, hreflang, site structure and localization. Get a free audit.",
   alternates: { canonical: "https://www.rankempire.us/international-seo/" },
   robots: "index,follow,max-image-preview:large,max-snippet:-1",
-  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "International SEO Services | RankEmpire", description: "International SEO for brands entering new countries and languages: market research, hreflang, site structure, localization and global link building.", url: "https://www.rankempire.us/international-seo/", images: ["https://www.rankempire.us/img/city.webp"] },
-  twitter: { card: 'summary_large_image', title: "International SEO Services | RankEmpire", description: "International SEO for brands entering new countries and languages: market research, hreflang, site structure, localization and global link building." },
+  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "International SEO Services & Packages | RankEmpire", description: "International SEO services and packages for brands entering new countries: market research, hreflang, site structure and localization. Get a free audit.", url: "https://www.rankempire.us/international-seo/", images: ["https://www.rankempire.us/img/city.webp"] },
+  twitter: { card: 'summary_large_image', title: "International SEO Services & Packages | RankEmpire", description: "International SEO services and packages for brands entering new countries: market research, hreflang, site structure and localization. Get a free audit." },
 };
 
 export default function Page() {

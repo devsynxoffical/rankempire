@@ -494,3 +494,6 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - Waiting on the owner: see seo-ops/plan.md (city pages, package page merge, exports, keyword data, prices).
 - Second pass, same day: rank checker title and description, SERP checker and backlink checker (direct answer, service call to action, FAQs), 664 body links to hidden city pages removed. Daily scheduled run switched to the recovery loop. Details in seo-ops/daily/2026-12-23.md.
 - Evening run: leftover links to hidden city pages removed or swapped on related cards, the home page, 2 blog posts and guide text. Cleanup only.
+
+## 24 Dec 2026
+- Morning run: /seo-for-hvac/, /international-seo/ and /locations/ improved; /seo-tools/website-seo-checker/ got its direct answer and service call to action. Details in seo-ops/daily/2026-12-24.md.

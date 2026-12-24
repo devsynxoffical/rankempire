@@ -1,3 +1,5 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
+import ToolCta from '@/components/sections/ToolCta';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -16,11 +18,11 @@ import Robo from '@/components/sections/Robo';
 
 export const metadata: Metadata = {
   title: { absolute: "Free SEO Site Checker: Website SEO Checker Tool | RankEmpire" },
-  description: "Free on-page SEO checker for any website page: check title tags, meta descriptions, headings, canonicals and robots directives in seconds.",
+  description: "Free website SEO checker: check any page's title tag, meta description, headings, canonical and robots directives in seconds. No sign-up. Try it now.",
   alternates: { canonical: "https://www.rankempire.us/seo-tools/website-seo-checker/" },
   robots: "index,follow,max-image-preview:large,max-snippet:-1",
-  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Free SEO Site Checker: Website SEO Checker Tool | RankEmpire", description: "Free on-page SEO checker for any website page: check title tags, meta descriptions, headings, canonicals and robots directives in seconds.", url: "https://www.rankempire.us/seo-tools/website-seo-checker/", images: ["https://www.rankempire.us/img/s-tech.webp"] },
-  twitter: { card: 'summary_large_image', title: "Free SEO Site Checker: Website SEO Checker Tool | RankEmpire", description: "Free on-page SEO checker for any website page: check title tags, meta descriptions, headings, canonicals and robots directives in seconds." },
+  openGraph: { type: 'website', siteName: 'RankEmpire', locale: 'en_US', title: "Free SEO Site Checker: Website SEO Checker Tool | RankEmpire", description: "Free website SEO checker: check any page's title tag, meta description, headings, canonical and robots directives in seconds. No sign-up. Try it now.", url: "https://www.rankempire.us/seo-tools/website-seo-checker/", images: ["https://www.rankempire.us/img/s-tech.webp"] },
+  twitter: { card: 'summary_large_image', title: "Free SEO Site Checker: Website SEO Checker Tool | RankEmpire", description: "Free website SEO checker: check any page's title tag, meta description, headings, canonical and robots directives in seconds. No sign-up. Try it now." },
 };
 
 export default function Page() {
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/website-seo-checker" />
         <How />
+        <ToolCta title="Found problems on the page?" text="The checker shows what is missing on one page. Our team fixes it across the whole site: titles, content, technical issues and links. Start with a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/website-seo-checker" />
         <Faq />
