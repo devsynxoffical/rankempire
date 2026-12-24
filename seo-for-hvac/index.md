@@ -32,7 +32,7 @@ Quick answer
 
 HVAC SEO wins two kinds of searches: emergency repair when a system fails, decided in the map pack within minutes, and replacement or installation, researched over weeks. RankEmpire builds the profile, reviews and emergency pages for the first, and detailed system, efficiency, rebate and financing pages for the second, all before the summer and winter peaks.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 24, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why HVAC companies need SEO
 
@@ -286,7 +286,7 @@ Guide
 
 ## HVAC SEO: how heating and cooling companies win more service calls
 
-What HVAC SEO services includeRepair searches vs replacement searchesWhat HVAC SEO experts do in the first 90 daysEmergency repair calls come from the mapReplacement and installation pages for high-value jobsHow to measure HVAC SEOPlan content before each season
+What HVAC SEO services includeRepair searches vs replacement searchesWhat HVAC SEO experts do in the first 90 daysEmergency repair calls come from the mapReplacement and installation pages for high-value jobsHow to measure HVAC SEOHow to choose an HVAC SEO expertHVAC SEO expert or general marketing agency?Plan content before each season
 
 HVAC SEO puts your company in front of homeowners when the AC fails in July and when they plan a new system in spring. HVAC SEO experts build for both: the map pack for urgent repairs, and detailed system and financing pages for replacements.
 
@@ -313,6 +313,14 @@ A system replacement is researched for days or weeks. Homeowners search for cost
 ### How to measure HVAC SEO
 
 Count calls, not rankings. Track four numbers each month: calls and direction requests from the Google Business Profile, form and booking requests from the website, the searches you appear for in Google Search Console, and the jobs your office can tie to an online source. Compare each month with the same month last year, because HVAC demand follows the weather. A mild spring can cut calls for every company in town, and only a year-over-year view shows whether your share is growing.
+
+### How to choose an HVAC SEO expert
+
+An HVAC SEO expert should be able to show three things before you sign. First, how they treat repair and replacement as separate searches, because a no-heat call and a new system quote are won in different places. Second, what they will do on your Google Business Profile, since most emergency calls start in the map results. Third, how they report: calls, booked jobs and form leads, not only rankings. Ask who does the work, how often you will hear from them and whether you keep the site, the content and the profile if you leave. A free [SEO audit](https://www.rankempire.us/seo-audit/) is a simple way to see how an expert thinks before any contract.
+
+### HVAC SEO expert or general marketing agency?
+
+A general agency can run ads and post on social media, but HVAC search has its own rules: seasonal peaks, emergency intent, service areas without a storefront and long research on replacement jobs. A specialist plans content before the season, builds pages for each system and service, and works on reviews and the profile every month. If you already have a marketing agency, the two can work side by side, with SEO delivered behind the agency through [white label SEO](https://www.rankempire.us/white-label-seo/). Companies with one location usually start with [local SEO](https://www.rankempire.us/local-seo/); multi-location contractors add a page and a profile for each branch.
 
 ### Plan content before each season
 

@@ -1,6 +1,6 @@
 ---
-title: "International SEO Services | RankEmpire"
-description: "International SEO for brands entering new countries and languages: market research, hreflang, site structure, localization and global link building."
+title: "International SEO Services & Packages | RankEmpire"
+description: "International SEO services and packages for brands entering new countries: market research, hreflang, site structure and localization. Get a free audit."
 url: https://www.rankempire.us/international-seo/
 ---
 
@@ -32,7 +32,7 @@ Quick answer
 
 International SEO makes a website rank correctly in multiple countries and languages. It includes market and keyword research per country, choosing between subdomains, subfolders and country domains, hreflang tags so each market sees the right version, localization rather than translation, and link building in each target market. RankEmpire supports US brands expanding abroad and international brands entering the US.
 
-Updated December 7, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 24, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -326,7 +326,7 @@ Guide
 
 ## International SEO: how to rank in new countries and languages
 
-Choosing a structure: ccTLDs, subdomains or subfoldersHreflang done rightLocalization, not just translationEarning authority in each marketInternational SEO for US brands and for brands entering the US
+Choosing a structure: ccTLDs, subdomains or subfoldersHreflang done rightLocalization, not just translationEarning authority in each marketInternational SEO packages: what is includedHow to choose an international SEO packageInternational SEO for US brands and for brands entering the US
 
 International SEO makes a website rank correctly for each country and language it targets. It decides which version of a page Google shows to a searcher in Germany, Mexico or Canada, and it fails quietly: a brand can publish translated pages and still show the wrong country version, split its authority, or not rank abroad at all.
 
@@ -345,6 +345,14 @@ Searchers in each market use different words, currencies, units and examples. Ke
 ### Earning authority in each market
 
 Links and mentions from sites in the target country carry the most weight there. Local press, industry associations, partners and directories in each market build that authority, alongside [link building](https://www.rankempire.us/link-building/) for the main domain.
+
+### International SEO packages: what is included
+
+An international SEO package groups the work a site needs to rank in more than one country. Every package starts with market and keyword research for each country, because people in the UK, Canada and Australia search with different words even in the same language. It then covers the site structure decision, hreflang tags, localized titles and content for the priority pages, technical checks in each market and a monthly report split by country. Larger packages add more countries or languages, content written for each market and link building in local publications. The plans on this page show what each level covers; a free [SEO audit](https://www.rankempire.us/seo-audit/) confirms which level fits.
+
+### How to choose an international SEO package
+
+Choose by the number of markets, not by the size of the site. One new country in the same language is the smallest job: localize the key pages, set hreflang and build a few local links. A new language is larger, because research, content and review all need a native speaker. Several countries at once need a clear structure first, or the versions compete with each other. Start with the one or two markets where you already see demand in Search Console, then add markets once those pages rank. For country detail see SEO for [the UK](https://www.rankempire.us/locations/uk/), [Canada](https://www.rankempire.us/locations/canada/), [Australia](https://www.rankempire.us/locations/australia/), [Germany](https://www.rankempire.us/locations/germany/) and [the UAE](https://www.rankempire.us/locations/uae/).
 
 ### International SEO for US brands and for brands entering the US
 

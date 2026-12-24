@@ -184,7 +184,7 @@ Published results: 3.5M+ clicks and 435M+ impressions tracked in client Google S
 - [All tools](https://www.rankempire.us/seo-tools/): eleven browser-based checkers for audits, meta tags, schema, sitemaps, robots.txt, keywords, rankings and backlinks. Nothing is sent to a server.
 - [SEO ROI calculator](https://www.rankempire.us/seo-tools/seo-roi-calculator/): SEO ROI is the revenue that SEO brings in, minus its cost, divided by its cost.
 - [Keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/): To check your keyword ranking for free, search the keyword in a private browser window from the city you serve, copy the results and paste them into this rank checker.
-- [Website SEO checker](https://www.rankempire.us/seo-tools/website-seo-checker/)
+- [Website SEO checker](https://www.rankempire.us/seo-tools/website-seo-checker/): To check the SEO of a page, open it in your browser, view the page source, copy it and paste it into the checker above.
 
 ## Company
 - [About RankEmpire: brand facts](https://www.rankempire.us/about-us/)
