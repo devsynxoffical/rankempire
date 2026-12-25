@@ -18,6 +18,14 @@ City or area (optional)
 
 Free and private: this tool runs entirely in your browser. Want experts to review everything? [Get a professional SEO audit](https://www.rankempire.us/seo-audit/)
 
+Quick answer
+
+## How do I find keywords for my website for free?
+
+To find keywords for free, enter one word or phrase that describes what you sell into the tool above. It builds keyword ideas from that seed and groups them into questions, buying terms and local searches. Pick the terms that match one page each, then check real demand in Google Search Console before you write.
+
+Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+
 How to use it
 
 ## How to use the Keyword Research Tool
@@ -35,6 +43,12 @@ Optional, for local keyword variations.
 ### Check volumes
 
 Paste the ideas into Google Keyword Planner or your SEO tool to see volume and difficulty.
+
+## Have the keywords, need the rankings?
+
+A keyword list is the start. Our team maps each keyword to a page, writes the content and builds the links that move it up. Start with a free SEO audit, returned in 2 business days.
+
+[Get a free SEO audit](https://www.rankempire.us/seo-audit/)[See our SEO services](https://www.rankempire.us/seo-services/)
 
 More free tools
 

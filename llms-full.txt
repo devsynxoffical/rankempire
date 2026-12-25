@@ -1202,6 +1202,12 @@ Bakeries live by the calendar: Valentine's Day, Easter, Mother's Day, graduation
 ### How long bakery SEO takes
 A complete profile with fresh photos and new reviews often lifts map views and direction requests within four to eight weeks. Pages for custom and wedding cakes usually take three to six months to reach the first page, depending on how many bakeries compete nearby. We track profile views, calls, direction requests and the searches you appear for each month, and we do not promise a fixed position.
 
+### Bakery SEO checklist: the first month
+The first month of bakery SEO is setup work that every later step depends on. Claim and complete the Google Business Profile with the right categories, opening hours, order links and fresh photos of what you sell. Give each product line its own page, such as custom cakes, wedding cakes, bread and pastries, with real photos, how to order and how much notice you need. Put the address, phone number and hours in the same format everywhere. Ask recent customers for reviews and reply to each one. Then check the basics with the free website SEO checker (https://www.rankempire.us/seo-tools/website-seo-checker/), or ask for a full SEO audit (https://www.rankempire.us/seo-audit/).
+
+### Wholesale, catering and delivery searches
+Walk-in customers are only one part of bakery search. Cafes and restaurants look for a wholesale bakery, offices look for catering and pastry boxes, and families look for delivery of cakes and bread. Each of these is a different search with a different buyer, so each needs its own page that says what you supply, the area you cover, minimum orders and how to get a quote. These pages face less competition than best bakery near me and often bring larger, repeat orders. If you also run a coffee counter, the same approach applies to cafe SEO (https://www.rankempire.us/seo-for-cafes/), and both sit on a base of local SEO (https://www.rankempire.us/local-seo/).
+
 ### Reviews and photos
 Fresh photos of real orders and reviews that mention the occasion help bakeries stand out in the map pack and in AI recommendations. Local SEO plans for bakeries start at $599 a month; see our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
 
@@ -1247,6 +1253,12 @@ People choose a cafe by rating and by recent photos. Ask regulars for a review w
 
 ### How long cafe SEO takes
 A complete profile with fresh photos and new reviews can lift map views within four to eight weeks. Ranking for wider searches, such as "best coffee shop" in your city, takes longer and depends on how many strong cafes are nearby. Results show first as more map views, direction requests and calls in the profile report. We track those numbers each month and do not guarantee a position.
+
+### Cafe SEO checklist: the first month
+Start with the things people check before they walk in. Complete the Google Business Profile: categories, hours including holidays, attributes such as wifi, outdoor seating and dog friendly, and new photos of the room, the counter and the drinks. Put the menu on the site as text with prices kept current, and give brunch, specialty coffee and private hire their own sections or pages. Make the address, phone and hours identical on the site, the profile and delivery apps. Ask regulars for reviews and reply to them. A Google Business Profile (https://www.rankempire.us/google-business-profile-seo/) review and a free SEO audit (https://www.rankempire.us/seo-audit/) show what is missing.
+
+### One cafe or several locations
+A single cafe needs one strong profile and one site that answers every question about that address. A group with several cafes needs more structure: a page and a Google Business Profile for each location, each with its own hours, photos, menu differences and reviews, linked from a clear locations page. Do not copy the same text across locations, because near-identical pages rarely rank; write what is different about each neighborhood and space. Reviews should be collected per location, not only for the brand. The same structure is used for other food businesses, such as restaurant SEO (https://www.rankempire.us/seo-for-restaurants/), and it is part of our local SEO (https://www.rankempire.us/local-seo/) work.
 
 ### Catering and wholesale
 Cafes that offer office coffee, catering or wholesale beans should give each its own page, because the buyers and searches are different from walk-in customers. Local SEO plans for cafes and coffee shops start at $599 a month; see our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
@@ -2246,6 +2258,9 @@ A free rank checker like this one is best for quick checks of a few keywords fro
 ## Free keyword research tool: how to turn keyword ideas into pages
 URL: https://www.rankempire.us/seo-tools/keyword-research-tool/
 
+Q: How do I find keywords for my website for free?
+A: To find keywords for free, enter one word or phrase that describes what you sell into the tool above. It builds keyword ideas from that seed and groups them into questions, buying terms and local searches. Pick the terms that match one page each, then check real demand in Google Search Console before you write.
+
 This free keyword research tool generates hundreds of keyword ideas from a seed term, grouped into questions, commercial, local and comparison searches. Ideas are only useful once they become pages, so this guide covers how to choose, group and use them.
 
 ### Website keyword checker: find the keywords a page targets
@@ -2509,6 +2524,12 @@ Cost is the most searched charter question and the one most companies avoid. Pub
 
 ### How long yacht charter SEO takes
 Map results for day charters can move within 60 to 90 days once the profile, photos and reviews are in order. Destination and yacht pages usually take four to eight months to reach the first page, and longer in crowded markets such as Miami or the Mediterranean. Start at least six months before your peak season. We track progress in Google Search Console, so you see the searches, positions and clicks for every page. We do not guarantee a position, because no honest SEO company can.
+
+### Yacht charter SEO or paid ads?
+Paid ads bring enquiries the day they start and stop the day the budget ends. SEO takes months to build, but destination pages, fleet pages and guides keep bringing charter enquiries without a cost per click, and they also feed the answers that AI assistants give when someone asks where to charter a yacht. Most charter companies need both: ads for peak season and last-minute dates, SEO for the long research that comes before a high-value booking. Start SEO well before the season you want to fill, because pages need time to be found and trusted. See how the work is planned on the SEO services (https://www.rankempire.us/seo-services/) page, or request a free SEO audit (https://www.rankempire.us/seo-audit/).
+
+### How to measure yacht charter SEO
+Measure charter SEO by enquiries, not only by rankings. Track quote requests, calls and WhatsApp messages that start on the site, and note which page each one came from: a destination page, a yacht page or a guide. In Search Console, watch impressions and position for destination and occasion searches, such as a day charter in a named marina or a corporate event on the water. Reviews and profile views on the Google Business Profile of each marina show local demand. Compare month against the same month last year, because charter demand is seasonal. The free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/) gives a quick position check between reports.
 
 ### Seasonal planning
 Charter demand follows seasons and events. Publish and update pages ahead of peak months and major local events. Local SEO plans for yacht charter companies start at $599 a month; see our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).

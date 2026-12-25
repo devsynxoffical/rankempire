@@ -32,7 +32,7 @@ Quick answer
 
 Bakery SEO wins walk-in and order searches: custom cakes, wedding cakes, cupcakes, bread and gluten-free. A Google Business Profile with menu photos and reviews, a page per product line with ordering details, and local content for events and holidays bring in orders. RankEmpire builds the product pages and the profile system.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why bakeries need SEO
 
@@ -286,7 +286,7 @@ Guide
 
 ## SEO for bakeries: how bakeries win custom orders and walk-ins
 
-What bakery SEO includesCustom orders need their own pagesThe searches a bakery can winGoogle Business Profile for a bakerySeasonal pages bring orders earlyHow long bakery SEO takesReviews and photos
+What bakery SEO includesCustom orders need their own pagesThe searches a bakery can winGoogle Business Profile for a bakerySeasonal pages bring orders earlyHow long bakery SEO takesBakery SEO checklist: the first monthWholesale, catering and delivery searchesReviews and photos
 
 SEO for bakeries has two jobs: bringing in walk-in customers from nearby searches, and winning custom cake and catering orders that are researched days or weeks ahead.
 
@@ -313,6 +313,14 @@ Bakeries live by the calendar: Valentine's Day, Easter, Mother's Day, graduation
 ### How long bakery SEO takes
 
 A complete profile with fresh photos and new reviews often lifts map views and direction requests within four to eight weeks. Pages for custom and wedding cakes usually take three to six months to reach the first page, depending on how many bakeries compete nearby. We track profile views, calls, direction requests and the searches you appear for each month, and we do not promise a fixed position.
+
+### Bakery SEO checklist: the first month
+
+The first month of bakery SEO is setup work that every later step depends on. Claim and complete the Google Business Profile with the right categories, opening hours, order links and fresh photos of what you sell. Give each product line its own page, such as custom cakes, wedding cakes, bread and pastries, with real photos, how to order and how much notice you need. Put the address, phone number and hours in the same format everywhere. Ask recent customers for reviews and reply to each one. Then check the basics with the free [website SEO checker](https://www.rankempire.us/seo-tools/website-seo-checker/), or ask for a full [SEO audit](https://www.rankempire.us/seo-audit/).
+
+### Wholesale, catering and delivery searches
+
+Walk-in customers are only one part of bakery search. Cafes and restaurants look for a wholesale bakery, offices look for catering and pastry boxes, and families look for delivery of cakes and bread. Each of these is a different search with a different buyer, so each needs its own page that says what you supply, the area you cover, minimum orders and how to get a quote. These pages face less competition than best bakery near me and often bring larger, repeat orders. If you also run a coffee counter, the same approach applies to [cafe SEO](https://www.rankempire.us/seo-for-cafes/), and both sit on a base of [local SEO](https://www.rankempire.us/local-seo/).
 
 ### Reviews and photos
 
