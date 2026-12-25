@@ -138,6 +138,14 @@ Search industries
 
 Home Services**14**Medical and Health**7**Legal**2**Automotive**3**Food and Hospitality**6**Professional Services**5**Real Estate and Property**3**Beauty, Fitness and Lifestyle**5**Luxury, Travel and Events**6**
 
+Quick answer
+
+## What are SEO services by industry?
+
+SEO services by industry are search engine optimization plans built around how customers in one trade search. A plumber needs emergency and map results, a law firm needs practice area pages, and a med spa needs treatment pages. RankEmpire has playbooks for 54 business types, each with the keywords, pages and local signals that matter for that trade.
+
+Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+
 01
 
 14 playbooks

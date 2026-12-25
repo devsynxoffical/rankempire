@@ -32,7 +32,7 @@ Quick answer
 
 Roofing SEO wins storm-driven repair searches and planned replacement searches with insurance and financing questions. It needs a map pack presence across every town you serve, pages per roof type and service, storm-response content, reviews and trust signals like licensing and manufacturer certifications. RankEmpire builds the pages and tracks leads by town.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why roofing companies need SEO
 
@@ -286,7 +286,7 @@ Guide
 
 ## Roofing SEO: how roofing companies win storm and replacement searches
 
-Pages for every roofing jobStorm-season contentTrust signals homeowners checkService area pages that rank
+Pages for every roofing jobStorm-season contentTrust signals homeowners checkWhat roofing SEO services includeHow to choose a roofing SEO companyHow long roofing SEO takesService area pages that rank
 
 Roofing searches split into urgent repairs after storms and planned replacements researched over weeks. A roofing SEO company has to win both: the map pack for roof repair near me, and detailed pages for roof replacement, materials and insurance claims.
 
@@ -301,6 +301,18 @@ Hail and hurricane seasons drive predictable spikes. Publish storm damage and in
 ### Trust signals homeowners check
 
 License numbers, insurance, manufacturer certifications, warranties and reviews that mention the job and town. Show them on every service page and on your [Google Business Profile](https://www.rankempire.us/google-business-profile-seo/).
+
+### What roofing SEO services include
+
+Roofing SEO services cover four jobs. First, a Google Business Profile with the right roofing categories, service areas and fresh job photos. Second, one page for each job you want, such as roof repair, roof replacement, storm damage, metal roofing and commercial roofing. Third, reviews that name the job and the town. Fourth, links and mentions from local suppliers, manufacturers and trade groups. We track calls and form leads from each page, so you can see which roofing searches bring booked inspections. The same structure works for other trades, as our [HVAC SEO](https://www.rankempire.us/seo-for-hvac/) guide shows.
+
+### How to choose a roofing SEO company
+
+Ask a roofing SEO company three things before you sign. Which pages will they build or rewrite in the first 90 days? How will they report leads, not only rankings? Who owns the website, the Google Business Profile and the content if you leave? A good answer names specific pages, shows live Search Console and call data, and leaves every account in your name. Be careful with promises of first place in a fixed number of days, since no agency controls Google. You can start with our [free SEO audit](https://www.rankempire.us/seo-audit/), returned in 2 business days.
+
+### How long roofing SEO takes
+
+Most roofing companies see Google Maps movement for nearby searches within the first few months, once the profile, service pages and reviews are in order. Competitive terms such as roof replacement in a large metro take longer, because established roofers already have years of reviews and links. Storm related searches move fastest when the page exists before the storm, so we publish storm damage and insurance claim pages early. Our [local SEO](https://www.rankempire.us/local-seo/) page explains how the map pack ranks businesses.
 
 ### Service area pages that rank
 

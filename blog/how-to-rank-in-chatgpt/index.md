@@ -13,11 +13,11 @@ AI Search
 How ChatGPT picks the sites it mentions, and 8 steps to get your business cited: crawler access, Bing indexing, direct answers and brand mentions.
 
 ![Gaurav Kapoor, founder of RankEmpire](https://www.rankempire.us/img/gaurav-sit.webp)By [Gaurav Kapoor](https://www.rankempire.us/our-team/#gaurav), Founder and Lead SEO Strategist
-November 24, 2026 · 6 min read
+November 24, 2026 · Updated December 25, 2026 · 6 min read
 
 ![Illustration of AI search engines citing sources](https://www.rankempire.us/img/x-ai.webp)
 
-**In this article**How do you rank in ChatGPT?How ChatGPT chooses which sites to mentionThe 8 stepsWhat does not workHow long does it take?Where this fits with SEOSourcesFAQ
+**In this article**How do you rank in ChatGPT?How ChatGPT chooses which sites to mentionThe 8 stepsWhat does not workHow long does it take?How to rank on ChatGPT as a local businessWhere this fits with SEOSourcesFAQ
 
 **Need help?**
 
@@ -64,6 +64,10 @@ That gives you three levers:
 ## How long does it take?
 
 Pages that are already indexed and well structured can start being cited within a few weeks of a ChatGPT search crawl. Being named by ChatGPT for broad questions such as "best agency for X" usually takes longer, because it depends on how often other trusted sites mention your brand.
+
+## How to rank on ChatGPT as a local business
+
+For local questions, such as the best plumber or dentist in a town, ChatGPT leans on business listings, review sites and local pages it can read. Keep your name, address and phone number the same everywhere, complete your Google Business Profile and Bing Places listing, and earn reviews that mention the service and the town. Add a page for each service with a short direct answer at the top. Our [local SEO](https://www.rankempire.us/local-seo/) service covers these steps.
 
 ## Where this fits with SEO
 

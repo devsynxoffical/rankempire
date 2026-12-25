@@ -32,7 +32,7 @@ Quick answer
 
 Cleaning company SEO wins the searches people make when they need a house, office or move-out clean, which are mostly local and mobile. The work centers on a complete Google Business Profile, a page for each service type (residential, commercial, deep, move-out), steady reviews, area pages for the neighborhoods you serve and a rank grid to prove map pack visibility across your territory.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why cleaning companies need SEO
 
@@ -280,7 +280,7 @@ Guide
 
 ## Cleaning company SEO: how cleaning businesses win Google Maps
 
-One page per cleaning serviceCarpet cleaning SEO servicesGoogle Business Profile for cleanersReviews that mention the job and the areaDeep cleaning, move-out and other high-value searchesHow long cleaning company SEO takesRecurring clients and pricing pages
+One page per cleaning serviceCarpet cleaning SEO servicesGoogle Business Profile for cleanersReviews that mention the job and the areaDeep cleaning, move-out and other high-value searchesHow long cleaning company SEO takesWhat a cleaning company SEO agency does each monthMaid service and house cleaning SEORecurring clients and pricing pages
 
 Cleaning customers search for a specific job in a specific area: house cleaning, deep cleaning, move-out cleaning, office cleaning or carpet cleaning near them. This guide explains how a cleaning company SEO agency should approach that, and what to fix first.
 
@@ -307,6 +307,14 @@ One-time jobs bring new customers in. Searches such as "deep cleaning service", 
 ### How long cleaning company SEO takes
 
 Most cleaning companies see more map views and calls within 60 to 90 days of fixing the profile and collecting new reviews. Service pages usually take three to six months to reach the first page. Track four numbers each month: calls and messages from the Google Business Profile, quote requests from the website, the searches you appear for, and how many new clients became recurring. We report these from Google Search Console and the profile, and we do not promise a fixed position.
+
+### What a cleaning company SEO agency does each month
+
+A cleaning company SEO agency should do visible work every month. That means new or improved service pages, Google Business Profile posts and photos, review requests sent after completed jobs, and new local links or listings. It also means a report that shows calls, quote requests and the searches that produced them. If a monthly report only lists rankings, ask for leads by page. Our [local SEO](https://www.rankempire.us/local-seo/) service covers this work for cleaning businesses of any size.
+
+### Maid service and house cleaning SEO
+
+Maid service and house cleaning searches are local and often recurring, so the goal is a first booking that turns into a weekly or fortnightly client. Give recurring cleaning its own page with what is included, how pricing works and which areas you cover. Add a short page for one-off jobs such as spring cleaning. Reviews that mention the same cleaner returning build trust faster than any sales copy. A complete [Google Business Profile](https://www.rankempire.us/google-business-profile-seo/) with services and booking link does the rest.
 
 ### Recurring clients and pricing pages
 

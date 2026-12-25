@@ -32,7 +32,7 @@ Quick answer
 
 Accounting SEO wins clients searching for tax preparation, bookkeeping, small business accounting and CPA near me, with demand peaking before tax deadlines. Service pages per offering and client type, a Google Business Profile, reviews and seasonal tax content drive consultations. RankEmpire times the content calendar to filing season.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -293,7 +293,7 @@ Guide
 
 ## CPA firm SEO services: how accounting firms win clients from search
 
-What our accountant SEO services includeNiche pages win for accounting firmsTiming content to tax seasonAccountant SEO near me: does the agency need to be local?Choosing an accountant SEO companySEO for accountants: how long it takesReviews and trust signals for accounting firms
+What our accountant SEO services includeNiche pages win for accounting firmsTiming content to tax seasonAccountant SEO near me: does the agency need to be local?Choosing an accountant SEO companySEO for accountants: how long it takesAccounting firm SEO: the first 90 daysHow to measure accountant SEOReviews and trust signals for accounting firms
 
 CPA firm SEO services help accountants and accounting firms reach individuals and businesses searching for tax preparation, bookkeeping, payroll, advisory and CPA services near them. Demand spikes before tax deadlines, and clients choose on trust, specialization and clarity about fees.
 
@@ -320,6 +320,14 @@ Ask an accounting SEO company about its experience with professional services, h
 ### SEO for accountants: how long it takes
 
 Most accounting firms see local searches move in three to six months. The timing matters more than in most fields: pages for tax preparation need to be live and indexed by November to rank for the January to April rush, and pages for bookkeeping, payroll and advisory work earn steady searches all year. We plan the calendar backward from tax season so nothing is published too late to count.
+
+### Accounting firm SEO: the first 90 days
+
+In the first month we fix the foundations: Google Business Profile categories, firm details that match everywhere, and technical problems that stop pages being indexed. In the second month we build or rewrite the pages that bring clients, such as tax preparation, bookkeeping, payroll and advisory, plus a page for each niche you serve. In the third month we add content for the questions clients ask and start earning local and industry links. You see the work in a live report from the first week.
+
+### How to measure accountant SEO
+
+Measure accountant SEO by enquiries, not by rankings alone. Track calls, contact forms and booked consultations from search, and note which service each lead asked about. Search Console shows the searches that brought visitors and how positions change over time. You can spot check positions yourself with our free [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/). Expect enquiries to rise before tax season if the pages were published a few months earlier.
 
 ### Reviews and trust signals for accounting firms
 

@@ -32,7 +32,7 @@ Quick answer
 
 B2B SEO targets fewer, higher-value searches made by buying committees over long sales cycles, so it prioritizes bottom-funnel pages (pricing, comparisons, integrations, use cases), account-level content and attribution from organic search to closed deals rather than raw traffic. RankEmpire builds B2B programs around pipeline: pages mapped to each stage of the buying process, reported in leads and revenue.
 
-Updated November 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -239,7 +239,7 @@ Guide
 
 ## B2B SEO: how business-to-business companies win leads from search
 
-Map content to the buying journeyLow volume, high value keywordsProof and expertiseConversion paths for long cyclesTechnical health at scale
+Map content to the buying journeyLow volume, high value keywordsProof and expertiseConversion paths for long cyclesWhat B2B SEO services includeHow long B2B SEO takesTechnical health at scale
 
 B2B buyers research for weeks, involve several people and compare vendors carefully. B2B SEO puts your company in front of them at each stage: when they define the problem, compare solutions and shortlist vendors. This guide covers how B2B SEO differs from local or e-commerce SEO and what to build first.
 
@@ -258,6 +258,14 @@ Case studies, named experts, original research and clear methodology build trust
 ### Conversion paths for long cycles
 
 Most visitors are not ready to buy. Offer next steps that fit each stage: guides, calculators, templates, webinars and a clear way to [book a call](https://www.rankempire.us/book-a-call/). Track assisted conversions, not just last-click leads.
+
+### What B2B SEO services include
+
+B2B SEO services start with keyword research built around the problems your buyers search for, not only product names. From there the work covers pages for each solution and industry you serve, comparison and alternative pages, technical fixes, and content that answers the questions a buying committee asks. Because more buyers now research with AI assistants, we also structure pages so they can be quoted in AI answers. Our [generative engine optimization](https://www.rankempire.us/geo/) service explains that part.
+
+### How long B2B SEO takes
+
+B2B SEO usually shows early movement on specific, lower volume searches within a few months, and takes longer on broad category terms. Sales cycles are long, so judge progress in stages: first impressions and positions, then qualified visits, then demo requests and pipeline. We report each stage in a live dashboard, so you can see the trend before the revenue arrives. A [free SEO audit](https://www.rankempire.us/seo-audit/) shows where your site stands today.
 
 ### Technical health at scale
 

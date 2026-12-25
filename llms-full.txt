@@ -77,6 +77,12 @@ Case studies, named experts, original research and clear methodology build trust
 ### Conversion paths for long cycles
 Most visitors are not ready to buy. Offer next steps that fit each stage: guides, calculators, templates, webinars and a clear way to book a call (https://www.rankempire.us/book-a-call/). Track assisted conversions, not just last-click leads.
 
+### What B2B SEO services include
+B2B SEO services start with keyword research built around the problems your buyers search for, not only product names. From there the work covers pages for each solution and industry you serve, comparison and alternative pages, technical fixes, and content that answers the questions a buying committee asks. Because more buyers now research with AI assistants, we also structure pages so they can be quoted in AI answers. Our generative engine optimization (https://www.rankempire.us/geo/) service explains that part.
+
+### How long B2B SEO takes
+B2B SEO usually shows early movement on specific, lower volume searches within a few months, and takes longer on broad category terms. Sales cycles are long, so judge progress in stages: first impressions and positions, then qualified visits, then demo requests and pipeline. We report each stage in a live dashboard, so you can see the trend before the revenue arrives. A free SEO audit (https://www.rankempire.us/seo-audit/) shows where your site stands today.
+
 ### Technical health at scale
 Larger B2B sites need clean information architecture, fast templates and controlled indexation; see technical SEO (https://www.rankempire.us/technical-seo/) and enterprise SEO (https://www.rankempire.us/enterprise-seo/).
 
@@ -172,6 +178,12 @@ Programmatic pages only work when each page carries unique, useful data. We help
 ### Governance across teams
 Enterprise SEO depends on engineering, product, content and legal teams. We set SEO requirements for releases, review changes before launch and monitor for regressions, which protects rankings during redesigns and migrations.
 
+### Enterprise SEO management: who does what
+Enterprise SEO management works when roles are clear. Your developers own releases, your content team owns publishing, and the SEO team owns the roadmap, the requirements and the checks before and after each release. We write tickets in the format your teams already use and attend the planning meetings where priorities are set. Every change is logged, so a traffic movement can be traced to a release. Our technical SEO (https://www.rankempire.us/technical-seo/) service covers the audits behind that roadmap.
+
+### How to measure enterprise SEO
+Measure enterprise SEO by page template and by business line, not only as one site total. Track indexed pages, impressions, clicks and conversions for each template, such as category, product, location and article pages. That shows which templates deserve the next round of work. Add visibility in AI answers as a separate measure, since large brands are often cited there. Our generative engine optimization (https://www.rankempire.us/geo/) page explains how that is tracked.
+
 ### Enterprise SEO packages
 Enterprise programs are scoped after an audit of the site, teams and goals, and usually combine technical SEO, content strategy, international SEO (https://www.rankempire.us/international-seo/) where needed, and authority building. Compare options on our SEO packages (https://www.rankempire.us/seo-packages/) page or book a free strategy call (https://www.rankempire.us/book-a-call/). For teams that execute in-house, our SEO consulting services (https://www.rankempire.us/seo-consulting/) cover strategy, migrations and training.
 
@@ -253,6 +265,12 @@ Open the Performance report in the profile once a month. Watch four numbers: vie
 
 ### Keep details consistent everywhere
 Your name, address and phone should match across your website, Bing Places, Apple Business Connect, Yelp and industry directories. Inconsistent details weaken trust in the profile. See local SEO (https://www.rankempire.us/local-seo/) for the full program.
+
+## What are SEO services by industry?
+URL: https://www.rankempire.us/industries/
+
+Q: What are SEO services by industry?
+A: SEO services by industry are search engine optimization plans built around how customers in one trade search. A plumber needs emergency and map results, a law firm needs practice area pages, and a med spa needs treatment pages. RankEmpire has playbooks for 54 business types, each with the keywords, pages and local signals that matter for that trade.
 
 ## International SEO: how to rank in new countries and languages
 URL: https://www.rankempire.us/international-seo/
@@ -1112,6 +1130,12 @@ Ask an accounting SEO company about its experience with professional services, h
 ### SEO for accountants: how long it takes
 Most accounting firms see local searches move in three to six months. The timing matters more than in most fields: pages for tax preparation need to be live and indexed by November to rank for the January to April rush, and pages for bookkeeping, payroll and advisory work earn steady searches all year. We plan the calendar backward from tax season so nothing is published too late to count.
 
+### Accounting firm SEO: the first 90 days
+In the first month we fix the foundations: Google Business Profile categories, firm details that match everywhere, and technical problems that stop pages being indexed. In the second month we build or rewrite the pages that bring clients, such as tax preparation, bookkeeping, payroll and advisory, plus a page for each niche you serve. In the third month we add content for the questions clients ask and start earning local and industry links. You see the work in a live report from the first week.
+
+### How to measure accountant SEO
+Measure accountant SEO by enquiries, not by rankings alone. Track calls, contact forms and booked consultations from search, and note which service each lead asked about. Search Console shows the searches that brought visitors and how positions change over time. You can spot check positions yourself with our free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/). Expect enquiries to rise before tax season if the pages were published a few months earlier.
+
 ### Reviews and trust signals for accounting firms
 People choosing an accountant look for proof before they call. Show CPA licenses and state board registration, name the partners with their credentials, and state which software and industries you work with. Ask for Google reviews straight after a return is filed, when clients are most satisfied. Listings in the state CPA society directory and local chamber pages are genuine, relevant links for a firm.
 
@@ -1277,6 +1301,12 @@ A complete Google Business Profile, condition pages (back pain, neck pain, sciat
 ### Condition pages that answer real questions
 Patients search for symptoms before they search for a provider. Pages that explain causes, what treatment involves and how many visits are typical, written with health advertising rules in mind, rank for those searches and build trust.
 
+### Google Maps and reviews for chiropractors
+New patients usually search for a chiropractor near them and choose from the map results. A complete Google Business Profile, with services, booking link, photos of the clinic and accurate hours, is the base. Reviews that mention the condition treated, such as back pain or sciatica, help you appear for those searches. Ask every satisfied patient at the end of a care plan. Our local SEO (https://www.rankempire.us/local-seo/) page explains how Google ranks the local pack.
+
+### How long chiropractic SEO takes
+Most clinics see movement in map results for nearby searches within the first few months, once the profile, condition pages and reviews are in place. Competitive city wide terms take longer. We track calls and online bookings from search, so results are measured in new patients. A free SEO audit (https://www.rankempire.us/seo-audit/), returned in 2 business days, shows what is holding the clinic back today.
+
 ### Insurance and new-patient details
 Many searches include insurance or price questions. Listing accepted plans, cash prices and what happens on the first visit helps patients choose you and gives AI assistants the details they need. Local SEO plans for chiropractors start at $599 a month; see our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
 
@@ -1305,6 +1335,12 @@ One-time jobs bring new customers in. Searches such as "deep cleaning service", 
 
 ### How long cleaning company SEO takes
 Most cleaning companies see more map views and calls within 60 to 90 days of fixing the profile and collecting new reviews. Service pages usually take three to six months to reach the first page. Track four numbers each month: calls and messages from the Google Business Profile, quote requests from the website, the searches you appear for, and how many new clients became recurring. We report these from Google Search Console and the profile, and we do not promise a fixed position.
+
+### What a cleaning company SEO agency does each month
+A cleaning company SEO agency should do visible work every month. That means new or improved service pages, Google Business Profile posts and photos, review requests sent after completed jobs, and new local links or listings. It also means a report that shows calls, quote requests and the searches that produced them. If a monthly report only lists rankings, ask for leads by page. Our local SEO (https://www.rankempire.us/local-seo/) service covers this work for cleaning businesses of any size.
+
+### Maid service and house cleaning SEO
+Maid service and house cleaning searches are local and often recurring, so the goal is a first booking that turns into a weekly or fortnightly client. Give recurring cleaning its own page with what is included, how pricing works and which areas you cover. Add a short page for one-off jobs such as spring cleaning. Reviews that mention the same cleaner returning build trust faster than any sales copy. A complete Google Business Profile (https://www.rankempire.us/google-business-profile-seo/) with services and booking link does the rest.
 
 ### Recurring clients and pricing pages
 Publish starting prices or price ranges and explain recurring discounts. Customers and AI assistants compare, and clear pricing makes you easier to choose. Our SEO for contractors (https://www.rankempire.us/blog/seo-for-contractors/) guide covers the same principles for other home services.
@@ -1679,6 +1715,12 @@ Price is the most common question and the one many med spas avoid. A page that e
 ### How long med spa SEO takes
 Map results for treatment searches can move within 60 to 90 days once the profile is complete and reviews arrive steadily. Treatment and cost pages usually take four to eight months to reach the first page in a large city, and less in a smaller market. We report searches, positions, calls and booking requests each month, and we do not guarantee rankings or patient numbers.
 
+### What med spa SEO pricing depends on
+Med spa SEO pricing depends on three things: how many locations you have, how many treatments need their own page, and how strong the other med spas in your city already are. A single location with a handful of treatments needs less work than a group with several clinics and a full menu of injectables, laser and body treatments. Ask any agency for a written list of what is done each month, so you can compare offers on work, not on a headline price. Our plans are listed on the SEO packages (https://www.rankempire.us/seo-packages/) page.
+
+### Choosing a med spa SEO agency
+A med spa SEO agency should understand medical advertising rules as well as search. Before and after photos need consent, treatment claims must be accurate, and provider credentials should be shown on every treatment page. Ask who writes the content, how it is checked by your medical director, and how consultation bookings are tracked back to search. In cities with many med spas, such as Tampa, Miami or Dallas, expect the plan to lean on reviews and treatment pages that go deeper than the competition. Start with a free SEO audit (https://www.rankempire.us/seo-audit/).
+
 ### Local competition
 Med spa searches are very local and very competitive in cities like Miami (https://www.rankempire.us/locations/miami/), Los Angeles and Tampa. Neighborhood and treatment-plus-city searches are usually the fastest wins. See also plastic surgeon SEO (https://www.rankempire.us/seo-for-plastic-surgeons/).
 
@@ -1848,6 +1890,12 @@ Measure calls and booked jobs, not rankings alone. Each month look at calls and 
 ### Affordable plumber SEO packages
 Plumbing SEO does not need an enterprise budget. A single-location plumber usually starts with a local plan covering the profile, citations, review system and core service pages, then adds area pages and links as the calendar fills. See our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/) and the ranges in our SEO cost guide (https://www.rankempire.us/blog/how-much-does-seo-cost/).
 
+### Plumber SEO for service areas and nearby towns
+Most plumbers work across several towns, yet Google ranks each search by where the customer is. Set your service area correctly in your Google Business Profile, then build a page for each town you truly serve, with real jobs, local photos and reviews from that town. Avoid copying one page and changing the town name, because thin copies rarely rank. Start with the two or three towns that bring the best jobs. Our local SEO (https://www.rankempire.us/local-seo/) page explains how service area businesses rank.
+
+### Reviews and trust signals for plumbers
+Homeowners with a leak choose quickly, and reviews decide the call. Ask for a review after every finished job, and encourage customers to mention the job type and the town. Show your license number, insurance and years in business on the home page and on every service page. Add clear information on call-out fees and response times, since those questions come up in most emergency searches. The same trust signals matter in other trades, as our HVAC SEO (https://www.rankempire.us/seo-for-hvac/) guide explains.
+
 ### Choosing an SEO agency for plumbers
 Ask a plumbing SEO agency how it will win your whole service area on a rank grid, which service pages it will build first and how it tracks calls and booked jobs. The twelve questions in how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) apply, and the best plumber SEO company will show verified results rather than ranking screenshots. Many plumbing companies also offer electrical work; our electrician SEO (https://www.rankempire.us/seo-for-electricians/) page covers that trade, and painting company SEO (https://www.rankempire.us/seo-for-painters/) covers interior and exterior painters.
 
@@ -1911,6 +1959,12 @@ A Google Business Profile for each agent or office, neighborhood guides with sch
 ### Win seller searches, not just buyer searches
 Portals dominate generic buyer searches like homes for sale in a city. Seller searches such as sell my house in a neighborhood, home value, or best listing agent are less crowded and worth more, because each seller is a listing. Dedicated seller pages and a valuation offer convert this traffic.
 
+### Google Business Profile and reviews for agents
+Buyers and sellers check an agent's reviews before they call. Keep one Google Business Profile for each office or agent that qualifies, with correct categories, service areas and recent photos. Ask clients for a review at closing and suggest they mention the neighborhood and whether they bought or sold. Those details help you appear for neighborhood searches. Our Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) service covers the setup and the monthly upkeep.
+
+### How long real estate SEO takes
+Real estate SEO moves first on specific searches, such as homes or agents in a named neighborhood, and later on city wide terms where the large portals dominate. Expect early signs in impressions and map views within a few months, then calls and valuation requests. We report leads by page, so you can see which neighborhoods pay back. Start with a free SEO audit (https://www.rankempire.us/seo-audit/) to see where the site stands.
+
 ### Neighborhood pages with real local detail
 Pages that describe streets, schools, price ranges, housing styles and what buyers ask about rank well and get cited by AI assistants. Pages that only swap the neighborhood name do not. Update them as the market changes so the information stays accurate. Local SEO plans for real estate agents start at $599 a month; see our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
 
@@ -1927,6 +1981,12 @@ A complete Google Business Profile with menu, attributes, reservations and fresh
 
 ### Menus that search engines can read
 PDF and image menus are hard for search engines and AI assistants to read. An HTML menu with dish names, short descriptions, dietary labels and prices helps you appear for dish and cuisine searches such as best birria tacos or vegan ramen near you.
+
+### Google Business Profile and reviews for restaurants
+Most restaurant searches end on Google Maps, so the Business Profile does much of the work. Choose the right primary category, add menu and reservation links, upload current photos of dishes and the dining room, and keep opening hours correct on holidays. Reply to reviews, including the critical ones, since diners read the replies. Our Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) service handles this each month.
+
+### How long restaurant SEO takes
+A restaurant with a complete profile and a readable menu often sees more map views and direction requests within the first few months. Ranking for broad searches such as best restaurant in a large city takes longer, because it depends on review volume and mentions on local guides. Cuisine and dish searches move sooner. We report calls, direction requests and reservation clicks, so you can judge the work by covers, not by positions alone. See local SEO (https://www.rankempire.us/local-seo/) for how the map pack ranks.
 
 ### Catering SEO for restaurants and caterers
 Catering searches come from office managers, event planners and families planning parties, often weeks ahead. A dedicated catering page with packages, minimum order sizes, per-person price ranges, service area, lead times and photos of real events ranks for catering near me and corporate catering searches. Add Catering as a service on your Google Business Profile and ask catering clients for reviews that mention the event. Local SEO plans for restaurants start at $599 a month; see our local SEO packages (https://www.rankempire.us/seo-packages/local-seo/).
@@ -1947,6 +2007,15 @@ Hail and hurricane seasons drive predictable spikes. Publish storm damage and in
 
 ### Trust signals homeowners check
 License numbers, insurance, manufacturer certifications, warranties and reviews that mention the job and town. Show them on every service page and on your Google Business Profile (https://www.rankempire.us/google-business-profile-seo/).
+
+### What roofing SEO services include
+Roofing SEO services cover four jobs. First, a Google Business Profile with the right roofing categories, service areas and fresh job photos. Second, one page for each job you want, such as roof repair, roof replacement, storm damage, metal roofing and commercial roofing. Third, reviews that name the job and the town. Fourth, links and mentions from local suppliers, manufacturers and trade groups. We track calls and form leads from each page, so you can see which roofing searches bring booked inspections. The same structure works for other trades, as our HVAC SEO (https://www.rankempire.us/seo-for-hvac/) guide shows.
+
+### How to choose a roofing SEO company
+Ask a roofing SEO company three things before you sign. Which pages will they build or rewrite in the first 90 days? How will they report leads, not only rankings? Who owns the website, the Google Business Profile and the content if you leave? A good answer names specific pages, shows live Search Console and call data, and leaves every account in your name. Be careful with promises of first place in a fixed number of days, since no agency controls Google. You can start with our free SEO audit (https://www.rankempire.us/seo-audit/), returned in 2 business days.
+
+### How long roofing SEO takes
+Most roofing companies see Google Maps movement for nearby searches within the first few months, once the profile, service pages and reviews are in order. Competitive terms such as roof replacement in a large metro take longer, because established roofers already have years of reviews and links. Storm related searches move fastest when the page exists before the storm, so we publish storm damage and insurance claim pages early. Our local SEO (https://www.rankempire.us/local-seo/) page explains how the map pack ranks businesses.
 
 ### Service area pages that rank
 Build pages only for towns where you have completed roofs, with project photos and reviews from those customers. Our SEO for contractors (https://www.rankempire.us/blog/seo-for-contractors/) guide explains the full approach. Roofers who also handle exterior work can borrow from our painting company SEO (https://www.rankempire.us/seo-for-painters/) and electrician SEO services (https://www.rankempire.us/seo-for-electricians/) pages.
@@ -4611,7 +4680,7 @@ Search the question in a private window and check the linked sources. Search Con
 
 ## Best Generative Engine Optimization Tools for Tracking AI Visibility
 URL: https://www.rankempire.us/blog/best-generative-engine-optimization-tools/
-Updated: 2026-11-24
+Updated: 2026-12-25
 
 Generative engine optimization tools show whether AI assistants such as ChatGPT, Perplexity, Gemini and Google AI Overviews mention your brand, and which pages they cite. There is no official ranking report for AI answers, so these tools estimate visibility by running prompts and recording the results. This guide covers what to look for and the main options.
 
@@ -4650,6 +4719,10 @@ Features and coverage change quickly in this category, so check each tool's curr
 | Local business or small team | Search Console, Bing Webmaster Tools and a monthly manual prompt log |
 | Growing brand with an SEO tool already | Add the AI visibility features of the SEO suite you use |
 | Brand where AI answers drive real revenue | A dedicated tracker with your own prompts, weekly checks and competitor comparison |
+
+### GEO checkers, trackers and analysis tools: what is the difference?
+
+The names overlap, but the jobs differ. A GEO checker runs a one-off test: you enter a prompt or a page and see whether an AI assistant mentions or cites you today. A GEO tracking tool repeats the same prompts on a schedule and shows the trend over weeks. A GEO analysis tool goes further and shows which sources the assistants cite instead of you, so you know where to earn mentions. Most teams need a tracker first, then analysis once there is a trend to explain.
 
 ### What the tools cannot do
 
@@ -4691,7 +4764,7 @@ Weekly with a tracker, or monthly with a manual log. AI answers change often, so
 
 ## How to Rank in ChatGPT: 8 Steps to Get Your Business Mentioned
 URL: https://www.rankempire.us/blog/how-to-rank-in-chatgpt/
-Updated: 2026-11-24
+Updated: 2026-12-25
 
 ChatGPT does not have a ranking you can buy or a setting you can switch on. When it searches the web, it picks a handful of sources it can reach, trust and quote. Ranking in ChatGPT means becoming one of those sources for the questions your buyers ask.
 
@@ -4732,6 +4805,10 @@ That gives you three levers:
 ### How long does it take?
 
 Pages that are already indexed and well structured can start being cited within a few weeks of a ChatGPT search crawl. Being named by ChatGPT for broad questions such as "best agency for X" usually takes longer, because it depends on how often other trusted sites mention your brand.
+
+### How to rank on ChatGPT as a local business
+
+For local questions, such as the best plumber or dentist in a town, ChatGPT leans on business listings, review sites and local pages it can read. Keep your name, address and phone number the same everywhere, complete your Google Business Profile and Bing Places listing, and earn reviews that mention the service and the town. Add a page for each service with a short direct answer at the top. Our local SEO (https://www.rankempire.us/local-seo/) service covers these steps.
 
 ### Where this fits with SEO
 
@@ -4973,7 +5050,7 @@ Who is the best SEO company in the USA? The honest answer is that it depends on 
 
 ### Why there is no single best SEO company
 
-If you need local results, compare our SEO services in the USA by city (https://www.rankempire.us/locations/) and our SEO company in Phoenix (https://www.rankempire.us/locations/phoenix/).
+If you need local results, compare our SEO services in the USA by city (https://www.rankempire.us/locations/) and our SEO company in Chicago (https://www.rankempire.us/locations/chicago/).
 
 "Best" depends on the job. A national ecommerce brand, a SaaS company and a plumber in Phoenix need very different work:
 
@@ -5699,7 +5776,7 @@ Track structured data coverage and listing accuracy, run a monthly set of agent-
 URL: https://www.rankempire.us/blog/how-to-choose-an-seo-company/
 Updated: 2026-11-30
 
-Finding the best SEO company for your business starts with knowing what to ask. Choosing an SEO company is hard because most of the work is invisible until months later. Two agencies can send near-identical proposals at very different prices, and the difference only shows up in month six, when one has built rankings that compound and the other has a report full of activity and a flat graph. This guide gives you the twelve questions that separate them, the red flags to walk away from, and a simple way to compare proposals side by side, whether you are hiring an SEO company in New York (https://www.rankempire.us/locations/new-york/), a Chicago SEO agency (https://www.rankempire.us/locations/chicago/) or a specialist for your industry.
+Finding the best SEO company for your business starts with knowing what to ask. Choosing an SEO company is hard because most of the work is invisible until months later. Two agencies can send near-identical proposals at very different prices, and the difference only shows up in month six, when one has built rankings that compound and the other has a report full of activity and a flat graph. This guide gives you the twelve questions that separate them, the red flags to walk away from, and a simple way to compare proposals side by side, whether you are hiring an SEO company in New York, a Chicago SEO agency (https://www.rankempire.us/locations/chicago/) or a specialist for your industry.
 
 ### Start with what you need, not who is selling
 
@@ -5787,7 +5864,7 @@ Price comes last. A cheaper proposal that fails three rows costs more in the end
 
 ### Local agency or remote specialist?
 
-A local agency knows your city's neighborhoods and competition, and some businesses value meeting in person. A remote specialist may know your industry better and often costs less because overheads are lower. What matters more than location is whether the team understands your market. For local businesses, ask any agency, local or not, to show how they would rank you across your whole service area, not just near your office; that is what a rank grid report is for. RankEmpire is an SEO company (https://www.rankempire.us/seo-company/) that works remotely with US businesses and runs dedicated programs in cities like Houston (https://www.rankempire.us/locations/houston/), Los Angeles (https://www.rankempire.us/locations/los-angeles/), New York and Chicago, and across states such as Texas (https://www.rankempire.us/locations/texas/), California (https://www.rankempire.us/locations/california/) and Florida (https://www.rankempire.us/locations/florida/).
+A local agency knows your city's neighborhoods and competition, and some businesses value meeting in person. A remote specialist may know your industry better and often costs less because overheads are lower. What matters more than location is whether the team understands your market. For local businesses, ask any agency, local or not, to show how they would rank you across your whole service area, not just near your office; that is what a rank grid report is for. RankEmpire is an SEO company (https://www.rankempire.us/seo-company/) that works remotely with US businesses and runs dedicated programs in cities like Houston (https://www.rankempire.us/locations/houston/), Los Angeles, New York and Chicago, and across states such as Texas, California and Florida.
 
 ### When SEO consulting is the better choice
 

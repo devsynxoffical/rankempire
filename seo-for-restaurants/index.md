@@ -32,7 +32,7 @@ Quick answer
 
 Restaurant SEO is decided in the map pack and in discovery searches by cuisine, neighborhood and occasion. A complete Google Business Profile with menu, photos, reservations and reviews, a fast site with menu and location pages, and mentions on local guides drive covers. RankEmpire optimizes the profile and earns the local mentions.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why restaurants need SEO
 
@@ -286,7 +286,7 @@ Guide
 
 ## Restaurant SEO: how restaurants fill tables from Google and Maps
 
-What restaurant SEO services includeMenus that search engines can readCatering SEO for restaurants and caterers
+What restaurant SEO services includeMenus that search engines can readGoogle Business Profile and reviews for restaurantsHow long restaurant SEO takesCatering SEO for restaurants and caterers
 
 Restaurant SEO is mostly won on Google Maps and in AI answers to questions like best brunch near me. The website supports it with menu pages, catering details and the information diners check before they book.
 
@@ -297,6 +297,14 @@ A complete Google Business Profile with menu, attributes, reservations and fresh
 ### Menus that search engines can read
 
 PDF and image menus are hard for search engines and AI assistants to read. An HTML menu with dish names, short descriptions, dietary labels and prices helps you appear for dish and cuisine searches such as best birria tacos or vegan ramen near you.
+
+### Google Business Profile and reviews for restaurants
+
+Most restaurant searches end on Google Maps, so the Business Profile does much of the work. Choose the right primary category, add menu and reservation links, upload current photos of dishes and the dining room, and keep opening hours correct on holidays. Reply to reviews, including the critical ones, since diners read the replies. Our [Google Business Profile SEO](https://www.rankempire.us/google-business-profile-seo/) service handles this each month.
+
+### How long restaurant SEO takes
+
+A restaurant with a complete profile and a readable menu often sees more map views and direction requests within the first few months. Ranking for broad searches such as best restaurant in a large city takes longer, because it depends on review volume and mentions on local guides. Cuisine and dish searches move sooner. We report calls, direction requests and reservation clicks, so you can judge the work by covers, not by positions alone. See [local SEO](https://www.rankempire.us/local-seo/) for how the map pack ranks.
 
 ### Catering SEO for restaurants and caterers
 
