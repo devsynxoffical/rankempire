@@ -758,5 +758,10 @@
     "q": "How do I find keywords for my website for free?",
     "a": "To find keywords for free, enter one word or phrase that describes what you sell into the tool above. It builds keyword ideas from that seed and groups them into questions, buying terms and local searches. Pick the terms that match one page each, then check real demand in Google Search Console before you write.",
     "description": "Free keyword research tool and SEO keyword checker: get hundreds of keyword ideas from one seed term, grouped by question, commercial and local intent."
+  },
+  "industries": {
+    "q": "What are SEO services by industry?",
+    "a": "SEO services by industry are search engine optimization plans built around how customers in one trade search. A plumber needs emergency and map results, a law firm needs practice area pages, and a med spa needs treatment pages. RankEmpire has playbooks for 54 business types, each with the keywords, pages and local signals that matter for that trade.",
+    "description": "SEO services by industry explained."
   }
 }

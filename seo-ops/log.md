@@ -22,3 +22,16 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-25 morning | /seo-for-cafes/ | 2 guide sections added (first month checklist; one cafe or several locations). Title and description unchanged | cafe seo | cafe seo 18.2 (12); seo cafe 17.4 (7) |
 | 2026-12-25 morning | /seo-for-yacht-charter/ | 2 guide sections added (SEO or paid ads; how to measure). Title and description unchanged | yacht charter seo | 19.2 (13) |
 | 2026-12-25 morning | /seo-tools/keyword-research-tool/ | Intent fix: direct answer block and service call to action added. Title and description unchanged | keyword research tool | page 62.4; keyword seo checker 31 (9) |
+| 2026-12-25 owner request | /seo-for-roofing/ | 3 guide sections added (what services include, choosing a company, timelines). Title and description unchanged | roofing seo services | page 91.4 (3 to 9 Dec), 1 impression 17 to 23 Dec |
+| 2026-12-25 owner request | /seo-for-med-spas/ | 2 guide sections added (what pricing depends on, choosing an agency) | med spa seo | page 85.8 then 93.3 |
+| 2026-12-25 owner request | /seo-for-cleaning/ | 2 guide sections added (monthly agency work, maid service and house cleaning) | cleaning company seo | page 61.9 then 77.7 |
+| 2026-12-25 owner request | /seo-for-plumbers/ | 2 guide sections added (service areas, reviews and trust) | seo for plumbers | page 78 then 86.8 |
+| 2026-12-25 owner request | /seo-for-accountants/ | 2 guide sections added (first 90 days, how to measure) | seo for accountants | page 67 then 79.6 |
+| 2026-12-25 owner request | /b2b-seo/ | 2 guide sections added (what services include, timelines) | b2b seo services | page 70.4 then 93 |
+| 2026-12-25 owner request | /enterprise-seo/ | 2 guide sections added (management roles, measurement) | enterprise seo services | page 65.9 then 84 |
+| 2026-12-25 owner request | /industries/ | Direct answer block added | seo services by industry | page 69.6 (264 impressions) then 62.9 (8 impressions) |
+| 2026-12-25 owner request | /blog/how-to-rank-in-chatgpt/ | New section on local businesses | how to rank in chatgpt | 81.2 (300 impressions) then 0 impressions |
+| 2026-12-25 owner request | /blog/best-generative-engine-optimization-tools/ | New section on checkers, trackers and analysis tools | generative engine optimization tools | 78.6 (839 impressions) then 0 impressions |
+| 2026-12-25 owner request | /seo-for-restaurants/ | 2 guide sections added (Business Profile and reviews, timelines) | restaurant seo | page 82.6 |
+| 2026-12-25 owner request | /seo-for-chiropractors/ | 2 guide sections added (Maps and reviews, timelines) | chiropractic seo | page 85.1 |
+| 2026-12-25 owner request | /seo-for-real-estate/ | 2 guide sections added (Business Profile and reviews, timelines) | real estate seo | page 69.4 |

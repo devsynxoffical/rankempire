@@ -5,6 +5,7 @@ import Header from '@/components/layout/Header';
 import MobileMenu from '@/components/layout/MobileMenu';
 import Footer from '@/components/layout/Footer';
 import OrgSchema from '@/components/seo/OrgSchema';
+import QuickAnswer from '@/components/seo/QuickAnswer';
 import SearchSurfaces from '@/components/sections/SearchSurfaces';
 import V0 from '@/components/pages/industries/V0';
 import IhTop from '@/components/pages/industries/IhTop';
@@ -36,6 +37,7 @@ export default function Page() {
         <V0 />
         <SearchSurfaces slug="industries" kind="hub" audience="your business" kw="seo for small business" question="Does SEO work for my industry?" />
         <IhTop />
+        <QuickAnswer slug="industries" />
         <Indlist />
         <Wrap />
         <Pmq />

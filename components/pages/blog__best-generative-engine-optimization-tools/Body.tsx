@@ -2,7 +2,7 @@
 import AuthorCard from '@/components/blog/AuthorCard';
 import PreferredSource from '@/components/sections/PreferredSource';
 
-export const WORDS = 872;
+export const WORDS = 969;
 export const FAQ = [{"q":"What is a GEO tool?","a":"A GEO tool checks whether AI assistants mention your brand and cite your pages for a list of questions, and tracks how that changes over time."},{"q":"Is there a free generative engine optimization tool?","a":"Google Search Console and Bing Webmaster Tools are free and show search performance that feeds AI features. A monthly manual prompt log is also free. Dedicated trackers are paid."},{"q":"Can a GEO tool show how many people ask ChatGPT a question?","a":"No. AI companies do not publish prompt volumes, so tools track sample prompts, not search demand."},{"q":"Do I need a GEO tool if I already do SEO?","a":"If AI answers matter for your buyers, yes. SEO tools show rankings in search results, while GEO tools show mentions and citations inside AI answers."},{"q":"How often should I check AI visibility?","a":"Weekly with a tracker, or monthly with a manual log. AI answers change often, so judge progress by the trend over several weeks."}];
 
 export default function Body() {
@@ -15,6 +15,7 @@ export default function Body() {
           <a href="#how-to-choose-a-geo-tool">{"How to choose a GEO tool"}</a>
           <a href="#the-main-tools">{"The main tools"}</a>
           <a href="#which-setup-we-recommend">{"Which setup we recommend"}</a>
+          <a href="#geo-checkers-trackers-and-analysis-tools-what-is-the-difference">{"GEO checkers, trackers and analysis tools: what is the difference?"}</a>
           <a href="#what-the-tools-cannot-do">{"What the tools cannot do"}</a>
           <a href="#next-steps">{"Next steps"}</a>
           <a href="#sources">{"Sources"}</a>
@@ -41,6 +42,8 @@ export default function Body() {
           <p>{"Features and coverage change quickly in this category, so check each tool's current engines, limits and pricing before you buy. RankEmpire has no affiliation with any of these tools."}</p>
           <h2 id="which-setup-we-recommend">{"Which setup we recommend"}</h2>
           <div className="tbl-wrap"><table><thead><tr><th>{"Business"}</th><th>{"Setup"}</th></tr></thead><tbody><tr><td>{"Local business or small team"}</td><td>{"Search Console, Bing Webmaster Tools and a monthly manual prompt log"}</td></tr><tr><td>{"Growing brand with an SEO tool already"}</td><td>{"Add the AI visibility features of the SEO suite you use"}</td></tr><tr><td>{"Brand where AI answers drive real revenue"}</td><td>{"A dedicated tracker with your own prompts, weekly checks and competitor comparison"}</td></tr></tbody></table></div>
+          <h2 id="geo-checkers-trackers-and-analysis-tools-what-is-the-difference">{"GEO checkers, trackers and analysis tools: what is the difference?"}</h2>
+          <p>{"The names overlap, but the jobs differ. A GEO checker runs a one-off test: you enter a prompt or a page and see whether an AI assistant mentions or cites you today. A GEO tracking tool repeats the same prompts on a schedule and shows the trend over weeks. A GEO analysis tool goes further and shows which sources the assistants cite instead of you, so you know where to earn mentions. Most teams need a tracker first, then analysis once there is a trend to explain."}</p>
           <h2 id="what-the-tools-cannot-do">{"What the tools cannot do"}</h2>
           <ul><li><strong>{"They do not show real prompt volumes."}</strong>{" No tool knows how many people ask ChatGPT a given question, so treat prompt lists as samples, not traffic forecasts."}</li><li><strong>{"They cannot make you visible."}</strong>{" A tracker tells you where you stand. Being cited still depends on crawlable pages, clear answers and mentions on trusted sites, which our "}<a href="/geo/">{"generative engine optimization"}</a>{" service covers."}</li><li><strong>{"Results vary by user."}</strong>{" Assistants personalize and change answers, so look at trends over several weeks."}</li></ul>
           <h2 id="next-steps">{"Next steps"}</h2>

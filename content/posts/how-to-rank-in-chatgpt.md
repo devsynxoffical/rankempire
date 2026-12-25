@@ -38,6 +38,10 @@ That gives you three levers:
 
 Pages that are already indexed and well structured can start being cited within a few weeks of a ChatGPT search crawl. Being named by ChatGPT for broad questions such as "best agency for X" usually takes longer, because it depends on how often other trusted sites mention your brand.
 
+## How to rank on ChatGPT as a local business
+
+For local questions, such as the best plumber or dentist in a town, ChatGPT leans on business listings, review sites and local pages it can read. Keep your name, address and phone number the same everywhere, complete your Google Business Profile and Bing Places listing, and earn reviews that mention the service and the town. Add a page for each service with a short direct answer at the top. Our [local SEO](/local-seo/) service covers these steps.
+
 ## Where this fits with SEO
 
 Ranking in ChatGPT is not a separate project from SEO. The same crawlability, clear answers and trusted mentions help you rank in Google, win AI Overviews and get cited in ChatGPT. Our guide to [AEO vs GEO vs SEO](/blog/aeo-vs-geo-vs-seo/) explains how the three fit together, and our [generative engine optimization](/geo/) service covers the work in full. To see which tools can track your AI visibility, read [the best GEO tools](/blog/best-generative-engine-optimization-tools/).

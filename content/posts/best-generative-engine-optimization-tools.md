@@ -36,6 +36,10 @@ Features and coverage change quickly in this category, so check each tool's curr
 | Growing brand with an SEO tool already | Add the AI visibility features of the SEO suite you use |
 | Brand where AI answers drive real revenue | A dedicated tracker with your own prompts, weekly checks and competitor comparison |
 
+## GEO checkers, trackers and analysis tools: what is the difference?
+
+The names overlap, but the jobs differ. A GEO checker runs a one-off test: you enter a prompt or a page and see whether an AI assistant mentions or cites you today. A GEO tracking tool repeats the same prompts on a schedule and shows the trend over weeks. A GEO analysis tool goes further and shows which sources the assistants cite instead of you, so you know where to earn mentions. Most teams need a tracker first, then analysis once there is a trend to explain.
+
 ## What the tools cannot do
 
 - **They do not show real prompt volumes.** No tool knows how many people ask ChatGPT a given question, so treat prompt lists as samples, not traffic forecasts.

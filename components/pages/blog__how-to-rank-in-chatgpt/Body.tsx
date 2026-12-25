@@ -2,7 +2,7 @@
 import AuthorCard from '@/components/blog/AuthorCard';
 import PreferredSource from '@/components/sections/PreferredSource';
 
-export const WORDS = 885;
+export const WORDS = 970;
 export const FAQ = [{"q":"Can I pay to rank in ChatGPT?","a":"No. ChatGPT does not sell placement in its answers. You earn mentions by being easy to find, easy to quote and trusted by other sources."},{"q":"Does ChatGPT use Google or Bing?","a":"OpenAI says ChatGPT search uses third-party search providers, including Bing, and its own crawler, OAI-SearchBot. Being indexed in Bing and allowing OAI-SearchBot both help."},{"q":"Should I block GPTBot?","a":"Blocking GPTBot stops your content being used to train OpenAI's models, but it does not stop ChatGPT search. To appear in ChatGPT search answers, keep OAI-SearchBot allowed."},{"q":"How do I check if ChatGPT mentions my business?","a":"Write down the questions your buyers ask, run them in ChatGPT with search enabled each month and record whether your brand is named and which page is cited."},{"q":"Is ranking in ChatGPT different from SEO?","a":"It uses the same foundations: crawlable pages, direct answers and a trusted brand. The difference is that AI answers reward quotable facts and mentions across the web even more than classic rankings do."}];
 
 export default function Body() {
@@ -16,6 +16,7 @@ export default function Body() {
           <a href="#the-8-steps">{"The 8 steps"}</a>
           <a href="#what-does-not-work">{"What does not work"}</a>
           <a href="#how-long-does-it-take">{"How long does it take?"}</a>
+          <a href="#how-to-rank-on-chatgpt-as-a-local-business">{"How to rank on ChatGPT as a local business"}</a>
           <a href="#where-this-fits-with-seo">{"Where this fits with SEO"}</a>
           <a href="#sources">{"Sources"}</a>
           <a href="#faq">{"FAQ"}</a>
@@ -44,6 +45,8 @@ export default function Body() {
           <ul><li><strong>{"Stuffing pages with \"ChatGPT\" keywords."}</strong>{" ChatGPT answers the buyer's question, not the word ChatGPT."}</li><li><strong>{"Hidden text or prompt instructions on the page."}</strong>{" They are ignored or treated as manipulation."}</li><li><strong>{"Buying mentions on low-quality sites."}</strong>{" Spam links and paid placements on link farms do not build the trust AI tools look for."}</li><li><strong>{"Expecting overnight results."}</strong>{" Search access changes can show within weeks; brand presence builds over months."}</li></ul>
           <h2 id="how-long-does-it-take">{"How long does it take?"}</h2>
           <p>{"Pages that are already indexed and well structured can start being cited within a few weeks of a ChatGPT search crawl. Being named by ChatGPT for broad questions such as \"best agency for X\" usually takes longer, because it depends on how often other trusted sites mention your brand."}</p>
+          <h2 id="how-to-rank-on-chatgpt-as-a-local-business">{"How to rank on ChatGPT as a local business"}</h2>
+          <p>{"For local questions, such as the best plumber or dentist in a town, ChatGPT leans on business listings, review sites and local pages it can read. Keep your name, address and phone number the same everywhere, complete your Google Business Profile and Bing Places listing, and earn reviews that mention the service and the town. Add a page for each service with a short direct answer at the top. Our "}<a href="/local-seo/">{"local SEO"}</a>{" service covers these steps."}</p>
           <h2 id="where-this-fits-with-seo">{"Where this fits with SEO"}</h2>
           <p>{"Ranking in ChatGPT is not a separate project from SEO. The same crawlability, clear answers and trusted mentions help you rank in Google, win AI Overviews and get cited in ChatGPT. Our guide to "}<a href="/blog/aeo-vs-geo-vs-seo/">{"AEO vs GEO vs SEO"}</a>{" explains how the three fit together, and our "}<a href="/geo/">{"generative engine optimization"}</a>{" service covers the work in full. To see which tools can track your AI visibility, read "}<a href="/blog/best-generative-engine-optimization-tools/">{"the best GEO tools"}</a>{"."}</p>
           <h2 id="sources">{"Sources"}</h2>
