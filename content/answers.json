@@ -753,5 +753,10 @@
     "q": "How do I check the SEO of a website page?",
     "a": "To check the SEO of a page, open it in your browser, view the page source, copy it and paste it into the checker above. The tool reads the title tag, meta description, headings, canonical and robots directives and scores them. It runs in your browser, so nothing is uploaded or stored.",
     "description": "Free website SEO checker: check any page's title tag, meta description, headings, canonical and robots directives in seconds. No sign-up. Try it now."
+  },
+  "seo-tools/keyword-research-tool": {
+    "q": "How do I find keywords for my website for free?",
+    "a": "To find keywords for free, enter one word or phrase that describes what you sell into the tool above. It builds keyword ideas from that seed and groups them into questions, buying terms and local searches. Pick the terms that match one page each, then check real demand in Google Search Console before you write.",
+    "description": "Free keyword research tool and SEO keyword checker: get hundreds of keyword ideas from one seed term, grouped by question, commercial and local intent."
   }
 }

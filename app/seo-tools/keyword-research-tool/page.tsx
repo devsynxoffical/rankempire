@@ -1,3 +1,5 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
+import ToolCta from '@/components/sections/ToolCta';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/keyword-research-tool" />
         <How />
+        <ToolCta title="Have the keywords, need the rankings?" text="A keyword list is the start. Our team maps each keyword to a page, writes the content and builds the links that move it up. Start with a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/keyword-research-tool" />
         <Faq />
