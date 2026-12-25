@@ -35,3 +35,4 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-25 owner request | /seo-for-restaurants/ | 2 guide sections added (Business Profile and reviews, timelines) | restaurant seo | page 82.6 |
 | 2026-12-25 owner request | /seo-for-chiropractors/ | 2 guide sections added (Maps and reviews, timelines) | chiropractic seo | page 85.1 |
 | 2026-12-25 owner request | /seo-for-real-estate/ | 2 guide sections added (Business Profile and reviews, timelines) | real estate seo | page 69.4 |
+| 2026-12-25 evening | (none) | No content edits: daily limits used and 7-day rule. Cleanup check and live check of 8 pages passed | n/a | n/a |
