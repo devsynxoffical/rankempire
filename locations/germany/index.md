@@ -111,7 +111,7 @@ Pick a time that suits you for a call with Gaurav Kapoor. We review your site, y
 
 [Open the booking page](https://www.rankempire.us/book-a-call/)
 
-Prefer to message first? [Chat on WhatsApp](https://wa.me/919625695456?text=Hi%20RankEmpire%2C%20I'd%20like%20to%20book%20a%20free%20SEO%20strategy%20call.%20When%20are%20you%20available%3F) or email [hello@rankempire.com](mailto:hello@rankempire.com).
+Prefer to message first? [Chat on WhatsApp](https://wa.me/19297063144?text=Hi%20RankEmpire%2C%20I'd%20like%20to%20book%20a%20free%20SEO%20strategy%20call.%20When%20are%20you%20available%3F) or email [hello@rankempire.com](mailto:hello@rankempire.com).
 
 **Free SEO strategy call**with Gaurav Kapoor, Founder and Lead SEO Strategist
 
