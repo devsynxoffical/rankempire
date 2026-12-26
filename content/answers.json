@@ -763,5 +763,10 @@
     "q": "What are SEO services by industry?",
     "a": "SEO services by industry are search engine optimization plans built around how customers in one trade search. A plumber needs emergency and map results, a law firm needs practice area pages, and a med spa needs treatment pages. RankEmpire has playbooks for 54 business types, each with the keywords, pages and local signals that matter for that trade.",
     "description": "SEO services by industry explained."
+  },
+  "seo-tools/meta-tag-checker": {
+    "q": "How do I check the meta tags of a web page?",
+    "a": "Enter the page address in the meta tag checker and run it. The tool reads the title tag, meta description, robots directive, canonical tag, Open Graph and Twitter Card tags, and flags any that are missing, too long or duplicated. Fix the title and description first, since they shape how the page appears in search results.",
+    "description": "How to check meta tags for free."
   }
 }

@@ -1,3 +1,5 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
+import ToolCta from '@/components/sections/ToolCta';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/meta-tag-checker" />
         <How />
+        <ToolCta title="Tags fixed, rankings still low?" text="Clean meta tags help clicks, but rankings also depend on content, links and technical health. Our team reviews all of it in a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/meta-tag-checker" />
         <Faq />

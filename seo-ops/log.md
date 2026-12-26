@@ -36,3 +36,7 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-25 owner request | /seo-for-chiropractors/ | 2 guide sections added (Maps and reviews, timelines) | chiropractic seo | page 85.1 |
 | 2026-12-25 owner request | /seo-for-real-estate/ | 2 guide sections added (Business Profile and reviews, timelines) | real estate seo | page 69.4 |
 | 2026-12-25 evening | (none) | No content edits: daily limits used and 7-day rule. Cleanup check and live check of 8 pages passed | n/a | n/a |
+| 2026-12-26 morning | /seo-for-painters/ | 2 guide sections added (first 90 days, how to measure). Title and description unchanged | painting company seo | painting company seo company 31.6 (29); painting contractor seo services 31.4 (20) |
+| 2026-12-26 morning | /seo-for-auto-detailing/ | 3 guide sections added (mobile detailing, reviews and photos, timelines). Title and description unchanged | auto detailing seo | seo for detail shops 31.7 (24); car detailing seo 26.8 (9) |
+| 2026-12-26 morning | /seo-for-flooring-companies/ | 3 guide sections added (showroom searches, reviews and galleries, timelines). Title and description unchanged | flooring company seo | flooring company seo 34 (11); flooring store seo 28.6 (5) |
+| 2026-12-26 morning | /seo-tools/meta-tag-checker/ | Intent fix: direct answer block and service call to action added. Title and description unchanged | meta tag checker | page 81.1 (9 impressions, 17 to 23 Dec) |
