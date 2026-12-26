@@ -32,7 +32,7 @@ Quick answer
 
 Content SEO is the planning, writing and maintenance of pages that match real search demand and build topical authority. It covers keyword-to-page mapping, topic clusters, SEO writing that answers the question first, refreshes of ageing pages and an editorial calendar tied to business goals. RankEmpire's content work is measured in rankings, citations in AI answers and leads, not word counts.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -342,7 +342,7 @@ Named authors with real credentials, specific examples, original data and honest
 
 ### Refresh what already ranks
 
-Updating pages that already get impressions is usually faster than writing new ones. Use Search Console to find queries a page shows for, add sections that answer them and improve the title. Our [SEO keywords by industry](https://www.rankempire.us/blog/seo-keywords-by-industry/) guide shows how to group keywords into pages.
+Updating pages that already get impressions is usually faster than writing new ones. Use Search Console to find queries a page shows for, add sections that answer them and improve the title. Our [SEO keywords by industry](https://www.rankempire.us/blog/seo-keywords-by-industry/) guide shows how to group keywords into pages. A verified client report shows what steady content work adds up to: [149K clicks in 16 months](https://www.rankempire.us/case-studies/149k-clicks-16-months/).
 
 ### Internal links connect the topic
 

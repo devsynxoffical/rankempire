@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire's SEO experts are a senior team led by founder Gaurav Kapoor, who has 12+ years in search and leads every account personally. They handle technical SEO, local SEO, content and links, and report results from Google Search Console. Plans start at $599 a month, with a free audit in 2 business days.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -93,7 +93,7 @@ An in-house marketer can keep a site healthy, but ranking against established co
 
 ### Results we can show
 
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our [case studies](https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. One example is a client account that reached [149K clicks in 16 months](https://www.rankempire.us/case-studies/149k-clicks-16-months/).
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 

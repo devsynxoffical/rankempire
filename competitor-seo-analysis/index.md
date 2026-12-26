@@ -32,7 +32,7 @@ Quick answer
 
 A competitor SEO analysis reverse-engineers why rivals rank: the keywords they win, the pages that earn their traffic, the backlinks and brand mentions behind their authority, and the technical advantages in speed and structure. RankEmpire turns that into a gap report and a prioritized plan showing which keywords, pages and links will close the distance fastest.
 
-Updated November 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -342,7 +342,7 @@ For local searches, compare Google Business Profile categories, review counts an
 
 ### Turn findings into a plan
 
-Rank gaps by impact and effort: quick wins on pages that already rank on page two, content gaps with clear demand, and longer authority work. Our [SEO consulting](https://www.rankempire.us/seo-consulting/) and [SEO audit](https://www.rankempire.us/seo-audit/) services include this analysis.
+Rank gaps by impact and effort: quick wins on pages that already rank on page two, content gaps with clear demand, and longer authority work. Our [SEO consulting](https://www.rankempire.us/seo-consulting/) and [SEO audit](https://www.rankempire.us/seo-audit/) services include this analysis. See how a newer site closed the gap in our case study: [468K impressions in 6 months](https://www.rankempire.us/case-studies/468k-impressions-6-months/).
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 

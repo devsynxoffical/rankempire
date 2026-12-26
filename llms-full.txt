@@ -107,7 +107,7 @@ Count referring domains and look at where competitors earn links and mentions: d
 For local searches, compare Google Business Profile categories, review counts and ratings, photos and posting frequency, and how many service area pages each competitor has.
 
 ### Turn findings into a plan
-Rank gaps by impact and effort: quick wins on pages that already rank on page two, content gaps with clear demand, and longer authority work. Our SEO consulting (https://www.rankempire.us/seo-consulting/) and SEO audit (https://www.rankempire.us/seo-audit/) services include this analysis.
+Rank gaps by impact and effort: quick wins on pages that already rank on page two, content gaps with clear demand, and longer authority work. Our SEO consulting (https://www.rankempire.us/seo-consulting/) and SEO audit (https://www.rankempire.us/seo-audit/) services include this analysis. See how a newer site closed the gap in our case study: 468K impressions in 6 months (https://www.rankempire.us/case-studies/468k-impressions-6-months/).
 
 ## Content SEO: how to write pages that rank and convert
 URL: https://www.rankempire.us/content-seo/
@@ -130,7 +130,7 @@ Put a direct answer in the first sentences under each heading, then add detail, 
 Named authors with real credentials, specific examples, original data and honest limits make content more trustworthy to readers and to search engines. Generic text that could describe any business rarely ranks.
 
 ### Refresh what already ranks
-Updating pages that already get impressions is usually faster than writing new ones. Use Search Console to find queries a page shows for, add sections that answer them and improve the title. Our SEO keywords by industry (https://www.rankempire.us/blog/seo-keywords-by-industry/) guide shows how to group keywords into pages.
+Updating pages that already get impressions is usually faster than writing new ones. Use Search Console to find queries a page shows for, add sections that answer them and improve the title. Our SEO keywords by industry (https://www.rankempire.us/blog/seo-keywords-by-industry/) guide shows how to group keywords into pages. A verified client report shows what steady content work adds up to: 149K clicks in 16 months (https://www.rankempire.us/case-studies/149k-clicks-16-months/).
 
 ### Internal links connect the topic
 Link guides to the service pages they support and service pages to related guides, so authority flows through the site and readers find the next step. See on-page SEO (https://www.rankempire.us/on-page-seo/) for the page-level checklist.
@@ -322,7 +322,7 @@ High-intent keywords with moderate competition usually pay back fastest, especia
 The result is a keyword map: each important keyword assigned to one page, with a primary keyword, secondary keywords and the questions to answer. See starter lists in our SEO keywords by industry (https://www.rankempire.us/blog/seo-keywords-by-industry/) guide.
 
 ### Track and adjust
-Rankings and impressions in Search Console show which targets are moving. Pages at positions 11 to 30 get attention first. Check positions with our keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/).
+Rankings and impressions in Search Console show which targets are moving. Pages at positions 11 to 30 get attention first. Check positions with our keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/). For a real example of a keyword plan paying off, see the client account that grew to 468K impressions in 6 months (https://www.rankempire.us/case-studies/468k-impressions-6-months/) from near zero.
 
 ## Link building services: how to earn backlinks that move rankings
 URL: https://www.rankempire.us/link-building/
@@ -3255,7 +3255,7 @@ Days 1 to 2: the free audit comes back with the causes ranked by impact. Weeks 1
 An in-house marketer can keep a site healthy, but ranking against established competitors needs technical, content and outreach skills at the same time. An SEO experts company makes sense when the site has stalled for three months or more, when a redesign or migration is planned, when you are opening new locations, or when leads from search have dropped and nobody can say why.
 
 ### Results we can show
-Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates.
+Our published results come from client Google Search Console accounts: 3.5M+ clicks and 435M+ impressions tracked, with 20 verified reports on our case studies (https://www.rankempire.us/case-studies/) page. We share Search Console access or screenshots with permission, never estimates. One example is a client account that reached 149K clicks in 16 months (https://www.rankempire.us/case-studies/149k-clicks-16-months/).
 
 ## What AEO experts do, and how to hire one
 URL: https://www.rankempire.us/aeo-experts/

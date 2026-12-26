@@ -32,7 +32,7 @@ Quick answer
 
 Good keyword research delivers a map, not a list: every search worth winning sorted by intent (learn, compare, buy, find locally), clustered by topic, scored for difficulty and assigned to the one page that should rank for it. RankEmpire's keyword research becomes the content and page plan for the whole program, so no two pages compete for the same search.
 
-Updated November 16, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -342,7 +342,7 @@ The result is a keyword map: each important keyword assigned to one page, with a
 
 ### Track and adjust
 
-Rankings and impressions in Search Console show which targets are moving. Pages at positions 11 to 30 get attention first. Check positions with our [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/).
+Rankings and impressions in Search Console show which targets are moving. Pages at positions 11 to 30 get attention first. Check positions with our [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/). For a real example of a keyword plan paying off, see the client account that grew to [468K impressions in 6 months](https://www.rankempire.us/case-studies/468k-impressions-6-months/) from near zero.
 
 [Get a free SEO audit](https://www.rankempire.us/contact-us/)[Or book a free strategy call](https://www.rankempire.us/book-a-call/)
 
