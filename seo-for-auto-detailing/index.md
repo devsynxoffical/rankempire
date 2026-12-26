@@ -32,7 +32,7 @@ Quick answer
 
 Auto detailing SEO wins local searches for detailing, ceramic coating, paint correction and mobile service. Pages per service with pricing tiers, a photo-heavy Google Business Profile, reviews and area pages for mobile coverage drive bookings. RankEmpire builds the service pages and the review flow that wins the map pack.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 26, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -293,7 +293,7 @@ Guide
 
 ## SEO for car detailing: how detailers get more bookings from Google
 
-What SEO for detailers and detail shops includesPages every detailing website needsCar detailing keywords to targetCeramic coating and high-ticket searchesChoosing an auto detailing SEO company or agencySEO for car washes and detail shops
+What SEO for detailers and detail shops includesPages every detailing website needsCar detailing keywords to targetCeramic coating and high-ticket searchesChoosing an auto detailing SEO company or agencyMobile detailing SEOReviews and photos for detail shopsHow long SEO takes for a detailing businessSEO for car washes and detail shops
 
 SEO for car detailing is the work of making your detail shop or mobile detailing business the one drivers find when they search for detailing, ceramic coating, paint correction or mobile detailing near them. Most detailing searches are local and mobile, and most bookings are decided on the map, on photos and on reviews. The same approach works for car wash, window tint and paint protection film shops.
 
@@ -316,6 +316,18 @@ Ceramic coating, paint correction and paint protection film searches carry the h
 ### Choosing an auto detailing SEO company or agency
 
 Ask a detailing SEO company how it will win the map pack across your service area, which pages it will build, and how it tracks bookings, not just rankings. Our checklist in [how to choose an SEO company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/) applies, and the [Google Business Profile checklist](https://www.rankempire.us/blog/google-business-profile-optimization-checklist/) covers the profile work in detail.
+
+### Mobile detailing SEO
+
+Mobile detailers have no shop for customers to visit, so Google treats them as service area businesses. Hide the address in your Google Business Profile, list the towns you cover and add a page for each area you truly serve. Show what a mobile visit includes, what you need from the customer, such as water or power, and how booking works. Photos taken at real driveways and offices help more than studio shots. Our [local SEO](https://www.rankempire.us/local-seo/) page covers how service area businesses rank.
+
+### Reviews and photos for detail shops
+
+Detailing is a visual service, and buyers compare before and after photos before they book. Add new photos to your Google Business Profile every week, grouped by service, such as interior detail, paint correction and ceramic coating. Ask for a review when the customer collects the car, while the result is fresh, and suggest they mention the service. Our [Google Business Profile SEO](https://www.rankempire.us/google-business-profile-seo/) service handles the profile each month.
+
+### How long SEO takes for a detailing business
+
+Most detailers see more map views and calls for nearby searches within the first few months, once the profile, service pages and reviews are in place. High value searches such as ceramic coating in a large city take longer, because established shops already have many reviews. We report calls and booking requests by page, so you can see which services pay back first. Start with a [free SEO audit](https://www.rankempire.us/seo-audit/).
 
 ### SEO for car washes and detail shops
 
