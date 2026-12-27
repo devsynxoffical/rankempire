@@ -509,3 +509,6 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - WhatsApp number changed to +1 929 706 3144 on the owner's request (buttons, band, booking section, contact form, organization schema). Not an SEO content change; 7-day log untouched.
 - Afternoon: text links added from 4 indexed service pages to 2 case studies Google had not read yet; sitemap dates checked.
 - Evening run: checks only, all passed.
+
+## 27 Dec 2026
+- Morning run: /seo-for-electricians/, /seo-for-pool-service-companies/ and /seo-for-wedding-planners/ got new guide sections; /seo-tools/schema-checker/ got its direct answer and service call to action. Run npm run lastmod only on a full git history (git fetch --unshallow), or old pages get wrong dates.

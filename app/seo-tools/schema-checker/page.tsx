@@ -1,3 +1,5 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
+import ToolCta from '@/components/sections/ToolCta';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/schema-checker" />
         <How />
+        <ToolCta title="Schema valid, results still plain?" text="Valid schema makes a page eligible for rich results, but it does not guarantee them. Our team checks schema, content and technical health together in a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/schema-checker" />
         <Faq />
