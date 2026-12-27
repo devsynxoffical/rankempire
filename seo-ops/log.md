@@ -47,3 +47,4 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-27 morning | /seo-for-pool-service-companies/ | 2 guide sections added (near me searches and service areas, how to measure). Title and description unchanged | pool service seo | pool service seo services 31.1 (15); pool service seo near me 27.9 (9) |
 | 2026-12-27 morning | /seo-for-wedding-planners/ | 2 guide sections added (monthly service, how to measure). Title and description unchanged | wedding planner seo | wedding planners seo services 17.2 (10) |
 | 2026-12-27 morning | /seo-tools/schema-checker/ | Intent fix: direct answer block and service call to action added. Title and description unchanged | schema checker | no impressions in the last 14 days |
+| 2026-12-27 evening | (none) | Checks only: inventory clean, live check passed on 8 pages | n/a | n/a |
