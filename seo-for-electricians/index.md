@@ -32,7 +32,7 @@ Quick answer
 
 Electrician SEO captures both emergency calls and planned work like panel upgrades, EV chargers and rewiring. Emergencies are won in the map pack with an optimized profile, 24-hour hours and reviews; planned jobs are won with detailed service pages that explain scope, pricing ranges and permits. RankEmpire builds both and tracks calls, not just rankings.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 27, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -299,7 +299,7 @@ Guide
 
 ## Electrician SEO services: how electrical contractors win more calls
 
-What our electrician SEO services and SEO for electricians includeEmergency vs planned electrical searchesEV chargers, solar and generatorsElectrical contractor SEO services for commercial workReviews and reputation for electriciansHow long electrician SEO takesChoosing an electrician SEO company or agency
+What our electrician SEO services and SEO for electricians includeEmergency vs planned electrical searchesEV chargers, solar and generatorsElectrical contractor SEO services for commercial workReviews and reputation for electriciansHow long electrician SEO takesElectrical contractor SEO in the first 90 daysHow to measure electrical SEO servicesChoosing an electrician SEO company or agency
 
 Electrician SEO services help electrical contractors appear when homeowners and businesses search for an electrician, whether it is an emergency outage tonight or a panel upgrade next month. The two kinds of searches need different pages and different signals, and the best electrician SEO company builds both.
 
@@ -326,6 +326,14 @@ Reviews decide most map results for electricians. Ask after every finished job, 
 ### How long electrician SEO takes
 
 Google Business Profile fixes and review growth usually show in the map within four to eight weeks. New service pages take longer: most electrical contractors see organic searches for panel upgrades, EV chargers and rewiring move in three to six months. We track calls, form leads and map positions across your service area, so you can see which pages and searches produce booked jobs.
+
+### Electrical contractor SEO in the first 90 days
+
+In the first month we correct the Google Business Profile, fix technical problems and agree which jobs matter most, such as panel upgrades, rewiring, EV chargers or commercial contracts. In the second month we build or rewrite a page for each of those services, with license details and real job photos. In the third month we start review requests after completed jobs and earn links from suppliers and trade bodies. Every step shows in a live report. Our [local SEO](https://www.rankempire.us/local-seo/) page explains how the map results rank electricians.
+
+### How to measure electrical SEO services
+
+Measure electrical SEO services by booked jobs, not by rankings alone. Track calls and quote forms from search and note the service and the town for each lead. Search Console shows which searches brought visitors and how positions change month by month. You can spot check a position yourself with our free [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/). Compare leads by page, so the budget follows the work that pays best.
 
 ### Choosing an electrician SEO company or agency
 

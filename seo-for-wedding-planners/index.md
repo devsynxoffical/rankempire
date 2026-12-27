@@ -32,7 +32,7 @@ Quick answer
 
 Wedding planner SEO reaches couples researching months ahead by city, style and budget. Pages per service tier and venue type, real wedding galleries, reviews, vendor partnerships that earn links, and a local presence in the markets you serve drive inquiries. RankEmpire builds the content and the partnerships.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 27, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why wedding planners need SEO
 
@@ -286,7 +286,7 @@ Guide
 
 ## Wedding planner SEO: how planners book more couples
 
-What wedding planner SEO includesReal weddings and venue contentThe searches couples make, in orderGoogle Business Profile and reviewsHow long wedding planner SEO takesPricing and availability
+What wedding planner SEO includesReal weddings and venue contentThe searches couples make, in orderGoogle Business Profile and reviewsHow long wedding planner SEO takesWhat wedding planner SEO services cover each monthHow to measure wedding planner SEOPricing and availability
 
 Wedding planner SEO helps couples find you during the months they research, compare and shortlist, often a year or more before the date.
 
@@ -309,6 +309,14 @@ Use "Wedding planner" as the main category and add services for full planning, p
 ### How long wedding planner SEO takes
 
 Most planners see movement in map results within 60 to 90 days of fixing the profile and collecting new reviews. Service and venue pages usually take three to six months to reach the first page in a mid-sized city. Because couples book 9 to 18 months ahead, enquiries from SEO arrive long before the wedding dates they are for. We report the searches, positions and clicks from Google Search Console each month, and we do not promise a fixed position.
+
+### What wedding planner SEO services cover each month
+
+Wedding planner SEO services should produce visible work every month. That means a new real wedding or venue page, updates to your Google Business Profile with recent photos, review requests sent to couples after the day, and outreach to venues and vendors who can link to you. It also means a report that shows enquiries from search, not only positions. Our [Google Business Profile SEO](https://www.rankempire.us/google-business-profile-seo/) service handles the profile side.
+
+### How to measure wedding planner SEO
+
+Measure wedding planner SEO by qualified enquiries. Track contact forms and calls from search, and note the wedding date, the venue and the budget range each couple gives. A handful of well matched enquiries is worth more than many that do not fit your style. Search Console shows which searches and pages brought them. Start with a [free SEO audit](https://www.rankempire.us/seo-audit/) to see where the site stands today.
 
 ### Pricing and availability
 
