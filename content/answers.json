@@ -773,5 +773,10 @@
     "q": "How do I check if my schema markup is valid?",
     "a": "Paste the page address or the JSON-LD code into the schema checker and run it. The tool reads the structured data, lists each schema type it finds and flags missing required properties and syntax errors. Fix the errors first, then the warnings, and test again after every change to the page.",
     "description": "How to validate schema markup for free."
+  },
+  "seo-tools/robots-txt-checker": {
+    "q": "How do I check my robots.txt file?",
+    "a": "Enter your website address in the robots.txt checker and run it. The tool fetches the file, lists each rule by crawler and shows which pages are blocked or allowed, including AI crawlers such as GPTBot. Fix any rule that blocks pages you want found, then test again after every change.",
+    "description": "How to test a robots.txt file for free."
   }
 }

@@ -1,3 +1,5 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
+import ToolCta from '@/components/sections/ToolCta';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/robots-txt-checker" />
         <How />
+        <ToolCta title="Crawlers allowed, pages still not ranking?" text="A clean robots.txt file lets search engines in, but it does not make pages rank. Our team checks crawling, indexing, content and links together in a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/robots-txt-checker" />
         <Faq />

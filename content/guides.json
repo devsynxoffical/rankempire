@@ -790,14 +790,6 @@
         "p": "1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our [AEO vs GEO vs SEO](/blog/aeo-vs-geo-vs-seo/) guide, and [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants. For Google specifically, see [how to show up in Google AI Overviews](/blog/how-to-show-up-in-google-ai-overviews/)."
       },
       {
-        "h": "How to optimize for answer engines in 2026",
-        "p": "1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our [AEO vs GEO vs SEO](/blog/aeo-vs-geo-vs-seo/) guide, and [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants."
-      },
-      {
-        "h": "How to optimize for answer engines in 2026",
-        "p": "1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our [AEO vs GEO vs SEO](/blog/aeo-vs-geo-vs-seo/) guide, and [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants."
-      },
-      {
         "h": "What answer engine optimization includes",
         "p": "Question research from Search Console and People Also Ask, rewritten headings and openings that answer first, FAQ blocks where the questions are unique to the page, FAQPage, HowTo, Service and Organization schema, Speakable markup for voice assistants, and monthly tracking of the featured snippets, People Also Ask results and AI Overview citations you own."
       },
@@ -2156,22 +2148,6 @@
         "p": "LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our [answer engine optimization](/aeo/) service covers the page structure side of it. For a step-by-step checklist across Google, ChatGPT, Perplexity, Copilot and Gemini, read our guide to [AI search optimization](/blog/ai-search-optimization/)."
       },
       {
-        "h": "Generative engine optimization best practices: a checklist",
-        "p": "1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) and [the best GEO tools](/blog/best-generative-engine-optimization-tools/) for the details."
-      },
-      {
-        "h": "LLM SEO and generative engine optimization",
-        "p": "LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our [answer engine optimization](/aeo/) service covers the page structure side of it."
-      },
-      {
-        "h": "Generative engine optimization best practices: a checklist",
-        "p": "1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt/) and [the best GEO tools](/blog/best-generative-engine-optimization-tools/) for the details."
-      },
-      {
-        "h": "LLM SEO and generative engine optimization",
-        "p": "LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our [answer engine optimization](/aeo/) service covers the page structure side of it."
-      },
-      {
         "h": "How AI answers choose sources",
         "p": "Most AI answers start from a search index, then pick passages that answer the question clearly, come from trusted sites and contain specific facts. Pages that already rank, use clear headings and state concrete numbers are cited far more often than vague pages. Our guide to [AEO vs GEO vs SEO](/blog/aeo-vs-geo-vs-seo/) explains the differences."
       },
@@ -2186,6 +2162,10 @@
       {
         "h": "Earn mentions beyond your own site",
         "p": "For \"best\" and comparison questions, AI answers lean on third-party lists, reviews and articles. Directory profiles, reviews, expert quotes in the press and inclusion in industry roundups all raise the chance of being named; see [link building](/link-building/)."
+      },
+      {
+        "h": "How to measure generative engine optimization",
+        "p": "Measure generative engine optimization by how often AI answers name or cite your brand. Pick a fixed list of questions your buyers ask and run them each month in ChatGPT, Perplexity and Google AI Overviews, noting whether you appear and which source is cited. In analytics, track visits referred by AI tools as their own channel. Our free [SERP checker](/seo-tools/serp-checker/) shows which pages rank for the same questions in classic search, and our [answer engine optimization](/aeo/) page covers the question and answer side of the work."
       },
       {
         "h": "Let AI crawlers in and measure",
@@ -2582,6 +2562,14 @@
       {
         "h": "What every package includes",
         "p": "An audit, a prioritized roadmap, countable monthly deliverables, reporting from Google Search Console tied to calls, leads or revenue, and full ownership of everything built for you. No long lock-in after a three-month onboarding."
+      },
+      {
+        "h": "What to ask before you choose an SEO package",
+        "p": "Ask five questions. What work is done each month, and how is it reported? Who does the work? Is there a minimum term? Which results are tracked: calls, forms and sales, or only rankings? What happens to the content and links if you leave? Clear answers matter more than the name of the package. A [free SEO audit](/seo-audit/) shows what your site needs before you compare plans."
+      },
+      {
+        "h": "How to compare SEO packages from different agencies",
+        "p": "Compare SEO packages by scope, not by label. List what each one includes for technical fixes, content, links and reporting, then match that list to what your site needs most. A local business usually needs profile and review work, while a store needs category and product work. Be wary of any package that guarantees a position. Our [SEO services](/seo-services/) page lists what we do in each area."
       },
       {
         "h": "How to decide",
@@ -3568,6 +3556,14 @@
       {
         "h": "Speed: fewer apps, lighter theme",
         "p": "Every app can add scripts to every page. Remove the ones you do not use, compress images and test on mobile. Faster stores rank and convert better."
+      },
+      {
+        "h": "Shopify SEO checklist: what to check each month",
+        "p": "Each month, check five things. First, that new products have unique titles and descriptions. Second, that collection pages carry helpful text and link to their best sellers. Third, that discontinued products redirect to a close match. Fourth, that Search Console shows no new crawl or indexing errors. Fifth, that page speed has not dropped after a new app. Our free [website SEO checker](/seo-tools/website-seo-checker/) covers the basic on-page checks, and [technical SEO](/technical-seo/) covers the deeper ones."
+      },
+      {
+        "h": "When to hire a Shopify SEO expert",
+        "p": "Hire a Shopify SEO expert when the store has real products and sales but organic traffic is flat, when a migration or redesign is planned, or when duplicate URLs and thin collection pages are more than your team can fix. A good expert shows the work in a live report and ties it to organic revenue, not rankings alone. See our [ecommerce SEO](/ecommerce-seo/) service or start with a [free SEO audit](/seo-audit/)."
       },
       {
         "h": "Measure organic revenue",

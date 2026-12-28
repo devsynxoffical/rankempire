@@ -48,3 +48,8 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-27 morning | /seo-for-wedding-planners/ | 2 guide sections added (monthly service, how to measure). Title and description unchanged | wedding planner seo | wedding planners seo services 17.2 (10) |
 | 2026-12-27 morning | /seo-tools/schema-checker/ | Intent fix: direct answer block and service call to action added. Title and description unchanged | schema checker | no impressions in the last 14 days |
 | 2026-12-27 evening | (none) | Checks only: inventory clean, live check passed on 8 pages | n/a | n/a |
+| 2026-12-28 morning | /geo/ | Bug fix: 4 repeated guide sections removed. 1 section added (how to measure). Title and description unchanged | generative engine optimization | no query in positions 4 to 40; 2 impressions 17 to 23 Dec |
+| 2026-12-28 morning | /shopify-seo/ | 2 guide sections added (monthly checklist, when to hire an expert). Title and description unchanged | shopify seo | page position 90 (17 to 23 Dec) |
+| 2026-12-28 morning | /seo-packages/ | 2 guide sections added (questions to ask, how to compare). No prices. Title and description unchanged | seo packages | page position 88.6 (14 to 20 Dec) |
+| 2026-12-28 morning | /seo-tools/robots-txt-checker/ | Intent fix: direct answer block and service call to action added | robots.txt checker | none recorded |
+| 2026-12-28 morning | /aeo/ | Bug fix only: 2 repeated copies of one guide section removed. No new content | answer engine optimization | n/a (cleanup) |

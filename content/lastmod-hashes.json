@@ -4,8 +4,8 @@
   "date": "2026-12-23"
  },
  "aeo": {
-  "hash": "95dcc40d1c60",
-  "date": "2026-12-21"
+  "hash": "c0e14ac5ede9",
+  "date": "2026-12-28"
  },
  "b2b-seo": {
   "hash": "642399590381",
@@ -76,8 +76,8 @@
   "date": "2026-12-25"
  },
  "geo": {
-  "hash": "12202732f215",
-  "date": "2026-12-21"
+  "hash": "3b9b1dc8f772",
+  "date": "2026-12-28"
  },
  "google-business-profile-seo": {
   "hash": "0e3a1a327018",
@@ -400,8 +400,8 @@
   "date": "2026-11-11"
  },
  "seo-packages": {
-  "hash": "0b167323853d",
-  "date": "2026-12-21"
+  "hash": "bf7208bf8367",
+  "date": "2026-12-28"
  },
  "seo-packages/local-seo": {
   "hash": "fcb420e33b5e",
@@ -436,8 +436,8 @@
   "date": "2026-12-26"
  },
  "seo-tools/robots-txt-checker": {
-  "hash": "20f1b7923f11",
-  "date": ""
+  "hash": "f7dddddfb5e2",
+  "date": "2026-12-28"
  },
  "seo-tools/schema-checker": {
   "hash": "3d58cb8a7f14",
@@ -592,8 +592,8 @@
   "date": "2026-12-21"
  },
  "shopify-seo": {
-  "hash": "9a938273a2a3",
-  "date": "2026-12-21"
+  "hash": "c933b8a2e5a8",
+  "date": "2026-12-28"
  },
  "local-citation-building": {
   "hash": "80981d648324",

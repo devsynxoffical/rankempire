@@ -513,3 +513,6 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 ## 27 Dec 2026
 - Morning run: /seo-for-electricians/, /seo-for-pool-service-companies/ and /seo-for-wedding-planners/ got new guide sections; /seo-tools/schema-checker/ got its direct answer and service call to action. Run npm run lastmod only on a full git history (git fetch --unshallow), or old pages get wrong dates.
 - Evening run 27 Dec: checks only, all passed.
+
+## 28 Dec 2026
+- Morning run: repeated guide sections removed on /geo/ and /aeo/; new sections on /geo/, /shopify-seo/, /seo-packages/; robots.txt checker got its direct answer and call to action; keywords.csv refreshed.
