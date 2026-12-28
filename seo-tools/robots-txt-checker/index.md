@@ -20,6 +20,14 @@ User agent
 
 Free and private: this tool runs entirely in your browser. Want experts to review everything? [Get a professional SEO audit](https://www.rankempire.us/seo-audit/)
 
+Quick answer
+
+## How do I check my robots.txt file?
+
+Enter your website address in the robots.txt checker and run it. The tool fetches the file, lists each rule by crawler and shows which pages are blocked or allowed, including AI crawlers such as GPTBot. Fix any rule that blocks pages you want found, then test again after every change.
+
+Updated December 28, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+
 How to use it
 
 ## How to use the Robots.txt Checker
@@ -37,6 +45,12 @@ Test any URL path for Googlebot, Bingbot, GPTBot or all crawlers.
 ### Read the matched rule
 
 The tool shows which rule allows or blocks the path and why.
+
+## Crawlers allowed, pages still not ranking?
+
+A clean robots.txt file lets search engines in, but it does not make pages rank. Our team checks crawling, indexing, content and links together in a free SEO audit, returned in 2 business days.
+
+[Get a free SEO audit](https://www.rankempire.us/seo-audit/)[See our SEO services](https://www.rankempire.us/seo-services/)
 
 More free tools
 

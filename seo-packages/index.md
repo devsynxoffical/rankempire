@@ -124,7 +124,7 @@ Guide
 
 ## SEO packages and pricing: how to choose the right plan
 
-Key factsLocal SEO packagesEcommerce SEO packagesSaaS SEO packagesWhat every package includesHow to decide
+Key factsLocal SEO packagesEcommerce SEO packagesSaaS SEO packagesWhat every package includesWhat to ask before you choose an SEO packageHow to compare SEO packages from different agenciesHow to decide
 
 RankEmpire's SEO packages are monthly plans for local businesses, e-commerce stores and SaaS companies. Every plan includes onboarding, a 90-day roadmap, a dedicated strategist and monthly reporting, with month-to-month terms after onboarding. This guide explains how to choose between them.
 
@@ -147,6 +147,14 @@ For software companies that need feature, comparison and integration pages, prod
 ### What every package includes
 
 An audit, a prioritized roadmap, countable monthly deliverables, reporting from Google Search Console tied to calls, leads or revenue, and full ownership of everything built for you. No long lock-in after a three-month onboarding.
+
+### What to ask before you choose an SEO package
+
+Ask five questions. What work is done each month, and how is it reported? Who does the work? Is there a minimum term? Which results are tracked: calls, forms and sales, or only rankings? What happens to the content and links if you leave? Clear answers matter more than the name of the package. A [free SEO audit](https://www.rankempire.us/seo-audit/) shows what your site needs before you compare plans.
+
+### How to compare SEO packages from different agencies
+
+Compare SEO packages by scope, not by label. List what each one includes for technical fixes, content, links and reporting, then match that list to what your site needs most. A local business usually needs profile and review work, while a store needs category and product work. Be wary of any package that guarantees a position. Our [SEO services](https://www.rankempire.us/seo-services/) page lists what we do in each area.
 
 ### How to decide
 

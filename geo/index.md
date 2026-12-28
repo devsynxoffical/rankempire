@@ -32,7 +32,7 @@ Quick answer
 
 Generative engine optimization (GEO) gets your brand named and cited by AI assistants such as ChatGPT, Perplexity, Gemini and Google AI Mode. It combines crawlable pages, clear quotable facts, consistent brand data and mentions on trusted sites. RankEmpire includes GEO in every plan and tracks citations per prompt.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 28, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -239,7 +239,7 @@ Guide
 
 ## Generative engine optimization: how to get cited by ChatGPT, Perplexity and AI Overviews
 
-Key factsGenerative engine optimization best practices: a checklistLLM SEO and generative engine optimizationGenerative engine optimization best practices: a checklistLLM SEO and generative engine optimizationGenerative engine optimization best practices: a checklistLLM SEO and generative engine optimizationHow AI answers choose sourcesMake your brand a clear entityPublish specific, quotable informationEarn mentions beyond your own siteLet AI crawlers in and measure
+Key factsGenerative engine optimization best practices: a checklistLLM SEO and generative engine optimizationHow AI answers choose sourcesMake your brand a clear entityPublish specific, quotable informationEarn mentions beyond your own siteHow to measure generative engine optimizationLet AI crawlers in and measure
 
 Generative engine optimization (GEO) is the work of making a brand easy for AI systems to find, understand, trust and cite when they write answers. ChatGPT, Perplexity, Gemini and Google AI Overviews read several sources and combine them; GEO makes sure your business is one of those sources. No one can guarantee a citation, but these practices make one far more likely.
 
@@ -254,22 +254,6 @@ Who it is for: brands that want to be named and cited by ChatGPT, Perplexity, Ge
 ### LLM SEO and generative engine optimization
 
 LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our [answer engine optimization](https://www.rankempire.us/aeo/) service covers the page structure side of it. For a step-by-step checklist across Google, ChatGPT, Perplexity, Copilot and Gemini, read our guide to [AI search optimization](https://www.rankempire.us/blog/ai-search-optimization/).
-
-### Generative engine optimization best practices: a checklist
-
-1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See [how to rank in ChatGPT](https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) and [the best GEO tools](https://www.rankempire.us/blog/best-generative-engine-optimization-tools/) for the details.
-
-### LLM SEO and generative engine optimization
-
-LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our [answer engine optimization](https://www.rankempire.us/aeo/) service covers the page structure side of it.
-
-### Generative engine optimization best practices: a checklist
-
-1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See [how to rank in ChatGPT](https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) and [the best GEO tools](https://www.rankempire.us/blog/best-generative-engine-optimization-tools/) for the details.
-
-### LLM SEO and generative engine optimization
-
-LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our [answer engine optimization](https://www.rankempire.us/aeo/) service covers the page structure side of it.
 
 ### How AI answers choose sources
 
@@ -286,6 +270,10 @@ Prices, timelines, processes, comparisons and original data are what AI systems 
 ### Earn mentions beyond your own site
 
 For "best" and comparison questions, AI answers lean on third-party lists, reviews and articles. Directory profiles, reviews, expert quotes in the press and inclusion in industry roundups all raise the chance of being named; see [link building](https://www.rankempire.us/link-building/).
+
+### How to measure generative engine optimization
+
+Measure generative engine optimization by how often AI answers name or cite your brand. Pick a fixed list of questions your buyers ask and run them each month in ChatGPT, Perplexity and Google AI Overviews, noting whether you appear and which source is cited. In analytics, track visits referred by AI tools as their own channel. Our free [SERP checker](https://www.rankempire.us/seo-tools/serp-checker/) shows which pages rank for the same questions in classic search, and our [answer engine optimization](https://www.rankempire.us/aeo/) page covers the question and answer side of the work.
 
 ### Let AI crawlers in and measure
 

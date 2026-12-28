@@ -39,12 +39,6 @@ Who it is for: brands that want to be the direct answer in featured snippets, Pe
 ### How to optimize for answer engines in 2026
 1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) guide, and how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants. For Google specifically, see how to show up in Google AI Overviews (https://www.rankempire.us/blog/how-to-show-up-in-google-ai-overviews/).
 
-### How to optimize for answer engines in 2026
-1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) guide, and how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants.
-
-### How to optimize for answer engines in 2026
-1. Find the questions your buyers ask in Search Console, People Also Ask and Google's suggestions. 2. Give each important question its own H2, using the buyer's wording. 3. Answer it in the first 40 to 60 words, then add detail. 4. Put prices, comparisons and timelines in a table, and how-to answers in numbered steps. 5. Add FAQ schema that matches the visible text word for word. 6. Track featured snippets, People Also Ask and AI Overview citations every month. Answer engine optimization vs traditional SEO is covered in our AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) guide, and how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) shows the same structure applied to AI assistants.
-
 ### What answer engine optimization includes
 Question research from Search Console and People Also Ask, rewritten headings and openings that answer first, FAQ blocks where the questions are unique to the page, FAQPage, HowTo, Service and Organization schema, Speakable markup for voice assistants, and monthly tracking of the featured snippets, People Also Ask results and AI Overview citations you own.
 
@@ -204,18 +198,6 @@ Who it is for: brands that want to be named and cited by ChatGPT, Perplexity, Ge
 ### LLM SEO and generative engine optimization
 LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our answer engine optimization (https://www.rankempire.us/aeo/) service covers the page structure side of it. For a step-by-step checklist across Google, ChatGPT, Perplexity, Copilot and Gemini, read our guide to AI search optimization (https://www.rankempire.us/blog/ai-search-optimization/).
 
-### Generative engine optimization best practices: a checklist
-1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) and the best GEO tools (https://www.rankempire.us/blog/best-generative-engine-optimization-tools/) for the details.
-
-### LLM SEO and generative engine optimization
-LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our answer engine optimization (https://www.rankempire.us/aeo/) service covers the page structure side of it.
-
-### Generative engine optimization best practices: a checklist
-1. Allow GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended and ClaudeBot in robots.txt. 2. Publish an llms.txt file that lists your main pages, prices and results. 3. Answer each buyer question on its own page section, with a direct answer first. 4. State who you serve, prices, timelines and one published result in plain text. 5. Use the same brand name, description, logo and contact details everywhere, linked with Organization schema and sameAs. 6. Earn mentions in reviews, directories, list articles and communities. 7. Track your buyer prompts in ChatGPT, Perplexity, Gemini and AI Mode every month. See how to rank in ChatGPT (https://www.rankempire.us/blog/how-to-rank-in-chatgpt/) and the best GEO tools (https://www.rankempire.us/blog/best-generative-engine-optimization-tools/) for the details.
-
-### LLM SEO and generative engine optimization
-LLM SEO is another name for the same work: helping large language models find, understand and cite your content. The foundations are classic SEO (crawlable, fast, well-linked pages), plus answer-first writing, plain facts and brand mentions that let an AI assistant confirm you are a real, trusted source. Our answer engine optimization (https://www.rankempire.us/aeo/) service covers the page structure side of it.
-
 ### How AI answers choose sources
 Most AI answers start from a search index, then pick passages that answer the question clearly, come from trusted sites and contain specific facts. Pages that already rank, use clear headings and state concrete numbers are cited far more often than vague pages. Our guide to AEO vs GEO vs SEO (https://www.rankempire.us/blog/aeo-vs-geo-vs-seo/) explains the differences.
 
@@ -227,6 +209,9 @@ Prices, timelines, processes, comparisons and original data are what AI systems 
 
 ### Earn mentions beyond your own site
 For "best" and comparison questions, AI answers lean on third-party lists, reviews and articles. Directory profiles, reviews, expert quotes in the press and inclusion in industry roundups all raise the chance of being named; see link building (https://www.rankempire.us/link-building/).
+
+### How to measure generative engine optimization
+Measure generative engine optimization by how often AI answers name or cite your brand. Pick a fixed list of questions your buyers ask and run them each month in ChatGPT, Perplexity and Google AI Overviews, noting whether you appear and which source is cited. In analytics, track visits referred by AI tools as their own channel. Our free SERP checker (https://www.rankempire.us/seo-tools/serp-checker/) shows which pages rank for the same questions in classic search, and our answer engine optimization (https://www.rankempire.us/aeo/) page covers the question and answer side of the work.
 
 ### Let AI crawlers in and measure
 Allow GPTBot, PerplexityBot, ClaudeBot and Google-Extended in robots.txt (check with our robots.txt checker (https://www.rankempire.us/seo-tools/robots-txt-checker/)), publish an llms.txt summary, and track a fixed set of prompts monthly to see whether your brand is named. See also answer engine optimization (https://www.rankempire.us/aeo/) and AI agent optimization (https://www.rankempire.us/blog/ai-agent-optimization/).
@@ -2236,6 +2221,12 @@ For software companies that need feature, comparison and integration pages, prod
 ### What every package includes
 An audit, a prioritized roadmap, countable monthly deliverables, reporting from Google Search Console tied to calls, leads or revenue, and full ownership of everything built for you. No long lock-in after a three-month onboarding.
 
+### What to ask before you choose an SEO package
+Ask five questions. What work is done each month, and how is it reported? Who does the work? Is there a minimum term? Which results are tracked: calls, forms and sales, or only rankings? What happens to the content and links if you leave? Clear answers matter more than the name of the package. A free SEO audit (https://www.rankempire.us/seo-audit/) shows what your site needs before you compare plans.
+
+### How to compare SEO packages from different agencies
+Compare SEO packages by scope, not by label. List what each one includes for technical fixes, content, links and reporting, then match that list to what your site needs most. A local business usually needs profile and review work, while a store needs category and product work. Be wary of any package that guarantees a position. Our SEO services (https://www.rankempire.us/seo-services/) page lists what we do in each area.
+
 ### How to decide
 Choose by business model first, then by number of locations, catalog size or market competitiveness. Our guide on how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains price drivers, or book a free strategy call (https://www.rankempire.us/book-a-call/) for a recommendation. Small and owner-run businesses can see what a plan looks like in practice on our SEO services for small business (https://www.rankempire.us/small-business-seo/) page.
 
@@ -2411,6 +2402,9 @@ For headings, images, links and structured data, use the website SEO checker (ht
 
 ## Robots.txt checker: test what crawlers can access
 URL: https://www.rankempire.us/seo-tools/robots-txt-checker/
+
+Q: How do I check my robots.txt file?
+A: Enter your website address in the robots.txt checker and run it. The tool fetches the file, lists each rule by crawler and shows which pages are blocked or allowed, including AI crawlers such as GPTBot. Fix any rule that blocks pages you want found, then test again after every change.
 
 A single wrong line in robots.txt can hide a whole site from Google or from AI search engines. This free robots.txt checker tests whether a URL is allowed or blocked for Googlebot, Bingbot and AI crawlers like GPTBot based on your rules. This guide covers how robots.txt works and the mistakes to avoid.
 
@@ -3112,6 +3106,12 @@ Replace manufacturer copy on the products that sell with unique descriptions, re
 
 ### Speed: fewer apps, lighter theme
 Every app can add scripts to every page. Remove the ones you do not use, compress images and test on mobile. Faster stores rank and convert better.
+
+### Shopify SEO checklist: what to check each month
+Each month, check five things. First, that new products have unique titles and descriptions. Second, that collection pages carry helpful text and link to their best sellers. Third, that discontinued products redirect to a close match. Fourth, that Search Console shows no new crawl or indexing errors. Fifth, that page speed has not dropped after a new app. Our free website SEO checker (https://www.rankempire.us/seo-tools/website-seo-checker/) covers the basic on-page checks, and technical SEO (https://www.rankempire.us/technical-seo/) covers the deeper ones.
+
+### When to hire a Shopify SEO expert
+Hire a Shopify SEO expert when the store has real products and sales but organic traffic is flat, when a migration or redesign is planned, or when duplicate URLs and thin collection pages are more than your team can fix. A good expert shows the work in a live report and ties it to organic revenue, not rankings alone. See our ecommerce SEO (https://www.rankempire.us/ecommerce-seo/) service or start with a free SEO audit (https://www.rankempire.us/seo-audit/).
 
 ### Measure organic revenue
 Track orders from organic search in Shopify and GA4, not just rankings. See how to tell if your SEO is working (https://www.rankempire.us/blog/how-to-tell-if-seo-is-working/), our ecommerce SEO services (https://www.rankempire.us/ecommerce-seo/) and how much SEO costs (https://www.rankempire.us/blog/how-much-does-seo-cost/).

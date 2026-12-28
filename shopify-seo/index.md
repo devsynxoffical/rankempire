@@ -32,7 +32,7 @@ Quick answer
 
 A Shopify SEO expert makes a Shopify store rank for the searches its buyers use: collection pages that target category searches, unique product pages, clean canonicals for Shopify's duplicate product URLs, a fast theme, product schema for rich results and buying guides that earn links, measured in organic orders. RankEmpire's ecommerce plans start at $799 a month, month to month after onboarding.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 28, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -333,7 +333,7 @@ Guide
 
 ## Shopify SEO: what to fix first
 
-Key factsMake collection pages worth rankingFix Shopify's duplicate product URLsWrite product pages for buyers, not suppliersSpeed: fewer apps, lighter themeMeasure organic revenue
+Key factsMake collection pages worth rankingFix Shopify's duplicate product URLsWrite product pages for buyers, not suppliersSpeed: fewer apps, lighter themeShopify SEO checklist: what to check each monthWhen to hire a Shopify SEO expertMeasure organic revenue
 
 Shopify gives stores a solid base, but a few platform habits hold most stores back. This is the order we fix them in.
 
@@ -356,6 +356,14 @@ Replace manufacturer copy on the products that sell with unique descriptions, re
 ### Speed: fewer apps, lighter theme
 
 Every app can add scripts to every page. Remove the ones you do not use, compress images and test on mobile. Faster stores rank and convert better.
+
+### Shopify SEO checklist: what to check each month
+
+Each month, check five things. First, that new products have unique titles and descriptions. Second, that collection pages carry helpful text and link to their best sellers. Third, that discontinued products redirect to a close match. Fourth, that Search Console shows no new crawl or indexing errors. Fifth, that page speed has not dropped after a new app. Our free [website SEO checker](https://www.rankempire.us/seo-tools/website-seo-checker/) covers the basic on-page checks, and [technical SEO](https://www.rankempire.us/technical-seo/) covers the deeper ones.
+
+### When to hire a Shopify SEO expert
+
+Hire a Shopify SEO expert when the store has real products and sales but organic traffic is flat, when a migration or redesign is planned, or when duplicate URLs and thin collection pages are more than your team can fix. A good expert shows the work in a live report and ties it to organic revenue, not rankings alone. See our [ecommerce SEO](https://www.rankempire.us/ecommerce-seo/) service or start with a [free SEO audit](https://www.rankempire.us/seo-audit/).
 
 ### Measure organic revenue
 
