@@ -516,3 +516,4 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 
 ## 28 Dec 2026
 - Morning run: repeated guide sections removed on /geo/ and /aeo/; new sections on /geo/, /shopify-seo/, /seo-packages/; robots.txt checker got its direct answer and call to action; keywords.csv refreshed.
+- 28 Dec: WhatsApp number set back to +91 96256 95456 site wide on the owner's request (+1 929 706 3144 removed).
