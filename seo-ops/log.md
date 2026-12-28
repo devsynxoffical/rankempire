@@ -53,3 +53,4 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-28 morning | /seo-packages/ | 2 guide sections added (questions to ask, how to compare). No prices. Title and description unchanged | seo packages | page position 88.6 (14 to 20 Dec) |
 | 2026-12-28 morning | /seo-tools/robots-txt-checker/ | Intent fix: direct answer block and service call to action added | robots.txt checker | none recorded |
 | 2026-12-28 morning | /aeo/ | Bug fix only: 2 repeated copies of one guide section removed. No new content | answer engine optimization | n/a (cleanup) |
+| 2026-12-28 evening | (none) | Checks only: inventory clean, live check passed on 8 pages | n/a | n/a |
