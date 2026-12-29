@@ -888,6 +888,12 @@ A national SEO campaign starts with the free audit and a 90-day roadmap. Month o
 ### National SEO for service businesses
 A service business that works in many states needs a mix. National pages target the service itself, such as the software, the method or the specialty. State or city pages target buyers who add a place to their search. The national pages earn authority and pass it to the local ones through internal links. This is the usual plan for franchises, multi-state contractors, law and finance firms and online service providers.
 
+### How to choose a national SEO agency
+Choose a national SEO agency by its plan for your site, not by its size. Ask which pages it would work on first and why, how it earns links, and how it reports leads and revenue from search. Ask to see the report a client receives. Be careful with any agency that promises fixed positions or sells links in bulk. A free SEO audit (https://www.rankempire.us/seo-audit/) shows where your site stands across the country before you commit.
+
+### What a national SEO expert does each month
+A national SEO expert works on four things each month. Technical health, so every important page can be crawled and indexed, which is the job of technical SEO (https://www.rankempire.us/technical-seo/). Content, so category and guide pages answer what buyers search for. Links, earned from relevant sites in your industry. Reporting, so you see which pages bring leads and which need work. Priorities come from Search Console data, and they change as rankings move.
+
 ### Choosing a national SEO company
 Ask national SEO experts for verified results at scale, their approach to content and links, and how they report revenue rather than rankings. Our enterprise SEO (https://www.rankempire.us/enterprise-seo/) service covers very large sites, and our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists the questions to ask. If you serve customers in specific cities, see our SEO services in the USA by city (https://www.rankempire.us/locations/).
 
@@ -1085,6 +1091,12 @@ SEO consultation services can be a single piece of work or an ongoing arrangemen
 
 ### How to prepare for a call with an SEO consultant
 Three things make the call more useful. Give read access to Google Search Console and Google Analytics. List the five services or products that bring the most revenue. And note anything that changed in the last year: a redesign, a new domain, a platform move or a drop in leads. With those, a consultant can go straight to causes instead of guesses. Our SEO consultant vs SEO agency (https://www.rankempire.us/blog/seo-consultant-vs-seo-agency/) guide explains which model fits.
+
+### SEO consultancy or SEO consulting agency: which one fits
+An SEO consultancy gives advice and a plan, and your own team does the work. An SEO consulting agency can advise and also carry out the work. Choose a consultancy when you have writers and developers in house and need direction and review. Choose an agency when you need the plan and the hands. We work both ways: advice only, or advice with delivery through our SEO services (https://www.rankempire.us/seo-services/). The first step is the same, a free SEO audit (https://www.rankempire.us/seo-audit/).
+
+### Hiring an SEO strategist or advisor for your team
+Hire an SEO strategist or advisor when the team is busy but results are flat, when a migration or redesign is planned, or when leadership needs a clear view of what search can deliver. A good advisor sets priorities, reviews work before it ships and explains results in business terms. Agree the scope first: hours per month, who they work with and which numbers they report on. Our SEO experts (https://www.rankempire.us/seo-experts/) page shows who does this work.
 
 ### How to vet an SEO consultant
 Ask for Search Console screenshots from real clients, shared with permission, not rank tracker charts. Ask what they would do in the first 90 days and in what order, how they earn links, and who owns the work if you stop. Walk away from guaranteed rankings, results promised in 30 days or secret methods. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists the twelve questions we suggest, and our own verified client results (https://www.rankempire.us/case-studies/) are all real Search Console reports.
@@ -2293,6 +2305,12 @@ A website ranking service should report on four things, in this order: leads and
 ### Managed SEO service or a one-off project
 A managed SEO service suits a business that wants rankings to keep growing: the work continues every month and the plan adapts to what the data shows. A one-off project suits a single need, such as an SEO audit (https://www.rankempire.us/seo-audit/), a site migration or a technical SEO (https://www.rankempire.us/technical-seo/) cleanup. Many clients start with the free audit, fix the urgent issues first and then move to a monthly plan once they see the direction.
 
+### How to choose a search engine ranking service
+Choose a search engine ranking service by the work it shows, not the positions it promises. Ask what will be done in the first month, who does it and how results are reported. Look for a provider that tracks calls, forms and sales alongside rankings, and that explains each change in plain words. Avoid anyone who guarantees a number one position, because no one controls Google. A free SEO audit (https://www.rankempire.us/seo-audit/), returned in 2 business days, shows what your site needs first.
+
+### Search engine ranking services for local and national businesses
+Search engine ranking services differ by where your customers are. A local business needs its Google Business Profile, reviews and service area pages in order, which is the work of local SEO (https://www.rankempire.us/local-seo/). A company selling across the country needs strong category pages, content and links, which is the work of national SEO (https://www.rankempire.us/national-seo/). Many businesses need a mix of both. We decide the split from your Search Console data and your sales, not from a fixed package.
+
 ### What ranking results to expect
 Early movement on branded and low-competition searches in four to eight weeks, meaningful gains for core terms in four to six months, and compounding growth after that. Our case studies (https://www.rankempire.us/case-studies/) show real Search Console reports, and our SEO cost guide (https://www.rankempire.us/blog/how-much-does-seo-cost/) explains pricing. If you have an in-house team and need strategy rather than execution, an SEO consultant (https://www.rankempire.us/seo-consulting/) is often the better fit.
 
@@ -2511,6 +2529,9 @@ Google may replace a title or description it judges less relevant to the query. 
 
 ## XML sitemap checker: how to validate your sitemap
 URL: https://www.rankempire.us/seo-tools/sitemap-checker/
+
+Q: How do I check if my XML sitemap is valid?
+A: Enter your sitemap address in the sitemap checker and run it. The tool reads the file, counts the URLs and flags entries that are broken, redirected or blocked from indexing. A sitemap should list only live pages you want in Google. Fix the flagged entries, then submit the sitemap again in Search Console.
 
 An XML sitemap tells search engines which URLs you want crawled and when they changed. This free sitemap checker counts URLs, finds duplicates and flags common format errors. This guide covers what a healthy sitemap looks like and how to fix problems.
 

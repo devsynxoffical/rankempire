@@ -32,7 +32,7 @@ Quick answer
 
 National SEO targets competitive, non-local searches across an entire country, where rankings are decided by authority, content depth and technical strength rather than proximity. The work combines competitive keyword strategy, authority building through links and mentions, scalable content and technical SEO. RankEmpire builds national programs for brands that sell everywhere in the US.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 29, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -339,7 +339,7 @@ Guide
 
 ## National SEO services: how brands rank across the whole US
 
-Key factsWhat our national SEO services includeNational SEO vs local SEOWhat national SEO experts do differentlyHow a national SEO campaign runs in the first 90 daysNational SEO for service businessesChoosing a national SEO company
+Key factsWhat our national SEO services includeNational SEO vs local SEOWhat national SEO experts do differentlyHow a national SEO campaign runs in the first 90 daysNational SEO for service businessesHow to choose a national SEO agencyWhat a national SEO expert does each monthChoosing a national SEO company
 
 National SEO services help brands that sell everywhere rank for competitive, non-local searches across the United States. Unlike local SEO, proximity does not decide these results; authority, content depth and technical strength do. A national SEO agency has to build all three at once.
 
@@ -366,6 +366,14 @@ A national SEO campaign starts with the free audit and a 90-day roadmap. Month o
 ### National SEO for service businesses
 
 A service business that works in many states needs a mix. National pages target the service itself, such as the software, the method or the specialty. State or city pages target buyers who add a place to their search. The national pages earn authority and pass it to the local ones through internal links. This is the usual plan for franchises, multi-state contractors, law and finance firms and online service providers.
+
+### How to choose a national SEO agency
+
+Choose a national SEO agency by its plan for your site, not by its size. Ask which pages it would work on first and why, how it earns links, and how it reports leads and revenue from search. Ask to see the report a client receives. Be careful with any agency that promises fixed positions or sells links in bulk. A [free SEO audit](https://www.rankempire.us/seo-audit/) shows where your site stands across the country before you commit.
+
+### What a national SEO expert does each month
+
+A national SEO expert works on four things each month. Technical health, so every important page can be crawled and indexed, which is the job of [technical SEO](https://www.rankempire.us/technical-seo/). Content, so category and guide pages answer what buyers search for. Links, earned from relevant sites in your industry. Reporting, so you see which pages bring leads and which need work. Priorities come from Search Console data, and they change as rankings move.
 
 ### Choosing a national SEO company
 

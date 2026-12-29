@@ -32,7 +32,7 @@ Quick answer
 
 SEO consulting fits teams that have in-house capacity but need expert direction: strategy sessions, audits, migration and redesign planning, training for writers and developers, and an advisor on call. Instead of doing the work for you, RankEmpire sets the plan, reviews what your team ships and corrects course monthly.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 29, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -339,7 +339,7 @@ Guide
 
 ## SEO consulting services: what an SEO consultant does for your team
 
-Key factsWho your SEO consultant isWhat our expert SEO consulting services includeIndependent SEO consultant vs SEO agencyWhen to hire an SEO consultantSEO consultancy for AI searchHow SEO consulting is pricedSEO consultant vs SEO specialist vs SEO expertWhat happens in an SEO consultationSEO consultation services: what you can ask forHow to prepare for a call with an SEO consultantHow to vet an SEO consultant
+Key factsWho your SEO consultant isWhat our expert SEO consulting services includeIndependent SEO consultant vs SEO agencyWhen to hire an SEO consultantSEO consultancy for AI searchHow SEO consulting is pricedSEO consultant vs SEO specialist vs SEO expertWhat happens in an SEO consultationSEO consultation services: what you can ask forHow to prepare for a call with an SEO consultantSEO consultancy or SEO consulting agency: which one fitsHiring an SEO strategist or advisor for your teamHow to vet an SEO consultant
 
 SEO consulting is for teams that can do the work but want expert direction: a marketing manager, a developer, an in-house content writer, or a founder who wants a second opinion before spending on an agency. A good SEO consultant sets the strategy, reviews what your team ships and catches problems before they cost rankings.
 
@@ -386,6 +386,14 @@ SEO consultation services can be a single piece of work or an ongoing arrangemen
 ### How to prepare for a call with an SEO consultant
 
 Three things make the call more useful. Give read access to Google Search Console and Google Analytics. List the five services or products that bring the most revenue. And note anything that changed in the last year: a redesign, a new domain, a platform move or a drop in leads. With those, a consultant can go straight to causes instead of guesses. Our [SEO consultant vs SEO agency](https://www.rankempire.us/blog/seo-consultant-vs-seo-agency/) guide explains which model fits.
+
+### SEO consultancy or SEO consulting agency: which one fits
+
+An SEO consultancy gives advice and a plan, and your own team does the work. An SEO consulting agency can advise and also carry out the work. Choose a consultancy when you have writers and developers in house and need direction and review. Choose an agency when you need the plan and the hands. We work both ways: advice only, or advice with delivery through our [SEO services](https://www.rankempire.us/seo-services/). The first step is the same, a [free SEO audit](https://www.rankempire.us/seo-audit/).
+
+### Hiring an SEO strategist or advisor for your team
+
+Hire an SEO strategist or advisor when the team is busy but results are flat, when a migration or redesign is planned, or when leadership needs a clear view of what search can deliver. A good advisor sets priorities, reviews work before it ships and explains results in business terms. Agree the scope first: hours per month, who they work with and which numbers they report on. Our [SEO experts](https://www.rankempire.us/seo-experts/) page shows who does this work.
 
 ### How to vet an SEO consultant
 
