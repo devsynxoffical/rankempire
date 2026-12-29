@@ -44,7 +44,7 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /case-studies/487-clicks-28-days/,case study,,Case Study: 39 to 487 Clicks in 28 Days | RankEmpire,1108,564,48,yes,yes,2026-12-21,over 40% shared text; under 600 unique words
 /case-studies/74k-clicks-16-percent-ctr/,case study,,Case Study: 74.7K Clicks at a 16% CTR | RankEmpire,1099,624,43,yes,yes,2026-12-21,over 40% shared text
 /competitor-seo-analysis/,service,,Competitor SEO Analysis | RankEmpire,2447,,,yes,yes,2026-12-26,ok
-/contact-us/,company,,Contact Us: Get a Free SEO Audit | RankEmpire,468,,,yes,yes,2026-12-26,ok
+/contact-us/,company,,Contact Us: Get a Free SEO Audit | RankEmpire,468,,,yes,yes,2026-12-28,ok
 /content-seo/,service,,Content SEO Services & SEO Content Writing | RankEmpire,2555,,,yes,yes,2026-12-26,ok
 /digital-marketing-outsourcing/,white label,,Digital Marketing Outsourcing Company | RankEmpire,1344,943,28,yes,yes,2026-12-15,ok
 /ecommerce-seo/,service,,Ecommerce SEO Services: Shopify & WooCommerce | RankEmpire,2567,,,yes,yes,2026-12-21,ok
@@ -105,7 +105,7 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /locations/uk/manchester/,location,,SEO Agency Manchester: Local SEO and AI Search | RankEmpire,1323,785,40,yes,yes,2026-12-21,ok
 /locations/washington-dc/,location,,DC SEO Company: Washington DC SEO Services | RankEmpire,2142,1363,36,no,no,2026-12-09,noindex
 /marketing-agency-fulfillment-partner/,white label,,Marketing Agency Fulfillment Partner | RankEmpire,1354,916,31,yes,yes,2026-12-15,ok
-/national-seo/,service,,National SEO Services & National SEO Agency | RankEmpire,2866,,,yes,yes,2026-12-21,ok
+/national-seo/,service,,National SEO Services & National SEO Agency | RankEmpire,3043,,,yes,yes,2026-12-29,ok
 /off-page-seo/,service,,Off-Page SEO Services & Authority Building | RankEmpire,2726,,,yes,yes,2026-12-17,ok
 /on-page-seo/,service,,On-Page SEO Services & On-Page Optimization | RankEmpire,2751,,,yes,yes,2026-12-20,ok
 /our-team/,company,,Meet Our Team of SEO & AI Specialists | RankEmpire,437,,,yes,yes,2026-11-16,ok
@@ -113,7 +113,7 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /saas-seo/,service,,SaaS SEO Agency for B2B Software Companies | RankEmpire,2764,,,yes,yes,2026-12-21,ok
 /seo-audit/,service,,SEO Audit Services: Free Expert SEO Audit | RankEmpire,2629,,,yes,yes,2026-12-21,ok
 /seo-company/,service,,SEO Company & SEO Agency in the USA | RankEmpire,3149,,,yes,yes,2026-12-23,ok
-/seo-consulting/,service,,SEO Consultant for Hire: Audits and Strategy | RankEmpire,3478,,,yes,yes,2026-12-21,ok
+/seo-consulting/,service,,SEO Consultant for Hire: Audits and Strategy | RankEmpire,3670,,,yes,yes,2026-12-29,ok
 /seo-experts/,service,,SEO Experts: Hire a Senior SEO Team | RankEmpire,1472,,,yes,yes,2026-12-26,ok
 /seo-for-accountants/,industry,,SEO for Accountants and CPA Firms | RankEmpire,2954,2269,23,yes,yes,2026-12-25,ok
 /seo-for-auto-detailing/,industry,,Auto Detailing SEO Company & Car Detailing SEO | RankEmpire,3000,2350,21,yes,yes,2026-12-26,ok
@@ -173,7 +173,7 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /seo-packages/ecommerce-seo/,package,,Ecommerce SEO Packages & Pricing | RankEmpire,1354,576,57,yes,yes,2026-11-29,over 40% shared text; under 600 unique words
 /seo-packages/local-seo/,package,,Local SEO Packages & Local SEO Pricing | RankEmpire,1398,683,51,yes,yes,2026-11-29,over 40% shared text
 /seo-packages/saas-seo/,package,,SaaS SEO Packages and Pricing | RankEmpire,1335,549,58,yes,yes,2026-11-29,over 40% shared text; under 600 unique words
-/seo-services/,service,,Search Engine Ranking Services & SEO Services | RankEmpire,3303,,,yes,yes,2026-12-22,ok
+/seo-services/,service,,Search Engine Ranking Services & SEO Services | RankEmpire,3497,,,yes,yes,2026-12-29,ok
 /seo-tools/,tool,,"Free SEO Tools: Audit, Keywords, Backlinks | RankEmpire",606,264,56,yes,yes,2026-11-26,over 40% shared text; under 600 unique words
 /seo-tools/backlink-checker/,tool,,Free Backlink Checker: Check Backlinks Free | RankEmpire,1226,840,31,yes,yes,2026-12-23,ok
 /seo-tools/keyword-rank-checker/,tool,,Free Keyword Rank Checker & Position Checker | RankEmpire,1647,1237,24,yes,yes,2026-12-23,ok
@@ -183,9 +183,9 @@ url,type,main_keyword,title,word_count,unique_words,shared_text_pct,indexable,in
 /seo-tools/schema-checker/,tool,,Free Schema Checker: Validate JSON-LD | RankEmpire,886,474,45,yes,yes,2026-12-27,over 40% shared text; under 600 unique words
 /seo-tools/seo-audit-tool/,tool,,Free SEO Audit Tool: On-Page SEO Audit | RankEmpire,829,379,54,yes,yes,2026-11-23,over 40% shared text; under 600 unique words
 /seo-tools/seo-roi-calculator/,tool,,SEO ROI Calculator: Free Return on SEO Tool | RankEmpire,977,607,37,yes,yes,2026-12-04,ok
-/seo-tools/seo-score-checker/,tool,,"Free SEO Checker & SEO Score Checker, No Trial | RankEmpire",1095,627,42,yes,yes,2026-12-21,over 40% shared text
+/seo-tools/seo-score-checker/,tool,,"Free SEO Checker & SEO Score Checker, No Trial | RankEmpire",1095,650,40,yes,yes,2026-12-21,ok
 /seo-tools/serp-checker/,tool,,Free SERP Rank Checker: Check Google Rankings | RankEmpire,1343,908,31,yes,yes,2026-12-23,ok
-/seo-tools/sitemap-checker/,tool,,Free XML Sitemap Checker & Validator | RankEmpire,732,339,53,yes,yes,2026-11-16,over 40% shared text; under 600 unique words
+/seo-tools/sitemap-checker/,tool,,Free XML Sitemap Checker & Validator | RankEmpire,861,459,46,yes,yes,2026-12-29,over 40% shared text; under 600 unique words
 /seo-tools/website-seo-checker/,tool,,Free SEO Site Checker: Website SEO Checker Tool | RankEmpire,1172,653,42,yes,yes,2026-12-24,over 40% shared text
 /shopify-seo/,service,,Shopify SEO Expert Services: Rank Your Store | RankEmpire,2872,,,yes,yes,2026-12-28,ok
 /small-business-seo/,service,,SEO Services for Small Business: Local Plans | RankEmpire,2788,,,yes,yes,2026-12-21,ok

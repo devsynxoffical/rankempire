@@ -1,3 +1,5 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
+import ToolCta from '@/components/sections/ToolCta';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/sitemap-checker" />
         <How />
+        <ToolCta title="Sitemap clean, pages still not indexed?" text="A valid sitemap helps Google find pages, but it does not get them indexed or ranked. Our team checks indexing, content and links together in a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/sitemap-checker" />
         <Faq />

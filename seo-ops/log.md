@@ -54,3 +54,7 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-28 morning | /seo-tools/robots-txt-checker/ | Intent fix: direct answer block and service call to action added | robots.txt checker | none recorded |
 | 2026-12-28 morning | /aeo/ | Bug fix only: 2 repeated copies of one guide section removed. No new content | answer engine optimization | n/a (cleanup) |
 | 2026-12-28 evening | (none) | Checks only: inventory clean, live check passed on 8 pages | n/a | n/a |
+| 2026-12-29 morning | /seo-services/ | 2 guide sections added (how to choose, local and national). Title and description unchanged | search engine ranking service | 24.1 (444); search engine ranking services 28.6 (256) |
+| 2026-12-29 morning | /seo-consulting/ | 2 guide sections added (consultancy or agency, hiring a strategist or advisor). Title and description unchanged | seo consulting | seo consultation services 39.3 (133); seo consultancy 46.7 (223) |
+| 2026-12-29 morning | /national-seo/ | 2 guide sections added (how to choose an agency, what an expert does each month). Title and description unchanged | national seo | national seo agency 47.4 (192); national seo 46.9 (181) |
+| 2026-12-29 morning | /seo-tools/sitemap-checker/ | Intent fix: direct answer block and service call to action added | sitemap checker | none recorded |
