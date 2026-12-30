@@ -26,7 +26,7 @@ Quick answer
 
 To check your keyword ranking for free, search the keyword in a private browser window from the city you serve, copy the results and paste them into this rank checker. It shows your position and the sites above you. For trends over time, use the average position in Google Search Console.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 30, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 How to use it
 
@@ -62,7 +62,7 @@ Guide
 
 ## Check SEO ranking online: how to get accurate keyword positions
 
-Online SEO rank tracker: check and track your rankings for freeHow to check your SEO ranking onlineKeyword position checker online: find one keyword's positionCheck your website ranking for a keyword on mobile and desktopA simple way to track keyword rankings every weekGet results that match your customersSearch Console is the most reliable rank sourceWhat your position meansNext steps when you rank lowFree rank checker or a paid rank tracker?
+Online SEO rank tracker: check and track your rankings for freeHow to check your SEO ranking onlineKeyword position checker online: find one keyword's positionCheck your website ranking for a keyword on mobile and desktopA simple way to track keyword rankings every weekGet results that match your customersSearch Console is the most reliable rank sourceWhat your position meansNext steps when you rank lowRank checker: what one check tells you and what it does notSEO positions checker: how to read a change in positionFree rank checker or a paid rank tracker?
 
 Checking where a page ranks sounds simple, but personalization, location and device all change the results. This free keyword rank checker finds your domain's position in a results list you paste, so you see the same results your customers see. This guide covers how to get accurate positions and what to do with them.
 
@@ -101,6 +101,14 @@ Positions 1 to 3 earn most clicks, positions 4 to 10 earn some, and anything pas
 ### Next steps when you rank low
 
 Check the page with the [SEO score checker](https://www.rankempire.us/seo-tools/seo-score-checker/), compare it with the pages above you, and look at links with the [backlink checker](https://www.rankempire.us/seo-tools/backlink-checker/). Our [SERP checker](https://www.rankempire.us/seo-tools/serp-checker/) helps turn the rankings you have into more clicks.
+
+### Rank checker: what one check tells you and what it does not
+
+A rank checker shows where a page sits for one keyword, in one place, at one moment. That is useful for a quick answer, but a single check is not a trend. Positions move by a few places from day to day and differ by city and device. Run the same rank check weekly, from the same location, and compare. For the full picture across every search your site appears for, use Search Console, and see our [SEO services](https://www.rankempire.us/seo-services/) if positions stay low.
+
+### SEO positions checker: how to read a change in position
+
+When an SEO positions checker shows a move, look at the size and the direction over several weeks. A change of one to three places is normal movement. A steady slide over a month points to stronger competing pages or a technical problem, which a [free SEO audit](https://www.rankempire.us/seo-audit/) can find. A jump after you improve a page usually takes two to six weeks to settle. Compare what ranks above you with our free [SERP checker](https://www.rankempire.us/seo-tools/serp-checker/).
 
 ### Free rank checker or a paid rank tracker?
 

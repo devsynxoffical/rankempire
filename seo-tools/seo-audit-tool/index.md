@@ -18,6 +18,14 @@ Page HTML source
 
 Free and private: this tool runs entirely in your browser. Want experts to review everything? [Get a professional SEO audit](https://www.rankempire.us/seo-audit/)
 
+Quick answer
+
+## How do I run a free SEO audit of a page?
+
+Enter the page address in the SEO audit tool and run it. The tool checks the title, description, headings, images, links and basic technical signals, then lists what to fix in order of impact. Fix the high impact items first and run the audit again to confirm each change.
+
+Updated December 30, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+
 How to use it
 
 ## How to use the SEO Audit Tool
@@ -35,6 +43,12 @@ Press Ctrl+U on Windows or Cmd+Option+U on Mac, select all and copy.
 ### Paste and analyze
 
 The tool scores 14 on-page checks and explains each result.
+
+## Want the whole site audited by a person?
+
+This tool checks one page. Our team reviews the whole site for technical, content and link issues in a free SEO audit, returned in 2 business days.
+
+[Get a free SEO audit](https://www.rankempire.us/seo-audit/)[See our SEO services](https://www.rankempire.us/seo-services/)
 
 More free tools
 

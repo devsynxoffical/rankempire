@@ -2334,6 +2334,12 @@ Warning signs include sudden spikes of links from unrelated foreign sites, links
 ### Turning backlink data into new links
 Use the backlink checker on two or three competitors as well as your own site. The sites linking to them but not to you are your best outreach list: industry associations, local news, suppliers, directories and publications that already link to businesses like yours. Our link building (https://www.rankempire.us/link-building/) and off-page SEO (https://www.rankempire.us/off-page-seo/) services do this outreach for you, and a competitor SEO analysis (https://www.rankempire.us/competitor-seo-analysis/) maps the full gap.
 
+### Backlink checker with PageRank: what authority scores mean
+Google no longer publishes PageRank, so a backlink checker shows an authority score from its own data in its place. Treat that score as a guide for comparing links, not as a Google number. A link from a relevant, trusted site in your industry is worth more than several from unrelated sites with high scores. Look at relevance first, then authority. Our link building (https://www.rankempire.us/link-building/) service focuses on links of that kind.
+
+### How often to check your backlinks
+Check your backlinks once a month. Look for new links, lost links and any sudden rise from sites you do not recognize. Lost links from good sites are worth asking for again. A burst of spammy links rarely needs action, because Google ignores most of them. Record the count of referring domains each month to see the trend. For a full review, our off-page SEO (https://www.rankempire.us/off-page-seo/) team checks the whole profile.
+
 ### Free backlink checker vs paid SEO tools
 Free backlink checker tools online are ideal for a quick audit of your own profile using Search Console data. Paid tools add their own web crawl, historic link data and metrics for any domain, which helps for large-scale outreach. For most local and small businesses, Search Console plus this tool covers what matters. Pair it with our other free SEO tools (https://www.rankempire.us/seo-tools/), such as the website SEO checker (https://www.rankempire.us/seo-tools/website-seo-checker/).
 
@@ -2371,6 +2377,12 @@ Positions 1 to 3 earn most clicks, positions 4 to 10 earn some, and anything pas
 
 ### Next steps when you rank low
 Check the page with the SEO score checker (https://www.rankempire.us/seo-tools/seo-score-checker/), compare it with the pages above you, and look at links with the backlink checker (https://www.rankempire.us/seo-tools/backlink-checker/). Our SERP checker (https://www.rankempire.us/seo-tools/serp-checker/) helps turn the rankings you have into more clicks.
+
+### Rank checker: what one check tells you and what it does not
+A rank checker shows where a page sits for one keyword, in one place, at one moment. That is useful for a quick answer, but a single check is not a trend. Positions move by a few places from day to day and differ by city and device. Run the same rank check weekly, from the same location, and compare. For the full picture across every search your site appears for, use Search Console, and see our SEO services (https://www.rankempire.us/seo-services/) if positions stay low.
+
+### SEO positions checker: how to read a change in position
+When an SEO positions checker shows a move, look at the size and the direction over several weeks. A change of one to three places is normal movement. A steady slide over a month points to stronger competing pages or a technical problem, which a free SEO audit (https://www.rankempire.us/seo-audit/) can find. A jump after you improve a page usually takes two to six weeks to settle. Compare what ranks above you with our free SERP checker (https://www.rankempire.us/seo-tools/serp-checker/).
 
 ### Free rank checker or a paid rank tracker?
 A free rank checker like this one is best for quick checks of a few keywords from your own location. A paid rank tracker checks hundreds of keywords every day from many locations and keeps the history for you, which agencies and large sites need. Google Search Console sits in between: it is free and records your average position for every query, but it averages across locations and devices. Most small businesses do well with this tool plus Search Console. Read how long SEO takes (https://www.rankempire.us/blog/how-long-does-seo-take/) before judging a ranking change, try our SERP checker (https://www.rankempire.us/seo-tools/serp-checker/) to improve how your listing looks, or see how SEO services (https://www.rankempire.us/seo-services/) include tracking.
@@ -2461,6 +2473,9 @@ Check markup with this tool and with Google's Rich Results Test after publishing
 ## Free SEO audit tool: run an on-page audit in minutes
 URL: https://www.rankempire.us/seo-tools/seo-audit-tool/
 
+Q: How do I run a free SEO audit of a page?
+A: Enter the page address in the SEO audit tool and run it. The tool checks the title, description, headings, images, links and basic technical signals, then lists what to fix in order of impact. Fix the high impact items first and run the audit again to confirm each change.
+
 This free SEO audit tool checks one page's HTML for titles, meta tags, headings, images, links, canonical and structured data. It is the fastest way to catch on-page mistakes before or after publishing. This guide explains how to use it and when you need a full site audit instead.
 
 ### How to run the audit
@@ -2523,6 +2538,12 @@ Start with the preview: paste your title, description and URL above to see how t
 
 ### Turn the preview into more clicks
 Lead the title with the exact phrase people search, add one differentiator (a price, a timeframe, free, a location) and keep the brand at the end. In the description, answer the search in one sentence and give a reason to click. Our meta tag checker (https://www.rankempire.us/seo-tools/meta-tag-checker/) confirms the tags are actually present in the page source.
+
+### How to use a SERP rank checker to study competitors
+Use a SERP rank checker to see who holds the top ten for a keyword and what kind of page each one is. Note whether the results are guides, service pages, tools or local listings, because Google is showing the format searchers want. Then compare your page with the top three for depth, freshness and structure. Our competitor SEO analysis (https://www.rankempire.us/competitor-seo-analysis/) service does this across your whole keyword set.
+
+### What to do after you check the SERP
+After a SERP check, pick one action. If your page type does not match the results, change the page or target a different keyword. If it matches but ranks low, improve the content and earn links to it. If you are close to the first page, tighten the title and add a direct answer near the top. Track the result weekly with our free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/).
 
 ### Why Google sometimes rewrites your snippet
 Google may replace a title or description it judges less relevant to the query. Matching the title to the page's main heading and the description to the page's real content reduces rewrites. If rankings rather than snippets are the problem, a free SEO audit (https://www.rankempire.us/seo-audit/) shows what is holding the page back.

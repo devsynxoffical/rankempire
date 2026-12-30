@@ -26,7 +26,7 @@ Quick answer
 
 A SERP checker shows how your page will look on a Google results page before anyone clicks. Enter your title, keyword, URL and description above to see where Google would cut the text. To check your position, search the keyword in a private window and paste the results into the tool.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 30, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 How to use it
 
@@ -62,7 +62,7 @@ Guide
 
 ## SERP checker: preview your Google result and check where you rank
 
-What a SERP preview checksFree Google SERP tool: look up any results pageUsing a SERP tool to analyze the results pageHow to use a SERP rank checker toolTurn the preview into more clicksWhy Google sometimes rewrites your snippet
+What a SERP preview checksFree Google SERP tool: look up any results pageUsing a SERP tool to analyze the results pageHow to use a SERP rank checker toolTurn the preview into more clicksHow to use a SERP rank checker to study competitorsWhat to do after you check the SERPWhy Google sometimes rewrites your snippet
 
 A SERP checker shows what searchers see before they click. Use it to make sure titles and descriptions are not cut off, include the keyword and give people a reason to click. To see where you rank, use the free [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/); for a full review of your site, request a free [SEO audit](https://www.rankempire.us/seo-audit/) from [RankEmpire](https://www.rankempire.us/).
 
@@ -85,6 +85,14 @@ Start with the preview: paste your title, description and URL above to see how t
 ### Turn the preview into more clicks
 
 Lead the title with the exact phrase people search, add one differentiator (a price, a timeframe, free, a location) and keep the brand at the end. In the description, answer the search in one sentence and give a reason to click. Our [meta tag checker](https://www.rankempire.us/seo-tools/meta-tag-checker/) confirms the tags are actually present in the page source.
+
+### How to use a SERP rank checker to study competitors
+
+Use a SERP rank checker to see who holds the top ten for a keyword and what kind of page each one is. Note whether the results are guides, service pages, tools or local listings, because Google is showing the format searchers want. Then compare your page with the top three for depth, freshness and structure. Our [competitor SEO analysis](https://www.rankempire.us/competitor-seo-analysis/) service does this across your whole keyword set.
+
+### What to do after you check the SERP
+
+After a SERP check, pick one action. If your page type does not match the results, change the page or target a different keyword. If it matches but ranks low, improve the content and earn links to it. If you are close to the first page, tighten the title and add a direct answer near the top. Track the result weekly with our free [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/).
 
 ### Why Google sometimes rewrites your snippet
 
