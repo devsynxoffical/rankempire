@@ -1,3 +1,5 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
+import ToolCta from '@/components/sections/ToolCta';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/seo-audit-tool" />
         <How />
+        <ToolCta title="Want the whole site audited by a person?" text="This tool checks one page. Our team reviews the whole site for technical, content and link issues in a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/seo-audit-tool" />
         <Faq />

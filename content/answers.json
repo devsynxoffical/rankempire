@@ -783,5 +783,10 @@
     "q": "How do I check if my XML sitemap is valid?",
     "a": "Enter your sitemap address in the sitemap checker and run it. The tool reads the file, counts the URLs and flags entries that are broken, redirected or blocked from indexing. A sitemap should list only live pages you want in Google. Fix the flagged entries, then submit the sitemap again in Search Console.",
     "description": "How to validate an XML sitemap for free."
+  },
+  "seo-tools/seo-audit-tool": {
+    "q": "How do I run a free SEO audit of a page?",
+    "a": "Enter the page address in the SEO audit tool and run it. The tool checks the title, description, headings, images, links and basic technical signals, then lists what to fix in order of impact. Fix the high impact items first and run the audit again to confirm each change.",
+    "description": "How to audit a web page for SEO, free."
   }
 }

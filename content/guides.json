@@ -530,6 +530,14 @@
         "p": "Use the backlink checker on two or three competitors as well as your own site. The sites linking to them but not to you are your best outreach list: industry associations, local news, suppliers, directories and publications that already link to businesses like yours. Our [link building](/link-building/) and [off-page SEO](/off-page-seo/) services do this outreach for you, and a [competitor SEO analysis](/competitor-seo-analysis/) maps the full gap."
       },
       {
+        "h": "Backlink checker with PageRank: what authority scores mean",
+        "p": "Google no longer publishes PageRank, so a backlink checker shows an authority score from its own data in its place. Treat that score as a guide for comparing links, not as a Google number. A link from a relevant, trusted site in your industry is worth more than several from unrelated sites with high scores. Look at relevance first, then authority. Our [link building](/link-building/) service focuses on links of that kind."
+      },
+      {
+        "h": "How often to check your backlinks",
+        "p": "Check your backlinks once a month. Look for new links, lost links and any sudden rise from sites you do not recognize. Lost links from good sites are worth asking for again. A burst of spammy links rarely needs action, because Google ignores most of them. Record the count of referring domains each month to see the trend. For a full review, our [off-page SEO](/off-page-seo/) team checks the whole profile."
+      },
+      {
         "h": "Free backlink checker vs paid SEO tools",
         "p": "Free backlink checker tools online are ideal for a quick audit of your own profile using Search Console data. Paid tools add their own web crawl, historic link data and metrics for any domain, which helps for large-scale outreach. For most local and small businesses, Search Console plus this tool covers what matters. Pair it with our other [free SEO tools](/seo-tools/), such as the [website SEO checker](/seo-tools/website-seo-checker/)."
       }
@@ -1678,6 +1686,14 @@
         "p": "Lead the title with the exact phrase people search, add one differentiator (a price, a timeframe, free, a location) and keep the brand at the end. In the description, answer the search in one sentence and give a reason to click. Our [meta tag checker](/seo-tools/meta-tag-checker/) confirms the tags are actually present in the page source."
       },
       {
+        "h": "How to use a SERP rank checker to study competitors",
+        "p": "Use a SERP rank checker to see who holds the top ten for a keyword and what kind of page each one is. Note whether the results are guides, service pages, tools or local listings, because Google is showing the format searchers want. Then compare your page with the top three for depth, freshness and structure. Our [competitor SEO analysis](/competitor-seo-analysis/) service does this across your whole keyword set."
+      },
+      {
+        "h": "What to do after you check the SERP",
+        "p": "After a SERP check, pick one action. If your page type does not match the results, change the page or target a different keyword. If it matches but ranks low, improve the content and earn links to it. If you are close to the first page, tighten the title and add a direct answer near the top. Track the result weekly with our free [keyword rank checker](/seo-tools/keyword-rank-checker/)."
+      },
+      {
         "h": "Why Google sometimes rewrites your snippet",
         "p": "Google may replace a title or description it judges less relevant to the query. Matching the title to the page's main heading and the description to the page's real content reduces rewrites. If rankings rather than snippets are the problem, a [free SEO audit](/seo-audit/) shows what is holding the page back."
       }
@@ -1722,6 +1738,14 @@
       {
         "h": "Next steps when you rank low",
         "p": "Check the page with the [SEO score checker](/seo-tools/seo-score-checker/), compare it with the pages above you, and look at links with the [backlink checker](/seo-tools/backlink-checker/). Our [SERP checker](/seo-tools/serp-checker/) helps turn the rankings you have into more clicks."
+      },
+      {
+        "h": "Rank checker: what one check tells you and what it does not",
+        "p": "A rank checker shows where a page sits for one keyword, in one place, at one moment. That is useful for a quick answer, but a single check is not a trend. Positions move by a few places from day to day and differ by city and device. Run the same rank check weekly, from the same location, and compare. For the full picture across every search your site appears for, use Search Console, and see our [SEO services](/seo-services/) if positions stay low."
+      },
+      {
+        "h": "SEO positions checker: how to read a change in position",
+        "p": "When an SEO positions checker shows a move, look at the size and the direction over several weeks. A change of one to three places is normal movement. A steady slide over a month points to stronger competing pages or a technical problem, which a [free SEO audit](/seo-audit/) can find. A jump after you improve a page usually takes two to six weeks to settle. Compare what ranks above you with our free [SERP checker](/seo-tools/serp-checker/)."
       },
       {
         "h": "Free rank checker or a paid rank tracker?",

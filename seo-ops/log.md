@@ -59,3 +59,7 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-29 morning | /national-seo/ | 2 guide sections added (how to choose an agency, what an expert does each month). Title and description unchanged | national seo | national seo agency 47.4 (192); national seo 46.9 (181) |
 | 2026-12-29 morning | /seo-tools/sitemap-checker/ | Intent fix: direct answer block and service call to action added | sitemap checker | none recorded |
 | 2026-12-29 evening | (none) | Checks only: inventory clean, live check passed on 8 pages | n/a | n/a |
+| 2026-12-30 morning | /seo-tools/keyword-rank-checker/ | 2 guide sections added (what one check tells you, reading a change in position). Title and description unchanged | rank checker | 23.4 (494, 3 clicks); rank check 29.5 (145); seo positions checker 34.3 (194) |
+| 2026-12-30 morning | /seo-tools/serp-checker/ | 2 guide sections added (studying competitors, what to do after a check). Title and description unchanged | serp checker | serp rank checker online 37.9 (197) |
+| 2026-12-30 morning | /seo-tools/backlink-checker/ | 2 guide sections added (authority scores, how often to check). Title and description unchanged | backlink checker | backlink checker with pagerank 7.1 (11) |
+| 2026-12-30 morning | /seo-tools/seo-audit-tool/ | Intent fix: direct answer block and service call to action added | seo audit tool | none recorded |
