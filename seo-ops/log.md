@@ -68,3 +68,4 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-31 morning | /international-seo/ | 2 guide sections added (first 90 days, measuring by country). Title and description unchanged | international seo | international seo packages 17.6 (16) |
 | 2026-12-31 morning | /seo-for-auto-repair/ | 2 guide sections added (near me searches, specialist shops). Title and description unchanged | auto repair seo | 30.5 (50); auto repair shop seo 45.8 (148) |
 | 2026-12-31 morning | /seo-tools/seo-score-checker/ | Intent fix: direct answer block and service call to action added | seo score checker | page position 77.1 (23 to 29 Dec) |
+| 2026-12-31 evening | (none) | Checks only: inventory clean, live check passed on 8 pages | n/a | n/a |
