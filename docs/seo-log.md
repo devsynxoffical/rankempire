@@ -526,3 +526,6 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 ## 30 Dec 2026
 - Morning run: new guide sections on the keyword rank checker, SERP checker and backlink checker; SEO audit tool got its direct answer and service call to action.
 - Evening run 30 Dec: checks only, all passed.
+
+## 31 Dec 2026
+- Morning run: new guide sections on /seo-for-hvac/, /international-seo/ and /seo-for-auto-repair/; SEO score checker got its direct answer and service call to action (all tool pages now done).

@@ -1,3 +1,5 @@
+import QuickAnswer from '@/components/seo/QuickAnswer';
+import ToolCta from '@/components/sections/ToolCta';
 import type { Metadata } from 'next';
 import SkipLink from '@/components/layout/SkipLink';
 import Preloader from '@/components/layout/Preloader';
@@ -37,7 +39,9 @@ export default function Page() {
       <main id="main">
         <PageHero />
         <Section />
+        <QuickAnswer slug="seo-tools/seo-score-checker" />
         <How />
+        <ToolCta title="Good score, low rankings?" text="A score covers on-page basics only. Rankings also depend on content depth, links and technical health. Our team checks all of it in a free SEO audit, returned in 2 business days." />
         <More />
         <DeepGuide slug="seo-tools/seo-score-checker" />
         <Faq />

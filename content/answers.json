@@ -788,5 +788,10 @@
     "q": "How do I run a free SEO audit of a page?",
     "a": "Enter the page address in the SEO audit tool and run it. The tool checks the title, description, headings, images, links and basic technical signals, then lists what to fix in order of impact. Fix the high impact items first and run the audit again to confirm each change.",
     "description": "How to audit a web page for SEO, free."
+  },
+  "seo-tools/seo-score-checker": {
+    "q": "How do I check my SEO score?",
+    "a": "Enter a page address in the SEO score checker and run it. The tool runs 14 on-page checks, including the title, description, headings, images and links, and gives the page a score with a list of what to fix. Work through the list from the top and check the score again.",
+    "description": "How to check a page's SEO score for free."
   }
 }
