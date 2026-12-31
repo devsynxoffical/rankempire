@@ -18,6 +18,14 @@ Page HTML source
 
 Free and private: this tool runs entirely in your browser. Want experts to review everything? [Get a professional SEO audit](https://www.rankempire.us/seo-audit/)
 
+Quick answer
+
+## How do I check my SEO score?
+
+Enter a page address in the SEO score checker and run it. The tool runs 14 on-page checks, including the title, description, headings, images and links, and gives the page a score with a list of what to fix. Work through the list from the top and check the score again.
+
+Updated December 31, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+
 How to use it
 
 ## How to use the SEO Score Checker
@@ -35,6 +43,12 @@ Press Ctrl+U on Windows or Cmd+Option+U on Mac, select all and copy.
 ### Paste and analyze
 
 The tool scores 14 on-page checks and explains each result.
+
+## Good score, low rankings?
+
+A score covers on-page basics only. Rankings also depend on content depth, links and technical health. Our team checks all of it in a free SEO audit, returned in 2 business days.
+
+[Get a free SEO audit](https://www.rankempire.us/seo-audit/)[See our SEO services](https://www.rankempire.us/seo-services/)
 
 More free tools
 

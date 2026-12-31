@@ -32,7 +32,7 @@ Quick answer
 
 Auto repair SEO wins drivers searching by problem (check engine light, brakes, AC, transmission) and by make. Pages per repair and make, a complete Google Business Profile with the right categories, reviews that mention honesty and price, and clear hours drive calls. RankEmpire builds the repair pages around the searches in your area.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 31, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -293,7 +293,7 @@ Guide
 
 ## SEO for auto repair shops: more cars in the bays from Google
 
-What auto repair shop SEO includesRepair pages and make pagesAuto repair SEO services that build trustChoosing an auto repair SEO companyHow long SEO takes for an auto repair shopAuto repair SEO in the first 90 daysAutomotive repair SEO for specialists and multi-location shopsHow to measure auto repair SEOReviews and trust signals for auto repair shops
+What auto repair shop SEO includesRepair pages and make pagesAuto repair SEO services that build trustChoosing an auto repair SEO companyHow long SEO takes for an auto repair shopAuto repair SEO in the first 90 daysAutomotive repair SEO for specialists and multi-location shopsHow to measure auto repair SEOAuto repair shop SEO near me: how local searches workSEO for brake, transmission and other specialist repair shopsReviews and trust signals for auto repair shops
 
 SEO for auto repair shops helps independent garages and service centers appear when drivers search for a repair, a service or a mechanic near them. Most auto repair searches are local, many are urgent, and most are decided on the map, on reviews that mention honesty and price, and on whether the shop clearly does the job the driver needs.
 
@@ -328,6 +328,14 @@ Automotive repair SEO changes with the kind of shop. A specialist in European ma
 ### How to measure auto repair SEO
 
 Count what fills the bays: calls from the Google Business Profile, direction requests, booking form submissions and calls from the website. Track them by month and compare with the same month last year, since repair demand follows the seasons. Rankings matter only for the searches that bring jobs, such as brake repair near me. Our guide on [how to tell if SEO is working](https://www.rankempire.us/blog/how-to-tell-if-seo-is-working/) lists the reports to check.
+
+### Auto repair shop SEO near me: how local searches work
+
+Most drivers search for a repair shop near them, and Google answers with the map results first. Those results depend on your Google Business Profile, your distance from the searcher and your reviews. Choose the right categories, list every service, add real photos of the shop and keep hours correct. Then give each main service its own page on the site. Our [Google Business Profile SEO](https://www.rankempire.us/google-business-profile-seo/) service handles the profile, and [local SEO](https://www.rankempire.us/local-seo/) covers the rest.
+
+### SEO for brake, transmission and other specialist repair shops
+
+A specialist shop should build its pages around the jobs it wants most. Create one page for each service, such as brake repair, transmission repair or diagnostics, and describe the symptoms drivers search for, the process and what affects the cost. Add the makes you work on. Specialist pages face less competition than general repair terms and bring higher value jobs. A [free SEO audit](https://www.rankempire.us/seo-audit/) shows which service pages are missing.
 
 ### Reviews and trust signals for auto repair shops
 

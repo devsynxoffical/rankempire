@@ -32,7 +32,7 @@ Quick answer
 
 International SEO makes a website rank correctly in multiple countries and languages. It includes market and keyword research per country, choosing between subdomains, subfolders and country domains, hreflang tags so each market sees the right version, localization rather than translation, and link building in each target market. RankEmpire supports US brands expanding abroad and international brands entering the US.
 
-Updated December 24, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated December 31, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -326,7 +326,7 @@ Guide
 
 ## International SEO: how to rank in new countries and languages
 
-Choosing a structure: ccTLDs, subdomains or subfoldersHreflang done rightLocalization, not just translationEarning authority in each marketInternational SEO packages: what is includedHow to choose an international SEO packageInternational SEO for US brands and for brands entering the US
+Choosing a structure: ccTLDs, subdomains or subfoldersHreflang done rightLocalization, not just translationEarning authority in each marketInternational SEO packages: what is includedHow to choose an international SEO packageWhat international SEO packages should cover in the first 90 daysHow to measure international SEO by countryInternational SEO for US brands and for brands entering the US
 
 International SEO makes a website rank correctly for each country and language it targets. It decides which version of a page Google shows to a searcher in Germany, Mexico or Canada, and it fails quietly: a brand can publish translated pages and still show the wrong country version, split its authority, or not rank abroad at all.
 
@@ -353,6 +353,14 @@ An international SEO package groups the work a site needs to rank in more than o
 ### How to choose an international SEO package
 
 Choose by the number of markets, not by the size of the site. One new country in the same language is the smallest job: localize the key pages, set hreflang and build a few local links. A new language is larger, because research, content and review all need a native speaker. Several countries at once need a clear structure first, or the versions compete with each other. Start with the one or two markets where you already see demand in Search Console, then add markets once those pages rank. For country detail see SEO for [the UK](https://www.rankempire.us/locations/uk/), [Canada](https://www.rankempire.us/locations/canada/), [Australia](https://www.rankempire.us/locations/australia/), [Germany](https://www.rankempire.us/locations/germany/) and [the UAE](https://www.rankempire.us/locations/uae/).
+
+### What international SEO packages should cover in the first 90 days
+
+In the first month, an international SEO package should fix the site structure and hreflang, and agree the priority countries from your sales data. In the second month, it should localize the key pages for the first market, with keyword research done in that language. In the third month, it should start earning local links and set up reporting by country. A [free SEO audit](https://www.rankempire.us/seo-audit/) shows which of these your site needs first.
+
+### How to measure international SEO by country
+
+Measure international SEO country by country. In Search Console, filter by country to see clicks, impressions and positions for each market. In analytics, compare leads and sales by country and language. Check that each market lands on its own version of the page, not the default one. A market that gets impressions but no clicks usually needs better localized titles. [Technical SEO](https://www.rankempire.us/technical-seo/) covers the hreflang checks behind this.
 
 ### International SEO for US brands and for brands entering the US
 
