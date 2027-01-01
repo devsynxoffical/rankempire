@@ -69,3 +69,6 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2026-12-31 morning | /seo-for-auto-repair/ | 2 guide sections added (near me searches, specialist shops). Title and description unchanged | auto repair seo | 30.5 (50); auto repair shop seo 45.8 (148) |
 | 2026-12-31 morning | /seo-tools/seo-score-checker/ | Intent fix: direct answer block and service call to action added | seo score checker | page position 77.1 (23 to 29 Dec) |
 | 2026-12-31 evening | (none) | Checks only: inventory clean, live check passed on 8 pages | n/a | n/a |
+| 2027-01-01 morning | /saas-seo/ | 2 guide sections added (first 90 days, in-house or agency). Title and description unchanged | saas seo | saas seo services 51.8 (230) |
+| 2027-01-01 morning | /local-citation-building/ | 2 guide sections added (what the service includes, how to measure). Title and description unchanged | local citation building | local citation building services 46.7 (74); service 49.2 (78) |
+| 2027-01-01 morning | /seo-for-real-estate/ | 2 guide sections added (first 90 days, how to measure). Title and description unchanged | real estate seo | real estate seo services 56.2 (166) |

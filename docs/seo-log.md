@@ -530,3 +530,6 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 ## 31 Dec 2026
 - Morning run: new guide sections on /seo-for-hvac/, /international-seo/ and /seo-for-auto-repair/; SEO score checker got its direct answer and service call to action (all tool pages now done).
 - Evening run 31 Dec: checks only, all passed.
+
+## 1 Jan 2027
+- Morning run: new guide sections on /saas-seo/, /local-citation-building/ and /seo-for-real-estate/. No intent fix left on tool pages.
