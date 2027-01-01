@@ -32,7 +32,7 @@ Quick answer
 
 Real estate SEO wins buyers and sellers searching by neighborhood and need, against portals that dominate listing searches. Neighborhood guides, seller and buyer resource pages, agent profiles, reviews and a Google Business Profile win the local searches an agent can own. RankEmpire targets the neighborhood and advice searches rather than listing terms.
 
-Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated January 1, 2027 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Why real estate agents and brokerages need SEO
 
@@ -280,7 +280,7 @@ Guide
 
 ## Real estate SEO: how agents and brokerages win buyers and sellers
 
-What real estate SEO services includeWin seller searches, not just buyer searchesGoogle Business Profile and reviews for agentsHow long real estate SEO takesNeighborhood pages with real local detail
+What real estate SEO services includeWin seller searches, not just buyer searchesGoogle Business Profile and reviews for agentsHow long real estate SEO takesReal estate SEO services in the first 90 daysHow to measure real estate SEONeighborhood pages with real local detail
 
 Real estate SEO is about owning the neighborhood and seller searches that portals cannot answer well. A real estate SEO expert focuses on local knowledge, agent trust signals and pages that convert sellers, rather than competing with listing portals on generic home searches.
 
@@ -299,6 +299,14 @@ Buyers and sellers check an agent's reviews before they call. Keep one Google Bu
 ### How long real estate SEO takes
 
 Real estate SEO moves first on specific searches, such as homes or agents in a named neighborhood, and later on city wide terms where the large portals dominate. Expect early signs in impressions and map views within a few months, then calls and valuation requests. We report leads by page, so you can see which neighborhoods pay back. Start with a [free SEO audit](https://www.rankempire.us/seo-audit/) to see where the site stands.
+
+### Real estate SEO services in the first 90 days
+
+In the first month, real estate SEO services should fix the Google Business Profile, correct technical problems and agree the areas and property types that matter most. In the second month, the work moves to neighborhood pages and seller pages with real local detail. In the third month, review requests after closings and local link earning begin. Each step shows in a live report. Our [local SEO](https://www.rankempire.us/local-seo/) page explains how agents rank in the map results.
+
+### How to measure real estate SEO
+
+Measure real estate SEO by enquiries, not rankings alone. Track valuation requests, viewing requests and calls from search, and note whether each lead is a buyer or a seller. Seller leads are usually worth more, so report them separately. Search Console shows which neighborhood and service searches brought visitors. A [free SEO audit](https://www.rankempire.us/seo-audit/) gives a baseline to compare against after three and six months.
 
 ### Neighborhood pages with real local detail
 

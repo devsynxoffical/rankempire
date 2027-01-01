@@ -32,7 +32,7 @@ Quick answer
 
 SaaS SEO builds pipeline from organic search by ranking for bottom-funnel searches first: comparison and alternative pages, integration pages, use-case and feature pages, then topical authority content that feeds them. Because software buyers research for weeks, the program maps content to each stage and reports trials, demos and signups rather than sessions. RankEmpire runs SaaS SEO for B2B software teams.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated January 1, 2027 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -326,7 +326,7 @@ Guide
 
 ## SaaS SEO: how software companies grow signups from search
 
-Pages that match software buying intentComparison and alternative pagesFree tools and templatesProduct-led contentWhat our SaaS SEO services includeWhat to ask a SaaS SEO companyIntegration and use-case pagesHow long SaaS SEO takesMeasure pipeline, not traffic
+Pages that match software buying intentComparison and alternative pagesFree tools and templatesProduct-led contentWhat our SaaS SEO services includeWhat to ask a SaaS SEO companyIntegration and use-case pagesHow long SaaS SEO takesSaaS SEO services in the first 90 daysIn-house SaaS SEO or an agencyMeasure pipeline, not traffic
 
 SaaS SEO turns search into trials, demos and signups. Software buyers search for problems, features, integrations, alternatives and comparisons, often long before they talk to sales. This guide explains which page types drive SaaS growth and how we build them.
 
@@ -361,6 +361,14 @@ Integration pages target searches like CRM that works with Slack or invoicing to
 ### How long SaaS SEO takes
 
 Comparison, alternative and integration pages usually rank first, often within two to four months, because the searches are specific and fewer sites target them. Category terms such as project management software are held by large brands and review sites and can take a year or more. We start with the searches closest to a purchase, so the first results show up in trials and demos, not just visits.
+
+### SaaS SEO services in the first 90 days
+
+In the first month, SaaS SEO services should fix technical problems, set up tracking for signups and demo requests, and map keywords to the stages of the buying journey. In the second month, the work moves to pages with buying intent: features, use cases, integrations and comparisons. In the third month, content and link earning begin, guided by what Search Console shows. A [free SEO audit](https://www.rankempire.us/seo-audit/), returned in 2 business days, shows where your site should start.
+
+### In-house SaaS SEO or an agency
+
+An in-house marketer knows the product best but often lacks time for technical fixes, content and links together. An agency brings the process and the hands, but needs product knowledge from your team. Many software companies combine both: the agency plans and produces, and a product marketer reviews for accuracy. Ask any agency how it reports signups and pipeline from search. Our [content SEO](https://www.rankempire.us/content-seo/) and [technical SEO](https://www.rankempire.us/technical-seo/) teams work this way.
 
 ### Measure pipeline, not traffic
 

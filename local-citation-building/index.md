@@ -32,7 +32,7 @@ Quick answer
 
 Local citation building lists your business name, address and phone number consistently on the directories, maps and data aggregators that Google, Apple, Bing and AI assistants check, and fixes wrong or duplicate listings. Accurate citations support map pack rankings and correct answers about your business. RankEmpire includes citation building and cleanup in local SEO plans from $599 a month.
 
-Updated December 21, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated January 1, 2027 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -333,7 +333,7 @@ Guide
 
 ## Local citations: what to fix first
 
-Key factsAgree one exact version of your detailsFix the core platforms firstRemove duplicatesAdd industry and city directoriesCitations are one part of local SEO
+Key factsAgree one exact version of your detailsFix the core platforms firstRemove duplicatesAdd industry and city directoriesWhat a local citation building service includesHow to measure citation buildingCitations are one part of local SEO
 
 Citation work pays off when it is done in the right order. This is the order we use for every local business.
 
@@ -356,6 +356,14 @@ Duplicate listings split reviews and confuse search engines. Search each platfor
 ### Add industry and city directories
 
 After the core, add the directories for your trade and your city, such as professional associations and the local chamber. These are worth more than hundreds of generic sites.
+
+### What a local citation building service includes
+
+A local citation building service starts with an audit of where your business is already listed and which details are wrong. It then corrects the main platforms, removes duplicates and adds listings on directories that matter for your industry and city. You should receive a list of every listing created or fixed, with the login details, so the listings stay yours. Citations support your [Google Business Profile SEO](https://www.rankempire.us/google-business-profile-seo/), they do not replace it.
+
+### How to measure citation building
+
+Measure citation building by accuracy first, then by results. Check that the name, address and phone number match on every main listing. Then watch map rankings, calls and direction requests in your Google Business Profile over the following two to three months. Citations alone rarely move rankings far, so judge them as one part of [local SEO](https://www.rankempire.us/local-seo/) alongside reviews and on-page work. A [free SEO audit](https://www.rankempire.us/seo-audit/) shows how your listings look today.
 
 ### Citations are one part of local SEO
 
