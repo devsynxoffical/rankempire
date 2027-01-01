@@ -72,3 +72,4 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2027-01-01 morning | /saas-seo/ | 2 guide sections added (first 90 days, in-house or agency). Title and description unchanged | saas seo | saas seo services 51.8 (230) |
 | 2027-01-01 morning | /local-citation-building/ | 2 guide sections added (what the service includes, how to measure). Title and description unchanged | local citation building | local citation building services 46.7 (74); service 49.2 (78) |
 | 2027-01-01 morning | /seo-for-real-estate/ | 2 guide sections added (first 90 days, how to measure). Title and description unchanged | real estate seo | real estate seo services 56.2 (166) |
+| 2027-01-01 owner request | site wide (tracking script) | GA4 form events split: generate_lead (valid contact form), audit_start, sign_up, faq_ask. No content or metadata change | n/a | n/a |
