@@ -74,3 +74,6 @@ Earlier history (9 Nov to 22 Dec 2026) is in docs/seo-log.md. Positions are Sear
 | 2027-01-01 morning | /seo-for-real-estate/ | 2 guide sections added (first 90 days, how to measure). Title and description unchanged | real estate seo | real estate seo services 56.2 (166) |
 | 2027-01-01 owner request | site wide (tracking script) | GA4 form events split: generate_lead (valid contact form), audit_start, sign_up, faq_ask. No content or metadata change | n/a | n/a |
 | 2027-01-01 evening | (none) | Checks only: inventory clean, live check passed on 8 pages | n/a | n/a |
+| 2027-01-02 morning | /seo-for-accountants/ | 2 guide sections added (Business Profile, several offices). Title and description unchanged | seo for accountants | accountant seo services 56.3 (104) |
+| 2027-01-02 morning | /seo-packages/ecommerce-seo/ | 2 guide sections added (first 90 days, how to measure). No prices. Title and description unchanged | ecommerce seo packages | 45.7 (139) |
+| 2027-01-02 morning | /seo-company/ | 2 guide sections added (what to ask, first 90 days). Title and description unchanged | seo company | company seo 45.4 (80) |

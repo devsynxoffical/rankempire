@@ -535,3 +535,6 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 - Morning run: new guide sections on /saas-seo/, /local-citation-building/ and /seo-for-real-estate/. No intent fix left on tool pages.
 - 1 Jan, owner request: GA4 form events split so only a valid contact form counts as generate_lead. Not an SEO edit; does not start the 7-day clock.
 - Evening run 1 Jan: checks only, all passed.
+
+## 2 Jan 2027
+- Morning run: new guide sections on /seo-for-accountants/, /seo-packages/ecommerce-seo/ and /seo-company/.
