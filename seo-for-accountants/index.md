@@ -32,7 +32,7 @@ Quick answer
 
 Accounting SEO wins clients searching for tax preparation, bookkeeping, small business accounting and CPA near me, with demand peaking before tax deadlines. Service pages per offering and client type, a Google Business Profile, reviews and seasonal tax content drive consultations. RankEmpire times the content calendar to filing season.
 
-Updated December 25, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated January 2, 2027 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Verified in Google Search Console
 
@@ -293,7 +293,7 @@ Guide
 
 ## CPA firm SEO services: how accounting firms win clients from search
 
-What our accountant SEO services includeNiche pages win for accounting firmsTiming content to tax seasonAccountant SEO near me: does the agency need to be local?Choosing an accountant SEO companySEO for accountants: how long it takesAccounting firm SEO: the first 90 daysHow to measure accountant SEOReviews and trust signals for accounting firms
+What our accountant SEO services includeNiche pages win for accounting firmsTiming content to tax seasonAccountant SEO near me: does the agency need to be local?Choosing an accountant SEO companySEO for accountants: how long it takesAccounting firm SEO: the first 90 daysHow to measure accountant SEOGoogle Business Profile for accounting and CPA firmsAccountant search engine optimization for firms with several officesReviews and trust signals for accounting firms
 
 CPA firm SEO services help accountants and accounting firms reach individuals and businesses searching for tax preparation, bookkeeping, payroll, advisory and CPA services near them. Demand spikes before tax deadlines, and clients choose on trust, specialization and clarity about fees.
 
@@ -328,6 +328,14 @@ In the first month we fix the foundations: Google Business Profile categories, f
 ### How to measure accountant SEO
 
 Measure accountant SEO by enquiries, not by rankings alone. Track calls, contact forms and booked consultations from search, and note which service each lead asked about. Search Console shows the searches that brought visitors and how positions change over time. You can spot check positions yourself with our free [keyword rank checker](https://www.rankempire.us/seo-tools/keyword-rank-checker/). Expect enquiries to rise before tax season if the pages were published a few months earlier.
+
+### Google Business Profile for accounting and CPA firms
+
+People looking for an accountant often search with a town name or near me, and Google shows the map results first. Choose the category that fits the firm, such as accountant, certified public accountant or tax preparation service. List each service, add photos of the office and team, and keep hours up to date, especially in tax season. Ask for a review when a return is filed or a year end is closed. Our [Google Business Profile SEO](https://www.rankempire.us/google-business-profile-seo/) service manages this.
+
+### Accountant search engine optimization for firms with several offices
+
+A firm with several offices needs one page and one Business Profile for each office, with its own address, phone number, partners and reviews. Keep the firm name the same on every listing. Link each office page to the services that office really offers. Shared service pages, such as tax planning or bookkeeping, should sit once on the site and not be copied for each city. Our [local SEO](https://www.rankempire.us/local-seo/) page explains how multi-location firms rank.
 
 ### Reviews and trust signals for accounting firms
 

@@ -1060,6 +1060,12 @@ Most small businesses pay $500 to $2,500 a month, multi-location and e-commerce 
 ### How to choose the best SEO company
 Ask for real Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order, how they earn links and who owns the work if you stop. Avoid guaranteed rankings, results promised in 30 days and long lock-in contracts. Our guide on how to choose an SEO company (https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists twelve questions, and our verified results (https://www.rankempire.us/case-studies/) show the reports we share. For how to judge "best SEO company" rankings, read who is the best SEO company in the USA (https://www.rankempire.us/blog/best-seo-company-in-the-usa/).
 
+### What to ask an SEO company before you sign
+Ask who will do the work and how often you will hear from them. Ask to see a sample report and what it measures: leads and revenue, or only rankings. Ask how links are earned, and walk away from paid link schemes. Ask what happens to your content, accounts and data if you leave. Ask for the contract length and notice period in writing. Our SEO services (https://www.rankempire.us/seo-services/) page shows how we answer each of these.
+
+### Company SEO: what a business should expect in the first 90 days
+In the first month, an SEO company should audit the site, fix technical problems and agree the keywords that match what you sell. In the second month, it should improve the main service pages and the Google Business Profile. In the third month, content and link earning begin, and early movement shows in Search Console. Rankings for competitive terms take longer. A free SEO audit (https://www.rankempire.us/seo-audit/) is the usual first step.
+
 ### How long does an SEO company take to show results?
 Expect early movement on long-tail and local searches in 60 to 90 days, meaningful gains on core terms in four to six months, and compounding growth after that. Impressions in Search Console rise first, then positions, then clicks and leads, as shown in our indexing case study (https://www.rankempire.us/blog/how-we-got-our-pages-indexed/). For local work, compare our SEO services in the USA by city (https://www.rankempire.us/locations/), including our SEO company in Phoenix, SEO experts in Houston (https://www.rankempire.us/locations/houston/) and the best SEO company near me in Chicago (https://www.rankempire.us/locations/chicago/).
 
@@ -1144,6 +1150,12 @@ In the first month we fix the foundations: Google Business Profile categories, f
 
 ### How to measure accountant SEO
 Measure accountant SEO by enquiries, not by rankings alone. Track calls, contact forms and booked consultations from search, and note which service each lead asked about. Search Console shows the searches that brought visitors and how positions change over time. You can spot check positions yourself with our free keyword rank checker (https://www.rankempire.us/seo-tools/keyword-rank-checker/). Expect enquiries to rise before tax season if the pages were published a few months earlier.
+
+### Google Business Profile for accounting and CPA firms
+People looking for an accountant often search with a town name or near me, and Google shows the map results first. Choose the category that fits the firm, such as accountant, certified public accountant or tax preparation service. List each service, add photos of the office and team, and keep hours up to date, especially in tax season. Ask for a review when a return is filed or a year end is closed. Our Google Business Profile SEO (https://www.rankempire.us/google-business-profile-seo/) service manages this.
+
+### Accountant search engine optimization for firms with several offices
+A firm with several offices needs one page and one Business Profile for each office, with its own address, phone number, partners and reviews. Keep the firm name the same on every listing. Link each office page to the services that office really offers. Shared service pages, such as tax planning or bookkeeping, should sit once on the site and not be copied for each city. Our local SEO (https://www.rankempire.us/local-seo/) page explains how multi-location firms rank.
 
 ### Reviews and trust signals for accounting firms
 People choosing an accountant look for proof before they call. Show CPA licenses and state board registration, name the partners with their credentials, and state which software and industries you work with. Ask for Google reviews straight after a return is filed, when clients are most satisfied. Listings in the state CPA society directory and local chamber pages are genuine, relevant links for a firm.
@@ -2239,6 +2251,12 @@ Technical fixes for faceted navigation and duplicate pages, category and product
 
 ### Category pages come first
 Category pages usually target the highest-volume commercial searches, so most programs start there: unique introductions, clear filters, internal links and FAQs. Product pages follow with unique descriptions, specifications and reviews.
+
+### Ecommerce SEO packages in the first 90 days
+In the first month, an ecommerce SEO package should fix crawl and indexing problems, such as duplicate filter pages, and set up revenue tracking from search. In the second month, the work moves to category pages: titles, copy, internal links and product schema. In the third month, buying guides and link earning begin. Each step appears in a live report. A free SEO audit (https://www.rankempire.us/seo-audit/), returned in 2 business days, shows where your store should start.
+
+### How to measure an ecommerce SEO package
+Measure an ecommerce SEO package by revenue from organic search, not by traffic alone. In analytics, track organic revenue, orders and conversion rate by landing page. In Search Console, watch clicks and positions for category searches, since those bring buyers. Check how many product and category pages are indexed against how many you want indexed. Our ecommerce SEO (https://www.rankempire.us/ecommerce-seo/) page explains the work behind these numbers.
 
 ### Choosing an ecommerce SEO package
 Match the plan to your catalog and goals, ask for countable monthly deliverables and reporting tied to organic revenue, and make sure you own all content created. Compare all plans on our SEO packages (https://www.rankempire.us/seo-packages/) page.

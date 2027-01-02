@@ -32,7 +32,7 @@ Quick answer
 
 RankEmpire is a US-focused SEO company for local businesses, e-commerce brands and SaaS companies, led personally by founder Gaurav Kapoor. Every account gets one senior strategist, a free audit, a 90-day roadmap, month-to-month plans after onboarding, plain-English reporting and results published from Google Search Console rather than mockups.
 
-Updated December 23, 2026 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
+Updated January 2, 2027 · Reviewed by [Gaurav Kapoor](https://www.rankempire.us/our-team/), Founder and Lead SEO Strategist
 
 Overview
 
@@ -320,7 +320,7 @@ Guide
 
 ## SEO company near me: how to find, compare and choose one
 
-Key factsWhat does an SEO company do?SEO company vs SEO agency vs SEO consultantFinding an SEO company near youHow much does an SEO company cost?How to choose the best SEO companyHow long does an SEO company take to show results?
+Key factsWhat does an SEO company do?SEO company vs SEO agency vs SEO consultantFinding an SEO company near youHow much does an SEO company cost?How to choose the best SEO companyWhat to ask an SEO company before you signCompany SEO: what a business should expect in the first 90 daysHow long does an SEO company take to show results?
 
 An SEO company improves how often your business appears in Google, Google Maps and AI answers for the searches your customers make, then turns that visibility into calls, leads and sales. This guide explains what an SEO company actually does, how it differs from an SEO agency or consultant, how to find a good one near you or remotely, and what it should cost.
 
@@ -347,6 +347,14 @@ Most small businesses pay $500 to $2,500 a month, multi-location and e-commerce 
 ### How to choose the best SEO company
 
 Ask for real Search Console results shared with permission, a named strategist who does the work, a 90-day plan in order, how they earn links and who owns the work if you stop. Avoid guaranteed rankings, results promised in 30 days and long lock-in contracts. Our guide on [how to choose an SEO company](https://www.rankempire.us/blog/how-to-choose-an-seo-company/) lists twelve questions, and our [verified results](https://www.rankempire.us/case-studies/) show the reports we share. For how to judge "best SEO company" rankings, read [who is the best SEO company in the USA](https://www.rankempire.us/blog/best-seo-company-in-the-usa/).
+
+### What to ask an SEO company before you sign
+
+Ask who will do the work and how often you will hear from them. Ask to see a sample report and what it measures: leads and revenue, or only rankings. Ask how links are earned, and walk away from paid link schemes. Ask what happens to your content, accounts and data if you leave. Ask for the contract length and notice period in writing. Our [SEO services](https://www.rankempire.us/seo-services/) page shows how we answer each of these.
+
+### Company SEO: what a business should expect in the first 90 days
+
+In the first month, an SEO company should audit the site, fix technical problems and agree the keywords that match what you sell. In the second month, it should improve the main service pages and the Google Business Profile. In the third month, content and link earning begin, and early movement shows in Search Console. Rankings for competitive terms take longer. A [free SEO audit](https://www.rankempire.us/seo-audit/) is the usual first step.
 
 ### How long does an SEO company take to show results?
 

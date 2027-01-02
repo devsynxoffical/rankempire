@@ -124,7 +124,7 @@ Guide
 
 ## Ecommerce SEO packages: what is included and how pricing works
 
-How ecommerce SEO pricing is setWhat ecommerce SEO packages includeCategory pages come firstChoosing an ecommerce SEO package
+How ecommerce SEO pricing is setWhat ecommerce SEO packages includeCategory pages come firstEcommerce SEO packages in the first 90 daysHow to measure an ecommerce SEO packageChoosing an ecommerce SEO package
 
 Ecommerce SEO packages cover the monthly work an online store needs to rank category and product pages and turn organic traffic into revenue. This guide explains what RankEmpire's Launch, Scale and Enterprise ecommerce SEO packages include and how ecommerce SEO pricing is set.
 
@@ -139,6 +139,14 @@ Technical fixes for faceted navigation and duplicate pages, category and product
 ### Category pages come first
 
 Category pages usually target the highest-volume commercial searches, so most programs start there: unique introductions, clear filters, internal links and FAQs. Product pages follow with unique descriptions, specifications and reviews.
+
+### Ecommerce SEO packages in the first 90 days
+
+In the first month, an ecommerce SEO package should fix crawl and indexing problems, such as duplicate filter pages, and set up revenue tracking from search. In the second month, the work moves to category pages: titles, copy, internal links and product schema. In the third month, buying guides and link earning begin. Each step appears in a live report. A [free SEO audit](https://www.rankempire.us/seo-audit/), returned in 2 business days, shows where your store should start.
+
+### How to measure an ecommerce SEO package
+
+Measure an ecommerce SEO package by revenue from organic search, not by traffic alone. In analytics, track organic revenue, orders and conversion rate by landing page. In Search Console, watch clicks and positions for category searches, since those bring buyers. Check how many product and category pages are indexed against how many you want indexed. Our [ecommerce SEO](https://www.rankempire.us/ecommerce-seo/) page explains the work behind these numbers.
 
 ### Choosing an ecommerce SEO package
 
