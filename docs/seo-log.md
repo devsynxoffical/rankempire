@@ -538,3 +538,4 @@ Data (Search Console, latest day 9 Nov): 3,398 impressions and 1 click on 9 Nov;
 
 ## 2 Jan 2027
 - Morning run: new guide sections on /seo-for-accountants/, /seo-packages/ecommerce-seo/ and /seo-company/.
+- 2 Jan: owner brief version 2 adopted (seo-ops/brief-v2.md). From now on each change is its own commit with a seo(type): message. Painters page got unique niche sections.

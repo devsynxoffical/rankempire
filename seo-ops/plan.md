@@ -63,3 +63,29 @@ The brief asks for the 5 best city pages to become unique pages with real local 
 ## Off-page (owner)
 - No more links from auto-generated .shop, .store, .xyz, "SEO checker" or link directory sites.
 - Assets ready on the site for outreach: the free keyword rank checker, the 20 Search Console case studies, the guide posts. Linkable asset for January: a rank tracking data page built on the rank checker [[TODO: owner input on which data can be published]].
+
+## Update 2 Jan 2027: owner brief version 2 (see brief-v2.md)
+
+Audit points rechecked on 2 Jan against the new brief:
+- Robots.txt allows GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and Google-Extended and names the sitemap. OK.
+- Sitemap: 170 URLs, all indexable 200 pages; no noindex, redirect or parameter URL. OK.
+- 170 indexable pages: 0 titles over 60 characters, 0 descriptions over 160, every page has exactly one H1. OK.
+- llms.txt exists. It still lists the 29 hidden city and state pages: owner decision pending.
+- City pages: 29 US city and state pages are already noindex; the pages kept are Chicago, Dallas and San Diego plus the country pages. This matches the brief. Houston and Miami stay hidden until the owner decides.
+- Not done yet: Lighthouse mobile scores for the home page and top 5 money pages; top 5 competitor check for the 10 main buyer keywords; Search Console Page indexing lists (owner export).
+
+Site tasks from section 7.6, with the first day each page is free under the 7-day rule:
+| Page | Task | Free from |
+|---|---|---|
+| /seo-for-painters/ | unique niche content | done 2 Jan |
+| /seo-for-electricians/ | unique niche content (keywords, competitors, FAQ) | 3 Jan |
+| /seo-for-wedding-planners/ | CTR fix (position 10 for an audit tool search) | 3 Jan |
+| /google-business-profile-seo/ | push ("google business seo" 41.8) | 3 Jan |
+| /seo-services/ | strongest money page: included, process, timeline, pricing model, case study results, FAQ, Service schema | 5 Jan |
+| /seo-tools/keyword-rank-checker/ | instructions, FAQ, visible call to action, CTR fix | 6 Jan |
+| /seo-tools/backlink-checker/ | target "free backlink checker", not the other company's name | 6 Jan |
+| /seo-tools/serp-checker/ | CTR fix | 6 Jan |
+| /seo-for-hvac/ | unique niche content | 7 Jan |
+| /seo-for-accountants/ | unique niche content | 9 Jan |
+
+Needs owner input: a real case study for each niche page [[TODO: owner input: named or anonymised result for HVAC, accountants, electricians, painters]]; pricing model wording for /seo-services/ [[TODO: owner input: correct plan prices]].
